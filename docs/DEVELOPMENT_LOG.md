@@ -2,15 +2,16 @@
 
 ## Current status
 
-**Phase 0 — Foundation: complete (pending first Vercel deployment).**
+**Phase 1 — Interactive map: complete.** Not yet pushed to GitHub (access
+pending) nor deployed to Vercel.
 
 ## Phase plan
 
 | Phase | Goal | Status |
 |---|---|---|
 | 0 | Foundation: project skeleton, design tokens, documentation | ✅ Done |
-| 1 | Interactive map: hover, selection, zoom, reset, small territories | Next |
-| 2 | Data model and taxonomy; pilot classifications; archetype colors and legend | Planned |
+| 1 | Interactive map: hover, selection, zoom, reset, small territories | ✅ Done |
+| 2 | Data model and taxonomy; pilot classifications; archetype colors and legend | Next |
 | 3 | Indicator pipeline (World Bank, UNDP) with source/year/status | Planned |
 | 4 | Country side panel | Planned |
 | 5 | Combined filters, reset, counts, active-filter summary | Planned |
@@ -40,7 +41,43 @@
 - Production server checked in headless Chromium: home and `/about` render,
   navigation works, fonts load, zero console errors.
 
+### 2026-12-21 — Phase 1: Interactive map
+
+**Done**
+- MapLibre GL 6.23 world map with Natural Earth 1:10m boundaries
+  (243 selectable entities, simplified to ~550 KB), no tile server or key.
+- Hover highlight + tooltip, click selection with brass outline, smooth
+  automatic framing, ocean click / Escape to deselect, zoom and
+  reset-to-global-view controls, discreet attribution.
+- Point markers for 82 small entities (microstates, islands); nearest
+  marker wins when markers overlap.
+- Labels in three density bands; coast "ripple" halo in the dark theme.
+- Loading and error states (WebGL unavailable, data failed to load).
+- Build script `npm run data:geo` (reproducible, pinned NE v5.1.2).
+
+**Problems found by testing and fixed**
+- MapLibre 6 worker not found under Next.js → copied to `public/vendor` (TD-007).
+- Map container collapsed to 0 px height (MapLibre forces `position: relative`).
+- Stale tooltip after the camera moved.
+- Mixed 1:50m/1:10m borders did not match → single 1:10m source (TD-004).
+- Overlapping Hong Kong / Macau markers selected the wrong entity.
+
+**Verification**
+- `typecheck` ✅ `lint` ✅ `build` ✅ (all routes static).
+- Automated headless-Chromium checks (dev build): hover tooltip and state;
+  select Brazil, Hong Kong (marker), Greenland (territory), France (frames
+  Europe), Fiji (antimeridian), Gibraltar; ocean click and Escape deselect;
+  minor area (Bir Tawil) not selectable; reset and zoom buttons.
+- Production server: map ready in ~1 s, click selection works, zero console
+  errors, all data/font/worker requests 200, dev hook absent.
+- Desktop 1440×900 and tablet 1024×768 visually checked.
+
 ## Known issues
 
 - Pushing to GitHub requires the Claude GitHub App to be installed on the repository.
 - Vercel project not yet created (requires the owner's account).
+- Map labels and tooltip use Natural Earth names (e.g. "People's Republic of
+  China"); curated display names come with the entity registry (Phase 2).
+- Entities are clickable only on the map; keyboard/search access comes in Phase 5.
+- Automated browser checks live in a scratch script; a committed Playwright
+  test suite is planned for Phase 8.

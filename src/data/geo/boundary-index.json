@@ -1,0 +1,4385 @@
+{
+ "meta": {
+  "source": "Natural Earth admin-0 countries 1:10m",
+  "version": "v5.1.2",
+  "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+  "simplification": "mapshaper -simplify 5% weighted keep-shapes",
+  "entityCount": 243
+ },
+ "entities": {
+  "IDN": {
+   "id": "IDN",
+   "geoName": "Indonesia",
+   "iso2": "ID",
+   "iso3": "IDN",
+   "labelPoint": [
+    101.893,
+    -0.954
+   ],
+   "bounds": [
+    95.197,
+    -9.106,
+    140.977,
+    5.65
+   ],
+   "areaKm2": 1862933,
+   "isSmall": false
+  },
+  "MYS": {
+   "id": "MYS",
+   "geoName": "Malaysia",
+   "iso2": "MY",
+   "iso3": "MYS",
+   "labelPoint": [
+    113.837,
+    2.529
+   ],
+   "bounds": [
+    100.127,
+    0.851,
+    119.274,
+    7.01
+   ],
+   "areaKm2": 327996,
+   "isSmall": false
+  },
+  "CHL": {
+   "id": "CHL",
+   "geoName": "Chile",
+   "iso2": "CL",
+   "iso3": "CHL",
+   "labelPoint": [
+    -72.319,
+    -38.152
+   ],
+   "bounds": [
+    -75.707,
+    -53.875,
+    -67.014,
+    -17.507
+   ],
+   "areaKm2": 723078,
+   "isSmall": false
+  },
+  "BOL": {
+   "id": "BOL",
+   "geoName": "Bolivia",
+   "iso2": "BO",
+   "iso3": "BOL",
+   "labelPoint": [
+    -64.593,
+    -16.666
+   ],
+   "bounds": [
+    -69.666,
+    -22.893,
+    -57.551,
+    -9.681
+   ],
+   "areaKm2": 1090096,
+   "isSmall": false
+  },
+  "PER": {
+   "id": "PER",
+   "geoName": "Peru",
+   "iso2": "PE",
+   "iso3": "PER",
+   "labelPoint": [
+    -72.9,
+    -12.977
+   ],
+   "bounds": [
+    -81.338,
+    -18.338,
+    -68.684,
+    -0.043
+   ],
+   "areaKm2": 1294982,
+   "isSmall": false
+  },
+  "ARG": {
+   "id": "ARG",
+   "geoName": "Argentina",
+   "iso2": "AR",
+   "iso3": "ARG",
+   "labelPoint": [
+    -64.173,
+    -33.501
+   ],
+   "bounds": [
+    -73.573,
+    -52.347,
+    -53.667,
+    -21.792
+   ],
+   "areaKm2": 2783490,
+   "isSmall": false
+  },
+  "CYP": {
+   "id": "CYP",
+   "geoName": "Cyprus",
+   "iso2": "CY",
+   "iso3": "CYP",
+   "labelPoint": [
+    33.084,
+    34.913
+   ],
+   "bounds": [
+    32.329,
+    34.634,
+    33.703,
+    35.187
+   ],
+   "areaKm2": 5248,
+   "isSmall": true
+  },
+  "IND": {
+   "id": "IND",
+   "geoName": "India",
+   "iso2": "IN",
+   "iso3": "IND",
+   "labelPoint": [
+    79.358,
+    22.687
+   ],
+   "bounds": [
+    68.164,
+    8.076,
+    97.334,
+    35.495
+   ],
+   "areaKm2": 3161018,
+   "isSmall": false
+  },
+  "CHN": {
+   "id": "CHN",
+   "geoName": "People's Republic of China",
+   "iso2": "CN",
+   "iso3": "CHN",
+   "labelPoint": [
+    106.337,
+    32.498
+   ],
+   "bounds": [
+    73.602,
+    20.248,
+    134.773,
+    53.568
+   ],
+   "areaKm2": 9371608,
+   "isSmall": false
+  },
+  "ISR": {
+   "id": "ISR",
+   "geoName": "Israel",
+   "iso2": "IL",
+   "iso3": "ISR",
+   "labelPoint": [
+    34.848,
+    30.911
+   ],
+   "bounds": [
+    34.248,
+    29.49,
+    35.888,
+    33.407
+   ],
+   "areaKm2": 22174,
+   "isSmall": false
+  },
+  "PSX": {
+   "id": "PSX",
+   "geoName": "Palestine",
+   "iso2": "PS",
+   "iso3": "PSE",
+   "labelPoint": [
+    35.291,
+    32.047
+   ],
+   "bounds": [
+    34.867,
+    31.345,
+    35.561,
+    32.543
+   ],
+   "areaKm2": 6193,
+   "isSmall": true
+  },
+  "LBN": {
+   "id": "LBN",
+   "geoName": "Lebanon",
+   "iso2": "LB",
+   "iso3": "LBN",
+   "labelPoint": [
+    35.993,
+    34.133
+   ],
+   "bounds": [
+    35.105,
+    33.087,
+    36.604,
+    34.65
+   ],
+   "areaKm2": 10073,
+   "isSmall": true
+  },
+  "ETH": {
+   "id": "ETH",
+   "geoName": "Ethiopia",
+   "iso2": "ET",
+   "iso3": "ETH",
+   "labelPoint": [
+    39.089,
+    8.033
+   ],
+   "bounds": [
+    32.99,
+    3.462,
+    47.979,
+    14.88
+   ],
+   "areaKm2": 1131928,
+   "isSmall": false
+  },
+  "SDS": {
+   "id": "SDS",
+   "geoName": "South Sudan",
+   "iso2": "SS",
+   "iso3": "SSD",
+   "labelPoint": [
+    30.39,
+    7.23
+   ],
+   "bounds": [
+    24.131,
+    3.49,
+    35.921,
+    12.216
+   ],
+   "areaKm2": 629688,
+   "isSmall": false
+  },
+  "SOM": {
+   "id": "SOM",
+   "geoName": "Somalia",
+   "iso2": "SO",
+   "iso3": "SOM",
+   "labelPoint": [
+    45.192,
+    3.569
+   ],
+   "bounds": [
+    40.965,
+    -1.696,
+    51.293,
+    11.989
+   ],
+   "areaKm2": 473798,
+   "isSmall": false
+  },
+  "KEN": {
+   "id": "KEN",
+   "geoName": "Kenya",
+   "iso2": "KE",
+   "iso3": "KEN",
+   "labelPoint": [
+    37.908,
+    0.549
+   ],
+   "bounds": [
+    33.894,
+    -4.678,
+    41.885,
+    4.982
+   ],
+   "areaKm2": 588710,
+   "isSmall": false
+  },
+  "MWI": {
+   "id": "MWI",
+   "geoName": "Malawi",
+   "iso2": "MW",
+   "iso3": "MWI",
+   "labelPoint": [
+    33.608,
+    -13.387
+   ],
+   "bounds": [
+    32.723,
+    -17.124,
+    35.904,
+    -9.408
+   ],
+   "areaKm2": 119118,
+   "isSmall": false
+  },
+  "TZA": {
+   "id": "TZA",
+   "geoName": "Tanzania",
+   "iso2": "TZ",
+   "iso3": "TZA",
+   "labelPoint": [
+    34.959,
+    -6.052
+   ],
+   "bounds": [
+    29.321,
+    -11.731,
+    40.437,
+    -1.003
+   ],
+   "areaKm2": 944250,
+   "isSmall": false
+  },
+  "SYR": {
+   "id": "SYR",
+   "geoName": "Syria",
+   "iso2": "SY",
+   "iso3": "SYR",
+   "labelPoint": [
+    38.278,
+    35.007
+   ],
+   "bounds": [
+    35.758,
+    32.317,
+    42.357,
+    37.306
+   ],
+   "areaKm2": 185879,
+   "isSmall": false
+  },
+  "SOL": {
+   "id": "SOL",
+   "geoName": "Somaliland",
+   "iso2": null,
+   "iso3": null,
+   "labelPoint": [
+    46.732,
+    9.444
+   ],
+   "bounds": [
+    42.7,
+    7.997,
+    48.939,
+    11.488
+   ],
+   "areaKm2": 167864,
+   "isSmall": false
+  },
+  "FRA": {
+   "id": "FRA",
+   "geoName": "France",
+   "iso2": "FR",
+   "iso3": "FRA",
+   "labelPoint": [
+    2.552,
+    46.696
+   ],
+   "bounds": [
+    -4.783,
+    42.341,
+    8.189,
+    51.088
+   ],
+   "areaKm2": 635249,
+   "isSmall": false
+  },
+  "SUR": {
+   "id": "SUR",
+   "geoName": "Suriname",
+   "iso2": "SR",
+   "iso3": "SUR",
+   "labelPoint": [
+    -55.911,
+    4.144
+   ],
+   "bounds": [
+    -58.068,
+    1.834,
+    -53.986,
+    6.012
+   ],
+   "areaKm2": 146406,
+   "isSmall": false
+  },
+  "GUY": {
+   "id": "GUY",
+   "geoName": "Guyana",
+   "iso2": "GY",
+   "iso3": "GUY",
+   "labelPoint": [
+    -58.943,
+    5.124
+   ],
+   "bounds": [
+    -61.38,
+    1.218,
+    -56.482,
+    8.558
+   ],
+   "areaKm2": 211693,
+   "isSmall": false
+  },
+  "KOR": {
+   "id": "KOR",
+   "geoName": "South Korea",
+   "iso2": "KR",
+   "iso3": "KOR",
+   "labelPoint": [
+    128.13,
+    36.385
+   ],
+   "bounds": [
+    126.131,
+    34.349,
+    129.543,
+    38.624
+   ],
+   "areaKm2": 96540,
+   "isSmall": false
+  },
+  "PRK": {
+   "id": "PRK",
+   "geoName": "North Korea",
+   "iso2": "KP",
+   "iso3": "PRK",
+   "labelPoint": [
+    126.445,
+    39.885
+   ],
+   "bounds": [
+    124.37,
+    37.738,
+    130.7,
+    42.996
+   ],
+   "areaKm2": 122603,
+   "isSmall": false
+  },
+  "MAR": {
+   "id": "MAR",
+   "geoName": "Morocco",
+   "iso2": "MA",
+   "iso3": "MAR",
+   "labelPoint": [
+    -7.187,
+    31.651
+   ],
+   "bounds": [
+    -17.014,
+    21.42,
+    -1.048,
+    35.925
+   ],
+   "areaKm2": 592217,
+   "isSmall": false
+  },
+  "SAH": {
+   "id": "SAH",
+   "geoName": "Western Sahara",
+   "iso2": "EH",
+   "iso3": "ESH",
+   "labelPoint": [
+    -12.63,
+    23.968
+   ],
+   "bounds": [
+    -17.1,
+    20.767,
+    -8.681,
+    27.661
+   ],
+   "areaKm2": 90911,
+   "isSmall": false
+  },
+  "CRI": {
+   "id": "CRI",
+   "geoName": "Costa Rica",
+   "iso2": "CR",
+   "iso3": "CRI",
+   "labelPoint": [
+    -84.078,
+    10.065
+   ],
+   "bounds": [
+    -85.862,
+    8.035,
+    -82.574,
+    11.196
+   ],
+   "areaKm2": 51328,
+   "isSmall": false
+  },
+  "NIC": {
+   "id": "NIC",
+   "geoName": "Nicaragua",
+   "iso2": "NI",
+   "iso3": "NIC",
+   "labelPoint": [
+    -85.069,
+    12.671
+   ],
+   "bounds": [
+    -87.647,
+    10.718,
+    -83.13,
+    15.031
+   ],
+   "areaKm2": 128619,
+   "isSmall": false
+  },
+  "COG": {
+   "id": "COG",
+   "geoName": "Republic of the Congo",
+   "iso2": "CG",
+   "iso3": "COG",
+   "labelPoint": [
+    15.9,
+    0.142
+   ],
+   "bounds": [
+    11.114,
+    -5.02,
+    18.626,
+    3.708
+   ],
+   "areaKm2": 346959,
+   "isSmall": false
+  },
+  "COD": {
+   "id": "COD",
+   "geoName": "Democratic Republic of the Congo",
+   "iso2": "CD",
+   "iso3": "COD",
+   "labelPoint": [
+    23.459,
+    -1.858
+   ],
+   "bounds": [
+    12.211,
+    -13.434,
+    31.267,
+    5.375
+   ],
+   "areaKm2": 2335224,
+   "isSmall": false
+  },
+  "BTN": {
+   "id": "BTN",
+   "geoName": "Bhutan",
+   "iso2": "BT",
+   "iso3": "BTN",
+   "labelPoint": [
+    90.04,
+    27.537
+   ],
+   "bounds": [
+    88.73,
+    26.701,
+    92.085,
+    28.335
+   ],
+   "areaKm2": 40517,
+   "isSmall": false
+  },
+  "UKR": {
+   "id": "UKR",
+   "geoName": "Ukraine",
+   "iso2": "UA",
+   "iso3": "UKR",
+   "labelPoint": [
+    32.141,
+    49.725
+   ],
+   "bounds": [
+    22.133,
+    45.216,
+    40.142,
+    52.369
+   ],
+   "areaKm2": 570998,
+   "isSmall": false
+  },
+  "BLR": {
+   "id": "BLR",
+   "geoName": "Belarus",
+   "iso2": "BY",
+   "iso3": "BLR",
+   "labelPoint": [
+    28.418,
+    53.822
+   ],
+   "bounds": [
+    23.166,
+    51.305,
+    32.72,
+    56.142
+   ],
+   "areaKm2": 207057,
+   "isSmall": false
+  },
+  "NAM": {
+   "id": "NAM",
+   "geoName": "Namibia",
+   "iso2": "NA",
+   "iso3": "NAM",
+   "labelPoint": [
+    17.108,
+    -20.575
+   ],
+   "bounds": [
+    11.718,
+    -28.959,
+    25.26,
+    -16.951
+   ],
+   "areaKm2": 824913,
+   "isSmall": false
+  },
+  "ZAF": {
+   "id": "ZAF",
+   "geoName": "South Africa",
+   "iso2": "ZA",
+   "iso3": "ZAF",
+   "labelPoint": [
+    23.666,
+    -29.709
+   ],
+   "bounds": [
+    16.487,
+    -34.809,
+    32.893,
+    -22.131
+   ],
+   "areaKm2": 1220883,
+   "isSmall": false
+  },
+  "MAF": {
+   "id": "MAF",
+   "geoName": "Saint Martin",
+   "iso2": "MF",
+   "iso3": "MAF",
+   "labelPoint": [
+    -63.049,
+    18.081
+   ],
+   "bounds": [
+    -63.107,
+    18.033,
+    -63.018,
+    18.122
+   ],
+   "areaKm2": 47,
+   "isSmall": true
+  },
+  "SXM": {
+   "id": "SXM",
+   "geoName": "Sint Maarten",
+   "iso2": "SX",
+   "iso3": "SXM",
+   "labelPoint": [
+    -63.07,
+    18.041
+   ],
+   "bounds": [
+    -63.107,
+    18.033,
+    -63.018,
+    18.062
+   ],
+   "areaKm2": 12,
+   "isSmall": true
+  },
+  "OMN": {
+   "id": "OMN",
+   "geoName": "Oman",
+   "iso2": "OM",
+   "iso3": "OMN",
+   "labelPoint": [
+    57.337,
+    22.12
+   ],
+   "bounds": [
+    51.979,
+    16.642,
+    59.845,
+    24.978
+   ],
+   "areaKm2": 311146,
+   "isSmall": false
+  },
+  "UZB": {
+   "id": "UZB",
+   "geoName": "Uzbekistan",
+   "iso2": "UZ",
+   "iso3": "UZB",
+   "labelPoint": [
+    64.005,
+    41.694
+   ],
+   "bounds": [
+    55.977,
+    37.189,
+    73.118,
+    45.559
+   ],
+   "areaKm2": 446382,
+   "isSmall": false
+  },
+  "KAZ": {
+   "id": "KAZ",
+   "geoName": "Kazakhstan",
+   "iso2": "KZ",
+   "iso3": "KAZ",
+   "labelPoint": [
+    68.686,
+    49.054
+   ],
+   "bounds": [
+    46.479,
+    40.585,
+    87.324,
+    55.385
+   ],
+   "areaKm2": 2713403,
+   "isSmall": false
+  },
+  "TJK": {
+   "id": "TJK",
+   "geoName": "Tajikistan",
+   "iso2": "TJ",
+   "iso3": "TJK",
+   "labelPoint": [
+    72.587,
+    38.2
+   ],
+   "bounds": [
+    67.378,
+    36.699,
+    75.164,
+    41.026
+   ],
+   "areaKm2": 141890,
+   "isSmall": false
+  },
+  "LTU": {
+   "id": "LTU",
+   "geoName": "Lithuania",
+   "iso2": "LT",
+   "iso3": "LTU",
+   "labelPoint": [
+    24.09,
+    55.104
+   ],
+   "bounds": [
+    21.053,
+    53.887,
+    26.769,
+    56.439
+   ],
+   "areaKm2": 64294,
+   "isSmall": false
+  },
+  "BRA": {
+   "id": "BRA",
+   "geoName": "Brazil",
+   "iso2": "BR",
+   "iso3": "BRA",
+   "labelPoint": [
+    -49.559,
+    -12.099
+   ],
+   "bounds": [
+    -73.979,
+    -33.741,
+    -34.797,
+    5.267
+   ],
+   "areaKm2": 8505085,
+   "isSmall": false
+  },
+  "URY": {
+   "id": "URY",
+   "geoName": "Uruguay",
+   "iso2": "UY",
+   "iso3": "URY",
+   "labelPoint": [
+    -55.967,
+    -32.961
+   ],
+   "bounds": [
+    -58.435,
+    -34.97,
+    -53.127,
+    -30.102
+   ],
+   "areaKm2": 177867,
+   "isSmall": false
+  },
+  "MNG": {
+   "id": "MNG",
+   "geoName": "Mongolia",
+   "iso2": "MN",
+   "iso3": "MNG",
+   "labelPoint": [
+    104.15,
+    45.997
+   ],
+   "bounds": [
+    87.757,
+    41.596,
+    119.904,
+    52.107
+   ],
+   "areaKm2": 1560500,
+   "isSmall": false
+  },
+  "RUS": {
+   "id": "RUS",
+   "geoName": "Russia",
+   "iso2": "RU",
+   "iso3": "RUS",
+   "labelPoint": [
+    44.686,
+    58.249
+   ],
+   "bounds": [
+    27.353,
+    41.193,
+    180,
+    77.733
+   ],
+   "areaKm2": 16870008,
+   "isSmall": false
+  },
+  "CZE": {
+   "id": "CZE",
+   "geoName": "Czech Republic",
+   "iso2": "CZ",
+   "iso3": "CZE",
+   "labelPoint": [
+    15.378,
+    49.882
+   ],
+   "bounds": [
+    12.107,
+    48.558,
+    18.833,
+    51.017
+   ],
+   "areaKm2": 78799,
+   "isSmall": false
+  },
+  "DEU": {
+   "id": "DEU",
+   "geoName": "Germany",
+   "iso2": "DE",
+   "iso3": "DEU",
+   "labelPoint": [
+    9.678,
+    50.962
+   ],
+   "bounds": [
+    5.928,
+    47.302,
+    15.019,
+    54.906
+   ],
+   "areaKm2": 354904,
+   "isSmall": false
+  },
+  "EST": {
+   "id": "EST",
+   "geoName": "Estonia",
+   "iso2": "EE",
+   "iso3": "EST",
+   "labelPoint": [
+    25.867,
+    58.725
+   ],
+   "bounds": [
+    23.422,
+    57.516,
+    28.186,
+    59.629
+   ],
+   "areaKm2": 44898,
+   "isSmall": false
+  },
+  "LVA": {
+   "id": "LVA",
+   "geoName": "Latvia",
+   "iso2": "LV",
+   "iso3": "LVA",
+   "labelPoint": [
+    25.459,
+    57.067
+   ],
+   "bounds": [
+    20.969,
+    55.667,
+    28.215,
+    58.059
+   ],
+   "areaKm2": 64273,
+   "isSmall": false
+  },
+  "NOR": {
+   "id": "NOR",
+   "geoName": "Norway",
+   "iso2": "NO",
+   "iso3": "NOR",
+   "labelPoint": [
+    9.68,
+    61.357
+   ],
+   "bounds": [
+    4.964,
+    58.018,
+    31.063,
+    71.097
+   ],
+   "areaKm2": 381310,
+   "isSmall": false
+  },
+  "SWE": {
+   "id": "SWE",
+   "geoName": "Sweden",
+   "iso2": "SE",
+   "iso3": "SWE",
+   "labelPoint": [
+    19.017,
+    65.859
+   ],
+   "bounds": [
+    11.108,
+    55.346,
+    24.163,
+    69.036
+   ],
+   "areaKm2": 440917,
+   "isSmall": false
+  },
+  "FIN": {
+   "id": "FIN",
+   "geoName": "Finland",
+   "iso2": "FI",
+   "iso3": "FIN",
+   "labelPoint": [
+    27.276,
+    63.252
+   ],
+   "bounds": [
+    20.623,
+    59.898,
+    31.57,
+    70.075
+   ],
+   "areaKm2": 329567,
+   "isSmall": false
+  },
+  "VNM": {
+   "id": "VNM",
+   "geoName": "Vietnam",
+   "iso2": "VN",
+   "iso3": "VNM",
+   "labelPoint": [
+    105.387,
+    21.715
+   ],
+   "bounds": [
+    102.119,
+    8.566,
+    109.465,
+    23.318
+   ],
+   "areaKm2": 329463,
+   "isSmall": false
+  },
+  "KHM": {
+   "id": "KHM",
+   "geoName": "Cambodia",
+   "iso2": "KH",
+   "iso3": "KHM",
+   "labelPoint": [
+    104.505,
+    12.648
+   ],
+   "bounds": [
+    102.328,
+    10.42,
+    107.607,
+    14.705
+   ],
+   "areaKm2": 181587,
+   "isSmall": false
+  },
+  "LUX": {
+   "id": "LUX",
+   "geoName": "Luxembourg",
+   "iso2": "LU",
+   "iso3": "LUX",
+   "labelPoint": [
+    6.078,
+    49.734
+   ],
+   "bounds": [
+    5.715,
+    49.441,
+    6.5,
+    50.166
+   ],
+   "areaKm2": 2667,
+   "isSmall": true
+  },
+  "ARE": {
+   "id": "ARE",
+   "geoName": "United Arab Emirates",
+   "iso2": "AE",
+   "iso3": "ARE",
+   "labelPoint": [
+    54.547,
+    23.466
+   ],
+   "bounds": [
+    51.569,
+    22.621,
+    56.383,
+    26.061
+   ],
+   "areaKm2": 70670,
+   "isSmall": false
+  },
+  "BEL": {
+   "id": "BEL",
+   "geoName": "Belgium",
+   "iso2": "BE",
+   "iso3": "BEL",
+   "labelPoint": [
+    4.8,
+    50.785
+   ],
+   "bounds": [
+    2.522,
+    49.495,
+    6.338,
+    51.486
+   ],
+   "areaKm2": 31133,
+   "isSmall": false
+  },
+  "GEO": {
+   "id": "GEO",
+   "geoName": "Georgia",
+   "iso2": "GE",
+   "iso3": "GEO",
+   "labelPoint": [
+    43.736,
+    41.87
+   ],
+   "bounds": [
+    39.986,
+    41.045,
+    46.695,
+    43.576
+   ],
+   "areaKm2": 69664,
+   "isSmall": false
+  },
+  "MKD": {
+   "id": "MKD",
+   "geoName": "North Macedonia",
+   "iso2": "MK",
+   "iso3": "MKD",
+   "labelPoint": [
+    21.556,
+    41.558
+   ],
+   "bounds": [
+    20.444,
+    40.849,
+    23.01,
+    42.333
+   ],
+   "areaKm2": 25637,
+   "isSmall": false
+  },
+  "ALB": {
+   "id": "ALB",
+   "geoName": "Albania",
+   "iso2": "AL",
+   "iso3": "ALB",
+   "labelPoint": [
+    20.114,
+    40.655
+   ],
+   "bounds": [
+    19.272,
+    39.64,
+    21.037,
+    42.585
+   ],
+   "areaKm2": 27814,
+   "isSmall": false
+  },
+  "AZE": {
+   "id": "AZE",
+   "geoName": "Azerbaijan",
+   "iso2": "AZ",
+   "iso3": "AZE",
+   "labelPoint": [
+    47.211,
+    40.402
+   ],
+   "bounds": [
+    45.002,
+    38.396,
+    50.336,
+    41.89
+   ],
+   "areaKm2": 85733,
+   "isSmall": false
+  },
+  "KOS": {
+   "id": "KOS",
+   "geoName": "Kosovo",
+   "iso2": "XK",
+   "iso3": null,
+   "labelPoint": [
+    20.861,
+    42.594
+   ],
+   "bounds": [
+    20.065,
+    41.873,
+    21.739,
+    43.185
+   ],
+   "areaKm2": 10867,
+   "isSmall": true
+  },
+  "TUR": {
+   "id": "TUR",
+   "geoName": "Turkey",
+   "iso2": "TR",
+   "iso3": "TUR",
+   "labelPoint": [
+    34.508,
+    39.345
+   ],
+   "bounds": [
+    26.153,
+    35.82,
+    44.807,
+    42.022
+   ],
+   "areaKm2": 779093,
+   "isSmall": false
+  },
+  "ESP": {
+   "id": "ESP",
+   "geoName": "Spain",
+   "iso2": "ES",
+   "iso3": "ESP",
+   "labelPoint": [
+    -3.465,
+    40.091
+   ],
+   "bounds": [
+    -9.251,
+    36.006,
+    3.236,
+    43.743
+   ],
+   "areaKm2": 504743,
+   "isSmall": false
+  },
+  "LAO": {
+   "id": "LAO",
+   "geoName": "Laos",
+   "iso2": "LA",
+   "iso3": "LAO",
+   "labelPoint": [
+    102.534,
+    19.432
+   ],
+   "bounds": [
+    100.099,
+    13.915,
+    107.658,
+    22.446
+   ],
+   "areaKm2": 229087,
+   "isSmall": false
+  },
+  "KGZ": {
+   "id": "KGZ",
+   "geoName": "Kyrgyzstan",
+   "iso2": "KG",
+   "iso3": "KGZ",
+   "labelPoint": [
+    74.533,
+    41.669
+   ],
+   "bounds": [
+    69.226,
+    39.241,
+    80.21,
+    43.216
+   ],
+   "areaKm2": 198981,
+   "isSmall": false
+  },
+  "ARM": {
+   "id": "ARM",
+   "geoName": "Armenia",
+   "iso2": "AM",
+   "iso3": "ARM",
+   "labelPoint": [
+    44.801,
+    40.459
+   ],
+   "bounds": [
+    43.44,
+    38.864,
+    46.598,
+    41.29
+   ],
+   "areaKm2": 29641,
+   "isSmall": false
+  },
+  "DNK": {
+   "id": "DNK",
+   "geoName": "Denmark",
+   "iso2": "DK",
+   "iso3": "DNK",
+   "labelPoint": [
+    9.018,
+    55.967
+   ],
+   "bounds": [
+    8.094,
+    54.81,
+    10.964,
+    57.591
+   ],
+   "areaKm2": 39859,
+   "isSmall": false
+  },
+  "LBY": {
+   "id": "LBY",
+   "geoName": "Libya",
+   "iso2": "LY",
+   "iso3": "LBY",
+   "labelPoint": [
+    18.011,
+    26.639
+   ],
+   "bounds": [
+    9.287,
+    19.496,
+    25.151,
+    33.181
+   ],
+   "areaKm2": 1626733,
+   "isSmall": false
+  },
+  "TUN": {
+   "id": "TUN",
+   "geoName": "Tunisia",
+   "iso2": "TN",
+   "iso3": "TUN",
+   "labelPoint": [
+    9.008,
+    33.687
+   ],
+   "bounds": [
+    7.48,
+    30.229,
+    11.564,
+    37.335
+   ],
+   "areaKm2": 156540,
+   "isSmall": false
+  },
+  "ROU": {
+   "id": "ROU",
+   "geoName": "Romania",
+   "iso2": "RO",
+   "iso3": "ROU",
+   "labelPoint": [
+    24.973,
+    45.733
+   ],
+   "bounds": [
+    20.243,
+    43.654,
+    29.659,
+    48.259
+   ],
+   "areaKm2": 235993,
+   "isSmall": false
+  },
+  "HUN": {
+   "id": "HUN",
+   "geoName": "Hungary",
+   "iso2": "HU",
+   "iso3": "HUN",
+   "labelPoint": [
+    19.448,
+    47.087
+   ],
+   "bounds": [
+    16.094,
+    45.743,
+    22.878,
+    48.569
+   ],
+   "areaKm2": 92608,
+   "isSmall": false
+  },
+  "SVK": {
+   "id": "SVK",
+   "geoName": "Slovakia",
+   "iso2": "SK",
+   "iso3": "SVK",
+   "labelPoint": [
+    19.05,
+    48.734
+   ],
+   "bounds": [
+    16.844,
+    47.75,
+    22.54,
+    49.602
+   ],
+   "areaKm2": 48242,
+   "isSmall": false
+  },
+  "POL": {
+   "id": "POL",
+   "geoName": "Poland",
+   "iso2": "PL",
+   "iso3": "POL",
+   "labelPoint": [
+    19.49,
+    51.99
+   ],
+   "bounds": [
+    14.144,
+    49.046,
+    24.106,
+    54.838
+   ],
+   "areaKm2": 312297,
+   "isSmall": false
+  },
+  "IRL": {
+   "id": "IRL",
+   "geoName": "Ireland",
+   "iso2": "IE",
+   "iso3": "IRL",
+   "labelPoint": [
+    -7.799,
+    53.079
+   ],
+   "bounds": [
+    -10.276,
+    51.446,
+    -5.997,
+    55.373
+   ],
+   "areaKm2": 69498,
+   "isSmall": false
+  },
+  "GBR": {
+   "id": "GBR",
+   "geoName": "United Kingdom",
+   "iso2": "GB",
+   "iso3": "GBR",
+   "labelPoint": [
+    -2.116,
+    54.403
+   ],
+   "bounds": [
+    -6.003,
+    49.967,
+    1.771,
+    58.661
+   ],
+   "areaKm2": 239817,
+   "isSmall": false
+  },
+  "GRC": {
+   "id": "GRC",
+   "geoName": "Greece",
+   "iso2": "GR",
+   "iso3": "GRC",
+   "labelPoint": [
+    21.726,
+    39.493
+   ],
+   "bounds": [
+    20,
+    36.452,
+    26.637,
+    41.713
+   ],
+   "areaKm2": 124156,
+   "isSmall": false
+  },
+  "ZMB": {
+   "id": "ZMB",
+   "geoName": "Zambia",
+   "iso2": "ZM",
+   "iso3": "ZMB",
+   "labelPoint": [
+    26.395,
+    -14.661
+   ],
+   "bounds": [
+    21.98,
+    -18.066,
+    33.674,
+    -8.194
+   ],
+   "areaKm2": 755153,
+   "isSmall": false
+  },
+  "SLE": {
+   "id": "SLE",
+   "geoName": "Sierra Leone",
+   "iso2": "SL",
+   "iso3": "SLE",
+   "labelPoint": [
+    -11.764,
+    8.617
+   ],
+   "bounds": [
+    -13.301,
+    6.919,
+    -10.282,
+    9.996
+   ],
+   "areaKm2": 72021,
+   "isSmall": false
+  },
+  "GIN": {
+   "id": "GIN",
+   "geoName": "Guinea",
+   "iso2": "GN",
+   "iso3": "GIN",
+   "labelPoint": [
+    -10.016,
+    10.619
+   ],
+   "bounds": [
+    -15.021,
+    7.238,
+    -7.69,
+    12.673
+   ],
+   "areaKm2": 244897,
+   "isSmall": false
+  },
+  "LBR": {
+   "id": "LBR",
+   "geoName": "Liberia",
+   "iso2": "LR",
+   "iso3": "LBR",
+   "labelPoint": [
+    -9.46,
+    6.447
+   ],
+   "bounds": [
+    -11.476,
+    4.353,
+    -7.394,
+    8.487
+   ],
+   "areaKm2": 95807,
+   "isSmall": false
+  },
+  "CAF": {
+   "id": "CAF",
+   "geoName": "Central African Republic",
+   "iso2": "CF",
+   "iso3": "CAF",
+   "labelPoint": [
+    20.907,
+    6.99
+   ],
+   "bounds": [
+    14.398,
+    2.236,
+    27.441,
+    11.001
+   ],
+   "areaKm2": 620454,
+   "isSmall": false
+  },
+  "SDN": {
+   "id": "SDN",
+   "geoName": "Sudan",
+   "iso2": "SD",
+   "iso3": "SDN",
+   "labelPoint": [
+    29.261,
+    16.331
+   ],
+   "bounds": [
+    21.809,
+    8.689,
+    38.602,
+    22.188
+   ],
+   "areaKm2": 1861810,
+   "isSmall": false
+  },
+  "DJI": {
+   "id": "DJI",
+   "geoName": "Djibouti",
+   "iso2": "DJ",
+   "iso3": "DJI",
+   "labelPoint": [
+    42.499,
+    11.976
+   ],
+   "bounds": [
+    41.749,
+    10.971,
+    43.411,
+    12.708
+   ],
+   "areaKm2": 22052,
+   "isSmall": false
+  },
+  "ERI": {
+   "id": "ERI",
+   "geoName": "Eritrea",
+   "iso2": "ER",
+   "iso3": "ERI",
+   "labelPoint": [
+    38.286,
+    15.787
+   ],
+   "bounds": [
+    36.424,
+    12.36,
+    43.118,
+    18.005
+   ],
+   "areaKm2": 122960,
+   "isSmall": false
+  },
+  "AUT": {
+   "id": "AUT",
+   "geoName": "Austria",
+   "iso2": "AT",
+   "iso3": "AUT",
+   "labelPoint": [
+    14.131,
+    47.519
+   ],
+   "bounds": [
+    9.521,
+    46.418,
+    17.148,
+    49.008
+   ],
+   "areaKm2": 84366,
+   "isSmall": false
+  },
+  "IRQ": {
+   "id": "IRQ",
+   "geoName": "Iraq",
+   "iso2": "IQ",
+   "iso3": "IRQ",
+   "labelPoint": [
+    43.262,
+    33.094
+   ],
+   "bounds": [
+    38.775,
+    29.063,
+    48.531,
+    37.375
+   ],
+   "areaKm2": 437372,
+   "isSmall": false
+  },
+  "ITA": {
+   "id": "ITA",
+   "geoName": "Italy",
+   "iso2": "IT",
+   "iso3": "ITA",
+   "labelPoint": [
+    11.077,
+    44.732
+   ],
+   "bounds": [
+    6.603,
+    37.925,
+    18.517,
+    47.038
+   ],
+   "areaKm2": 299826,
+   "isSmall": false
+  },
+  "CHE": {
+   "id": "CHE",
+   "geoName": "Switzerland",
+   "iso2": "CH",
+   "iso3": "CHE",
+   "labelPoint": [
+    7.464,
+    46.719
+   ],
+   "bounds": [
+    6.064,
+    45.88,
+    10.454,
+    47.801
+   ],
+   "areaKm2": 40644,
+   "isSmall": false
+  },
+  "IRN": {
+   "id": "IRN",
+   "geoName": "Iran",
+   "iso2": "IR",
+   "iso3": "IRN",
+   "labelPoint": [
+    54.931,
+    32.166
+   ],
+   "bounds": [
+    44.061,
+    25.059,
+    63.265,
+    39.766
+   ],
+   "areaKm2": 1622952,
+   "isSmall": false
+  },
+  "NLD": {
+   "id": "NLD",
+   "geoName": "Netherlands",
+   "iso2": "NL",
+   "iso3": "NLD",
+   "labelPoint": [
+    5.611,
+    52.422
+   ],
+   "bounds": [
+    3.535,
+    50.75,
+    7.195,
+    53.461
+   ],
+   "areaKm2": 36552,
+   "isSmall": false
+  },
+  "LIE": {
+   "id": "LIE",
+   "geoName": "Liechtenstein",
+   "iso2": "LI",
+   "iso3": "LIE",
+   "labelPoint": [
+    9.559,
+    47.111
+   ],
+   "bounds": [
+    9.485,
+    47.057,
+    9.581,
+    47.263
+   ],
+   "areaKm2": 53,
+   "isSmall": true
+  },
+  "CIV": {
+   "id": "CIV",
+   "geoName": "Ivory Coast",
+   "iso2": "CI",
+   "iso3": "CIV",
+   "labelPoint": [
+    -5.569,
+    7.491
+   ],
+   "bounds": [
+    -8.566,
+    4.344,
+    -2.506,
+    10.723
+   ],
+   "areaKm2": 322765,
+   "isSmall": false
+  },
+  "SRB": {
+   "id": "SRB",
+   "geoName": "Serbia",
+   "iso2": "RS",
+   "iso3": "SRB",
+   "labelPoint": [
+    20.788,
+    44.19
+   ],
+   "bounds": [
+    18.845,
+    42.246,
+    22.935,
+    46.164
+   ],
+   "areaKm2": 77240,
+   "isSmall": false
+  },
+  "MLI": {
+   "id": "MLI",
+   "geoName": "Mali",
+   "iso2": "ML",
+   "iso3": "MLI",
+   "labelPoint": [
+    -2.038,
+    18.693
+   ],
+   "bounds": [
+    -12.264,
+    10.162,
+    4.236,
+    24.995
+   ],
+   "areaKm2": 1257254,
+   "isSmall": false
+  },
+  "SEN": {
+   "id": "SEN",
+   "geoName": "Senegal",
+   "iso2": "SN",
+   "iso3": "SEN",
+   "labelPoint": [
+    -14.779,
+    15.138
+   ],
+   "bounds": [
+    -17.371,
+    12.306,
+    -11.388,
+    16.643
+   ],
+   "areaKm2": 197592,
+   "isSmall": false
+  },
+  "NGA": {
+   "id": "NGA",
+   "geoName": "Nigeria",
+   "iso2": "NG",
+   "iso3": "NGA",
+   "labelPoint": [
+    7.503,
+    9.44
+   ],
+   "bounds": [
+    2.672,
+    4.278,
+    14.67,
+    13.873
+   ],
+   "areaKm2": 912784,
+   "isSmall": false
+  },
+  "BEN": {
+   "id": "BEN",
+   "geoName": "Benin",
+   "iso2": "BJ",
+   "iso3": "BEN",
+   "labelPoint": [
+    2.352,
+    10.325
+   ],
+   "bounds": [
+    0.769,
+    6.214,
+    3.837,
+    12.399
+   ],
+   "areaKm2": 116696,
+   "isSmall": false
+  },
+  "AGO": {
+   "id": "AGO",
+   "geoName": "Angola",
+   "iso2": "AO",
+   "iso3": "AGO",
+   "labelPoint": [
+    17.984,
+    -12.183
+   ],
+   "bounds": [
+    11.737,
+    -18.031,
+    24.061,
+    -5.842
+   ],
+   "areaKm2": 1249297,
+   "isSmall": false
+  },
+  "HRV": {
+   "id": "HRV",
+   "geoName": "Croatia",
+   "iso2": "HR",
+   "iso3": "HRV",
+   "labelPoint": [
+    16.372,
+    45.806
+   ],
+   "bounds": [
+    13.513,
+    42.942,
+    19.29,
+    46.547
+   ],
+   "areaKm2": 51899,
+   "isSmall": false
+  },
+  "SVN": {
+   "id": "SVN",
+   "geoName": "Slovenia",
+   "iso2": "SI",
+   "iso3": "SVN",
+   "labelPoint": [
+    14.915,
+    46.061
+   ],
+   "bounds": [
+    13.365,
+    45.424,
+    16.515,
+    46.864
+   ],
+   "areaKm2": 20246,
+   "isSmall": false
+  },
+  "QAT": {
+   "id": "QAT",
+   "geoName": "Qatar",
+   "iso2": "QA",
+   "iso3": "QAT",
+   "labelPoint": [
+    51.144,
+    25.237
+   ],
+   "bounds": [
+    50.751,
+    24.568,
+    51.617,
+    26.16
+   ],
+   "areaKm2": 10982,
+   "isSmall": true
+  },
+  "SAU": {
+   "id": "SAU",
+   "geoName": "Saudi Arabia",
+   "iso2": "SA",
+   "iso3": "SAU",
+   "labelPoint": [
+    44.7,
+    23.807
+   ],
+   "bounds": [
+    34.627,
+    16.371,
+    55.638,
+    32.118
+   ],
+   "areaKm2": 1924853,
+   "isSmall": false
+  },
+  "BWA": {
+   "id": "BWA",
+   "geoName": "Botswana",
+   "iso2": "BW",
+   "iso3": "BWA",
+   "labelPoint": [
+    24.179,
+    -22.103
+   ],
+   "bounds": [
+    19.978,
+    -26.889,
+    29.35,
+    -17.794
+   ],
+   "areaKm2": 580521,
+   "isSmall": false
+  },
+  "ZWE": {
+   "id": "ZWE",
+   "geoName": "Zimbabwe",
+   "iso2": "ZW",
+   "iso3": "ZWE",
+   "labelPoint": [
+    29.925,
+    -18.912
+   ],
+   "bounds": [
+    25.226,
+    -22.397,
+    33.035,
+    -15.615
+   ],
+   "areaKm2": 390058,
+   "isSmall": false
+  },
+  "PAK": {
+   "id": "PAK",
+   "geoName": "Pakistan",
+   "iso2": "PK",
+   "iso3": "PAK",
+   "labelPoint": [
+    68.546,
+    29.328
+   ],
+   "bounds": [
+    60.844,
+    23.734,
+    77.049,
+    37.054
+   ],
+   "areaKm2": 873672,
+   "isSmall": false
+  },
+  "BGR": {
+   "id": "BGR",
+   "geoName": "Bulgaria",
+   "iso2": "BG",
+   "iso3": "BGR",
+   "labelPoint": [
+    25.157,
+    42.509
+   ],
+   "bounds": [
+    22.345,
+    41.239,
+    28.604,
+    44.228
+   ],
+   "areaKm2": 112798,
+   "isSmall": false
+  },
+  "THA": {
+   "id": "THA",
+   "geoName": "Thailand",
+   "iso2": "TH",
+   "iso3": "THA",
+   "labelPoint": [
+    101.073,
+    15.46
+   ],
+   "bounds": [
+    97.438,
+    5.638,
+    105.651,
+    20.444
+   ],
+   "areaKm2": 515666,
+   "isSmall": false
+  },
+  "SMR": {
+   "id": "SMR",
+   "geoName": "San Marino",
+   "iso2": "SM",
+   "iso3": "SMR",
+   "labelPoint": [
+    12.441,
+    43.934
+   ],
+   "bounds": [
+    12.386,
+    43.892,
+    12.49,
+    43.967
+   ],
+   "areaKm2": 35,
+   "isSmall": true
+  },
+  "HTI": {
+   "id": "HTI",
+   "geoName": "Haiti",
+   "iso2": "HT",
+   "iso3": "HTI",
+   "labelPoint": [
+    -72.224,
+    19.264
+   ],
+   "bounds": [
+    -74.489,
+    18.039,
+    -71.639,
+    19.944
+   ],
+   "areaKm2": 26346,
+   "isSmall": false
+  },
+  "DOM": {
+   "id": "DOM",
+   "geoName": "Dominican Republic",
+   "iso2": "DO",
+   "iso3": "DOM",
+   "labelPoint": [
+    -70.654,
+    19.104
+   ],
+   "bounds": [
+    -72.001,
+    17.605,
+    -68.356,
+    19.938
+   ],
+   "areaKm2": 47847,
+   "isSmall": false
+  },
+  "TCD": {
+   "id": "TCD",
+   "geoName": "Chad",
+   "iso2": "TD",
+   "iso3": "TCD",
+   "labelPoint": [
+    18.645,
+    15.143
+   ],
+   "bounds": [
+    13.449,
+    7.458,
+    23.984,
+    23.445
+   ],
+   "areaKm2": 1271236,
+   "isSmall": false
+  },
+  "KWT": {
+   "id": "KWT",
+   "geoName": "Kuwait",
+   "iso2": "KW",
+   "iso3": "KWT",
+   "labelPoint": [
+    47.314,
+    29.414
+   ],
+   "bounds": [
+    46.532,
+    28.534,
+    48.433,
+    30.098
+   ],
+   "areaKm2": 16983,
+   "isSmall": false
+  },
+  "SLV": {
+   "id": "SLV",
+   "geoName": "El Salvador",
+   "iso2": "SV",
+   "iso3": "SLV",
+   "labelPoint": [
+    -88.89,
+    13.685
+   ],
+   "bounds": [
+    -90.099,
+    13.159,
+    -87.713,
+    14.415
+   ],
+   "areaKm2": 20464,
+   "isSmall": false
+  },
+  "GTM": {
+   "id": "GTM",
+   "geoName": "Guatemala",
+   "iso2": "GT",
+   "iso3": "GTM",
+   "labelPoint": [
+    -90.497,
+    14.982
+   ],
+   "bounds": [
+    -92.246,
+    13.731,
+    -88.221,
+    17.815
+   ],
+   "areaKm2": 108884,
+   "isSmall": false
+  },
+  "TLS": {
+   "id": "TLS",
+   "geoName": "East Timor",
+   "iso2": "TL",
+   "iso3": "TLS",
+   "labelPoint": [
+    125.855,
+    -8.804
+   ],
+   "bounds": [
+    124.92,
+    -9.486,
+    127.303,
+    -8.309
+   ],
+   "areaKm2": 14915,
+   "isSmall": false
+  },
+  "BRN": {
+   "id": "BRN",
+   "geoName": "Brunei",
+   "iso2": "BN",
+   "iso3": "BRN",
+   "labelPoint": [
+    114.552,
+    4.448
+   ],
+   "bounds": [
+    113.999,
+    4.021,
+    115.324,
+    5.001
+   ],
+   "areaKm2": 5507,
+   "isSmall": true
+  },
+  "MCO": {
+   "id": "MCO",
+   "geoName": "Monaco",
+   "iso2": "MC",
+   "iso3": "MCO",
+   "labelPoint": [
+    7.398,
+    43.74
+   ],
+   "bounds": [
+    7.366,
+    43.723,
+    7.437,
+    43.764
+   ],
+   "areaKm2": 9,
+   "isSmall": true
+  },
+  "DZA": {
+   "id": "DZA",
+   "geoName": "Algeria",
+   "iso2": "DZ",
+   "iso3": "DZA",
+   "labelPoint": [
+    2.808,
+    27.397
+   ],
+   "bounds": [
+    -8.682,
+    18.982,
+    11.969,
+    37.083
+   ],
+   "areaKm2": 2312645,
+   "isSmall": false
+  },
+  "MOZ": {
+   "id": "MOZ",
+   "geoName": "Mozambique",
+   "iso2": "MZ",
+   "iso3": "MOZ",
+   "labelPoint": [
+    37.838,
+    -13.943
+   ],
+   "bounds": [
+    30.214,
+    -26.86,
+    40.843,
+    -10.475
+   ],
+   "areaKm2": 793029,
+   "isSmall": false
+  },
+  "SWZ": {
+   "id": "SWZ",
+   "geoName": "Eswatini",
+   "iso2": "SZ",
+   "iso3": "SWZ",
+   "labelPoint": [
+    31.467,
+    -26.534
+   ],
+   "bounds": [
+    30.786,
+    -27.316,
+    32.117,
+    -25.744
+   ],
+   "areaKm2": 17099,
+   "isSmall": false
+  },
+  "BDI": {
+   "id": "BDI",
+   "geoName": "Burundi",
+   "iso2": "BI",
+   "iso3": "BDI",
+   "labelPoint": [
+    29.917,
+    -3.333
+   ],
+   "bounds": [
+    29.015,
+    -4.462,
+    30.832,
+    -2.303
+   ],
+   "areaKm2": 27004,
+   "isSmall": false
+  },
+  "RWA": {
+   "id": "RWA",
+   "geoName": "Rwanda",
+   "iso2": "RW",
+   "iso3": "RWA",
+   "labelPoint": [
+    30.104,
+    -1.897
+   ],
+   "bounds": [
+    28.859,
+    -2.826,
+    30.888,
+    -1.061
+   ],
+   "areaKm2": 25591,
+   "isSmall": false
+  },
+  "MMR": {
+   "id": "MMR",
+   "geoName": "Myanmar",
+   "iso2": "MM",
+   "iso3": "MMR",
+   "labelPoint": [
+    95.804,
+    21.574
+   ],
+   "bounds": [
+    92.175,
+    10.042,
+    101.159,
+    28.53
+   ],
+   "areaKm2": 663580,
+   "isSmall": false
+  },
+  "BGD": {
+   "id": "BGD",
+   "geoName": "Bangladesh",
+   "iso2": "BD",
+   "iso3": "BGD",
+   "labelPoint": [
+    89.685,
+    24.215
+   ],
+   "bounds": [
+    88.022,
+    20.996,
+    92.643,
+    26.415
+   ],
+   "areaKm2": 135633,
+   "isSmall": false
+  },
+  "AND": {
+   "id": "AND",
+   "geoName": "Andorra",
+   "iso2": "AD",
+   "iso3": "AND",
+   "labelPoint": [
+    1.539,
+    42.548
+   ],
+   "bounds": [
+    1.429,
+    42.435,
+    1.722,
+    42.61
+   ],
+   "areaKm2": 336,
+   "isSmall": true
+  },
+  "AFG": {
+   "id": "AFG",
+   "geoName": "Afghanistan",
+   "iso2": "AF",
+   "iso3": "AFG",
+   "labelPoint": [
+    66.497,
+    34.164
+   ],
+   "bounds": [
+    60.487,
+    29.387,
+    74.892,
+    38.474
+   ],
+   "areaKm2": 642548,
+   "isSmall": false
+  },
+  "MNE": {
+   "id": "MNE",
+   "geoName": "Montenegro",
+   "iso2": "ME",
+   "iso3": "MNE",
+   "labelPoint": [
+    19.144,
+    42.803
+   ],
+   "bounds": [
+    18.437,
+    41.852,
+    20.345,
+    43.533
+   ],
+   "areaKm2": 13924,
+   "isSmall": false
+  },
+  "BIH": {
+   "id": "BIH",
+   "geoName": "Bosnia and Herzegovina",
+   "iso2": "BA",
+   "iso3": "BIH",
+   "labelPoint": [
+    18.068,
+    44.091
+   ],
+   "bounds": [
+    15.717,
+    42.559,
+    19.619,
+    45.279
+   ],
+   "areaKm2": 51671,
+   "isSmall": false
+  },
+  "UGA": {
+   "id": "UGA",
+   "geoName": "Uganda",
+   "iso2": "UG",
+   "iso3": "UGA",
+   "labelPoint": [
+    32.949,
+    1.973
+   ],
+   "bounds": [
+    29.556,
+    -1.47,
+    34.979,
+    4.22
+   ],
+   "areaKm2": 242981,
+   "isSmall": false
+  },
+  "CUB": {
+   "id": "CUB",
+   "geoName": "Cuba",
+   "iso2": "CU",
+   "iso3": "CUB",
+   "labelPoint": [
+    -77.976,
+    21.334
+   ],
+   "bounds": [
+    -84.66,
+    19.856,
+    -74.142,
+    23.201
+   ],
+   "areaKm2": 108111,
+   "isSmall": false
+  },
+  "HND": {
+   "id": "HND",
+   "geoName": "Honduras",
+   "iso2": "HN",
+   "iso3": "HND",
+   "labelPoint": [
+    -86.888,
+    14.795
+   ],
+   "bounds": [
+    -89.362,
+    12.982,
+    -83.13,
+    15.988
+   ],
+   "areaKm2": 112827,
+   "isSmall": false
+  },
+  "ECU": {
+   "id": "ECU",
+   "geoName": "Ecuador",
+   "iso2": "EC",
+   "iso3": "ECU",
+   "labelPoint": [
+    -78.188,
+    -1.259
+   ],
+   "bounds": [
+    -80.951,
+    -4.961,
+    -75.227,
+    1.434
+   ],
+   "areaKm2": 255547,
+   "isSmall": false
+  },
+  "COL": {
+   "id": "COL",
+   "geoName": "Colombia",
+   "iso2": "CO",
+   "iso3": "COL",
+   "labelPoint": [
+    -73.174,
+    3.373
+   ],
+   "bounds": [
+    -78.998,
+    -4.236,
+    -66.875,
+    12.465
+   ],
+   "areaKm2": 1138795,
+   "isSmall": false
+  },
+  "PRY": {
+   "id": "PRY",
+   "geoName": "Paraguay",
+   "iso2": "PY",
+   "iso3": "PRY",
+   "labelPoint": [
+    -60.146,
+    -21.675
+   ],
+   "bounds": [
+    -62.65,
+    -27.581,
+    -54.245,
+    -19.287
+   ],
+   "areaKm2": 400807,
+   "isSmall": false
+  },
+  "PRT": {
+   "id": "PRT",
+   "geoName": "Portugal",
+   "iso2": "PT",
+   "iso3": "PRT",
+   "labelPoint": [
+    -8.272,
+    39.607
+   ],
+   "bounds": [
+    -9.492,
+    37.002,
+    -6.206,
+    42.154
+   ],
+   "areaKm2": 89438,
+   "isSmall": false
+  },
+  "MDA": {
+   "id": "MDA",
+   "geoName": "Moldova",
+   "iso2": "MD",
+   "iso3": "MDA",
+   "labelPoint": [
+    28.488,
+    47.435
+   ],
+   "bounds": [
+    26.618,
+    45.462,
+    30.081,
+    48.472
+   ],
+   "areaKm2": 33125,
+   "isSmall": false
+  },
+  "TKM": {
+   "id": "TKM",
+   "geoName": "Turkmenistan",
+   "iso2": "TM",
+   "iso3": "TKM",
+   "labelPoint": [
+    58.677,
+    39.855
+   ],
+   "bounds": [
+    52.438,
+    35.223,
+    66.646,
+    42.781
+   ],
+   "areaKm2": 470077,
+   "isSmall": false
+  },
+  "JOR": {
+   "id": "JOR",
+   "geoName": "Jordan",
+   "iso2": "JO",
+   "iso3": "JOR",
+   "labelPoint": [
+    36.376,
+    30.805
+   ],
+   "bounds": [
+    34.949,
+    29.19,
+    39.292,
+    33.372
+   ],
+   "areaKm2": 88933,
+   "isSmall": false
+  },
+  "NPL": {
+   "id": "NPL",
+   "geoName": "Nepal",
+   "iso2": "NP",
+   "iso3": "NPL",
+   "labelPoint": [
+    83.64,
+    28.298
+   ],
+   "bounds": [
+    80.036,
+    26.353,
+    88.169,
+    30.414
+   ],
+   "areaKm2": 146943,
+   "isSmall": false
+  },
+  "LSO": {
+   "id": "LSO",
+   "geoName": "Lesotho",
+   "iso2": "LS",
+   "iso3": "LSO",
+   "labelPoint": [
+    28.247,
+    -29.48
+   ],
+   "bounds": [
+    27.015,
+    -30.65,
+    29.436,
+    -28.597
+   ],
+   "areaKm2": 30273,
+   "isSmall": false
+  },
+  "CMR": {
+   "id": "CMR",
+   "geoName": "Cameroon",
+   "iso2": "CM",
+   "iso3": "CMR",
+   "labelPoint": [
+    12.473,
+    4.585
+   ],
+   "bounds": [
+    8.505,
+    1.735,
+    16.197,
+    13.081
+   ],
+   "areaKm2": 466063,
+   "isSmall": false
+  },
+  "GAB": {
+   "id": "GAB",
+   "geoName": "Gabon",
+   "iso2": "GA",
+   "iso3": "GAB",
+   "labelPoint": [
+    11.836,
+    -0.438
+   ],
+   "bounds": [
+    8.8,
+    -3.937,
+    14.499,
+    2.321
+   ],
+   "areaKm2": 261769,
+   "isSmall": false
+  },
+  "NER": {
+   "id": "NER",
+   "geoName": "Niger",
+   "iso2": "NE",
+   "iso3": "NER",
+   "labelPoint": [
+    9.504,
+    17.446
+   ],
+   "bounds": [
+    0.153,
+    11.696,
+    15.963,
+    23.517
+   ],
+   "areaKm2": 1185052,
+   "isSmall": false
+  },
+  "BFA": {
+   "id": "BFA",
+   "geoName": "Burkina Faso",
+   "iso2": "BF",
+   "iso3": "BFA",
+   "labelPoint": [
+    -1.364,
+    12.673
+   ],
+   "bounds": [
+    -5.523,
+    9.392,
+    2.39,
+    15.08
+   ],
+   "areaKm2": 273247,
+   "isSmall": false
+  },
+  "TGO": {
+   "id": "TGO",
+   "geoName": "Togo",
+   "iso2": "TG",
+   "iso3": "TGO",
+   "labelPoint": [
+    1.058,
+    8.807
+   ],
+   "bounds": [
+    -0.166,
+    6.1,
+    1.782,
+    11.135
+   ],
+   "areaKm2": 57479,
+   "isSmall": false
+  },
+  "GHA": {
+   "id": "GHA",
+   "geoName": "Ghana",
+   "iso2": "GH",
+   "iso3": "GHA",
+   "labelPoint": [
+    -1.037,
+    7.718
+   ],
+   "bounds": [
+    -3.263,
+    4.737,
+    1.185,
+    11.135
+   ],
+   "areaKm2": 239606,
+   "isSmall": false
+  },
+  "GNB": {
+   "id": "GNB",
+   "geoName": "Guinea-Bissau",
+   "iso2": "GW",
+   "iso3": "GNB",
+   "labelPoint": [
+    -14.524,
+    12.164
+   ],
+   "bounds": [
+    -16.728,
+    10.967,
+    -13.663,
+    12.679
+   ],
+   "areaKm2": 32769,
+   "isSmall": false
+  },
+  "GIB": {
+   "id": "GIB",
+   "geoName": "Gibraltar",
+   "iso2": "GI",
+   "iso3": "GIB",
+   "labelPoint": [
+    -5.347,
+    36.129
+   ],
+   "bounds": [
+    -5.358,
+    36.119,
+    -5.339,
+    36.141
+   ],
+   "areaKm2": 3,
+   "isSmall": true
+  },
+  "USA": {
+   "id": "USA",
+   "geoName": "United States of America",
+   "iso2": "US",
+   "iso3": "USA",
+   "labelPoint": [
+    -97.483,
+    39.538
+   ],
+   "bounds": [
+    -124.735,
+    25.121,
+    -66.977,
+    49.369
+   ],
+   "areaKm2": 9442038,
+   "isSmall": false
+  },
+  "CAN": {
+   "id": "CAN",
+   "geoName": "Canada",
+   "iso2": "CA",
+   "iso3": "CAN",
+   "labelPoint": [
+    -101.911,
+    60.324
+   ],
+   "bounds": [
+    -141.006,
+    41.677,
+    -55.648,
+    72.002
+   ],
+   "areaKm2": 9912268,
+   "isSmall": false
+  },
+  "MEX": {
+   "id": "MEX",
+   "geoName": "Mexico",
+   "iso2": "MX",
+   "iso3": "MEX",
+   "labelPoint": [
+    -102.289,
+    23.92
+   ],
+   "bounds": [
+    -117.125,
+    14.546,
+    -86.742,
+    32.713
+   ],
+   "areaKm2": 1959658,
+   "isSmall": false
+  },
+  "BLZ": {
+   "id": "BLZ",
+   "geoName": "Belize",
+   "iso2": "BZ",
+   "iso3": "BLZ",
+   "labelPoint": [
+    -88.713,
+    17.202
+   ],
+   "bounds": [
+    -89.237,
+    15.894,
+    -88.092,
+    18.485
+   ],
+   "areaKm2": 21893,
+   "isSmall": false
+  },
+  "PAN": {
+   "id": "PAN",
+   "geoName": "Panama",
+   "iso2": "PA",
+   "iso3": "PAN",
+   "labelPoint": [
+    -80.352,
+    8.722
+   ],
+   "bounds": [
+    -83.053,
+    7.213,
+    -77.201,
+    9.629
+   ],
+   "areaKm2": 73871,
+   "isSmall": false
+  },
+  "VEN": {
+   "id": "VEN",
+   "geoName": "Venezuela",
+   "iso2": "VE",
+   "iso3": "VEN",
+   "labelPoint": [
+    -64.599,
+    7.182
+   ],
+   "bounds": [
+    -73.378,
+    0.69,
+    -59.816,
+    12.199
+   ],
+   "areaKm2": 915225,
+   "isSmall": false
+  },
+  "PNG": {
+   "id": "PNG",
+   "geoName": "Papua New Guinea",
+   "iso2": "PG",
+   "iso3": "PNG",
+   "labelPoint": [
+    143.91,
+    -5.695
+   ],
+   "bounds": [
+    140.849,
+    -10.701,
+    150.693,
+    -2.601
+   ],
+   "areaKm2": 459581,
+   "isSmall": false
+  },
+  "EGY": {
+   "id": "EGY",
+   "geoName": "Egypt",
+   "iso2": "EG",
+   "iso3": "EGY",
+   "labelPoint": [
+    29.446,
+    26.186
+   ],
+   "bounds": [
+    24.688,
+    21.994,
+    36.895,
+    31.656
+   ],
+   "areaKm2": 1002503,
+   "isSmall": false
+  },
+  "YEM": {
+   "id": "YEM",
+   "geoName": "Yemen",
+   "iso2": "YE",
+   "iso3": "YEM",
+   "labelPoint": [
+    45.874,
+    15.328
+   ],
+   "bounds": [
+    42.699,
+    12.619,
+    53.09,
+    18.996
+   ],
+   "areaKm2": 453701,
+   "isSmall": false
+  },
+  "MRT": {
+   "id": "MRT",
+   "geoName": "Mauritania",
+   "iso2": "MR",
+   "iso3": "MRT",
+   "labelPoint": [
+    -9.74,
+    19.587
+   ],
+   "bounds": [
+    -17.081,
+    14.775,
+    -4.822,
+    27.285
+   ],
+   "areaKm2": 1039743,
+   "isSmall": false
+  },
+  "GNQ": {
+   "id": "GNQ",
+   "geoName": "Equatorial Guinea",
+   "iso2": "GQ",
+   "iso3": "GNQ",
+   "labelPoint": [
+    8.99,
+    2.333
+   ],
+   "bounds": [
+    9.408,
+    0.935,
+    11.336,
+    2.342
+   ],
+   "areaKm2": 26610,
+   "isSmall": false
+  },
+  "GMB": {
+   "id": "GMB",
+   "geoName": "The Gambia",
+   "iso2": "GM",
+   "iso3": "GMB",
+   "labelPoint": [
+    -14.998,
+    13.642
+   ],
+   "bounds": [
+    -16.83,
+    13.065,
+    -13.819,
+    13.82
+   ],
+   "areaKm2": 11141,
+   "isSmall": true
+  },
+  "HKG": {
+   "id": "HKG",
+   "geoName": "Hong Kong",
+   "iso2": "HK",
+   "iso3": "HKG",
+   "labelPoint": [
+    114.098,
+    22.449
+   ],
+   "bounds": [
+    114.082,
+    22.27,
+    114.338,
+    22.556
+   ],
+   "areaKm2": 535,
+   "isSmall": true
+  },
+  "VAT": {
+   "id": "VAT",
+   "geoName": "Vatican City",
+   "iso2": "VA",
+   "iso3": "VAT",
+   "labelPoint": [
+    12.453,
+    41.903
+   ],
+   "bounds": [
+    12.453,
+    41.903,
+    12.454,
+    41.904
+   ],
+   "areaKm2": 0,
+   "isSmall": true
+  },
+  "CYN": {
+   "id": "CYN",
+   "geoName": "Turkish Republic of Northern Cyprus",
+   "iso2": null,
+   "iso3": null,
+   "labelPoint": [
+    33.692,
+    35.216
+   ],
+   "bounds": [
+    32.711,
+    35.034,
+    34.573,
+    35.644
+   ],
+   "areaKm2": 3346,
+   "isSmall": true
+  },
+  "KAS": {
+   "id": "KAS",
+   "geoName": "Siachen Glacier",
+   "iso2": null,
+   "iso3": null,
+   "labelPoint": [
+    77.13,
+    35.341
+   ],
+   "bounds": [
+    76.777,
+    35.11,
+    77.8,
+    35.646
+   ],
+   "areaKm2": 2130,
+   "isSmall": true
+  },
+  "ATA": {
+   "id": "ATA",
+   "geoName": "Antarctica",
+   "iso2": "AQ",
+   "iso3": "ATA",
+   "labelPoint": [
+    35.885,
+    -79.843
+   ],
+   "bounds": [
+    0.232,
+    -90,
+    359.75,
+    -63.215
+   ],
+   "areaKm2": 12242796,
+   "isSmall": false
+  },
+  "AUS": {
+   "id": "AUS",
+   "geoName": "Australia",
+   "iso2": "AU",
+   "iso3": "AUS",
+   "labelPoint": [
+    134.05,
+    -24.13
+   ],
+   "bounds": [
+    113.245,
+    -38.896,
+    153.631,
+    -10.715
+   ],
+   "areaKm2": 7699989,
+   "isSmall": false
+  },
+  "GRL": {
+   "id": "GRL",
+   "geoName": "Greenland",
+   "iso2": "GL",
+   "iso3": "GRL",
+   "labelPoint": [
+    -39.335,
+    74.319
+   ],
+   "bounds": [
+    -72.784,
+    59.989,
+    -11.639,
+    83.634
+   ],
+   "areaKm2": 2153054,
+   "isSmall": false
+  },
+  "FJI": {
+   "id": "FJI",
+   "geoName": "Fiji",
+   "iso2": "FJ",
+   "iso3": "FJI",
+   "labelPoint": [
+    177.975,
+    -17.826
+   ],
+   "bounds": [
+    177.252,
+    -18.248,
+    180,
+    -16.149
+   ],
+   "areaKm2": 16648,
+   "isSmall": false
+  },
+  "NZL": {
+   "id": "NZL",
+   "geoName": "New Zealand",
+   "iso2": "NZ",
+   "iso3": "NZL",
+   "labelPoint": [
+    172.787,
+    -39.759
+   ],
+   "bounds": [
+    166.469,
+    -46.682,
+    178.564,
+    -34.551
+   ],
+   "areaKm2": 267195,
+   "isSmall": false
+  },
+  "NCL": {
+   "id": "NCL",
+   "geoName": "New Caledonia",
+   "iso2": "NC",
+   "iso3": "NCL",
+   "labelPoint": [
+    165.084,
+    -21.065
+   ],
+   "bounds": [
+    164.132,
+    -22.392,
+    167.034,
+    -20.235
+   ],
+   "areaKm2": 17982,
+   "isSmall": false
+  },
+  "MDG": {
+   "id": "MDG",
+   "geoName": "Madagascar",
+   "iso2": "MG",
+   "iso3": "MDG",
+   "labelPoint": [
+    46.704,
+    -18.628
+   ],
+   "bounds": [
+    43.223,
+    -25.584,
+    50.504,
+    -12
+   ],
+   "areaKm2": 594975,
+   "isSmall": false
+  },
+  "PHL": {
+   "id": "PHL",
+   "geoName": "Philippines",
+   "iso2": "PH",
+   "iso3": "PHL",
+   "labelPoint": [
+    122.465,
+    11.198
+   ],
+   "bounds": [
+    119.756,
+    5.574,
+    126.609,
+    18.643
+   ],
+   "areaKm2": 282096,
+   "isSmall": false
+  },
+  "LKA": {
+   "id": "LKA",
+   "geoName": "Sri Lanka",
+   "iso2": "LK",
+   "iso3": "LKA",
+   "labelPoint": [
+    80.705,
+    7.581
+   ],
+   "bounds": [
+    79.764,
+    5.924,
+    81.89,
+    9.83
+   ],
+   "areaKm2": 66099,
+   "isSmall": false
+  },
+  "CUW": {
+   "id": "CUW",
+   "geoName": "Curaçao",
+   "iso2": "CW",
+   "iso3": "CUW",
+   "labelPoint": [
+    -68.921,
+    12.145
+   ],
+   "bounds": [
+    -69.164,
+    12.098,
+    -68.781,
+    12.341
+   ],
+   "areaKm2": 376,
+   "isSmall": true
+  },
+  "ABW": {
+   "id": "ABW",
+   "geoName": "Aruba",
+   "iso2": "AW",
+   "iso3": "ABW",
+   "labelPoint": [
+    -69.973,
+    12.517
+   ],
+   "bounds": [
+    -70.058,
+    12.418,
+    -69.88,
+    12.578
+   ],
+   "areaKm2": 117,
+   "isSmall": true
+  },
+  "BHS": {
+   "id": "BHS",
+   "geoName": "The Bahamas",
+   "iso2": "BS",
+   "iso3": "BHS",
+   "labelPoint": [
+    -77.147,
+    26.402
+   ],
+   "bounds": [
+    -78.354,
+    20.924,
+    -73.034,
+    26.907
+   ],
+   "areaKm2": 8144,
+   "isSmall": true
+  },
+  "TCA": {
+   "id": "TCA",
+   "geoName": "Turks and Caicos Islands",
+   "iso2": "TC",
+   "iso3": "TCA",
+   "labelPoint": [
+    -71.753,
+    21.817
+   ],
+   "bounds": [
+    -71.809,
+    21.774,
+    -71.631,
+    21.842
+   ],
+   "areaKm2": 90,
+   "isSmall": true
+  },
+  "TWN": {
+   "id": "TWN",
+   "geoName": "Taiwan",
+   "iso2": "TW",
+   "iso3": "TWN",
+   "labelPoint": [
+    120.868,
+    23.652
+   ],
+   "bounds": [
+    120.059,
+    21.925,
+    121.906,
+    25.271
+   ],
+   "areaKm2": 35807,
+   "isSmall": false
+  },
+  "JPN": {
+   "id": "JPN",
+   "geoName": "Japan",
+   "iso2": "JP",
+   "iso3": "JPN",
+   "labelPoint": [
+    138.442,
+    36.143
+   ],
+   "bounds": [
+    130.862,
+    33.482,
+    145.767,
+    45.51
+   ],
+   "areaKm2": 365398,
+   "isSmall": false
+  },
+  "SPM": {
+   "id": "SPM",
+   "geoName": "Saint Pierre and Miquelon",
+   "iso2": "PM",
+   "iso3": "SPM",
+   "labelPoint": [
+    -56.332,
+    47.04
+   ],
+   "bounds": [
+    -56.396,
+    46.895,
+    -56.253,
+    47.114
+   ],
+   "areaKm2": 95,
+   "isSmall": true
+  },
+  "ISL": {
+   "id": "ISL",
+   "geoName": "Iceland",
+   "iso2": "IS",
+   "iso3": "ISL",
+   "labelPoint": [
+    -18.674,
+    64.779
+   ],
+   "bounds": [
+    -24.197,
+    63.397,
+    -13.527,
+    66.537
+   ],
+   "areaKm2": 104419,
+   "isSmall": false
+  },
+  "PCN": {
+   "id": "PCN",
+   "geoName": "Pitcairn Islands",
+   "iso2": "PN",
+   "iso3": "PCN",
+   "labelPoint": [
+    -128.318,
+    -24.365
+   ],
+   "bounds": [
+    -128.35,
+    -24.401,
+    -128.29,
+    -24.324
+   ],
+   "areaKm2": 31,
+   "isSmall": true
+  },
+  "PYF": {
+   "id": "PYF",
+   "geoName": "French Polynesia",
+   "iso2": "PF",
+   "iso3": "PYF",
+   "labelPoint": [
+    -149.462,
+    -17.628
+   ],
+   "bounds": [
+    -149.604,
+    -17.731,
+    -149.183,
+    -17.526
+   ],
+   "areaKm2": 639,
+   "isSmall": true
+  },
+  "ATF": {
+   "id": "ATF",
+   "geoName": "French Southern and Antarctic Lands",
+   "iso2": "TF",
+   "iso3": "ATF",
+   "labelPoint": [
+    69.122,
+    -49.304
+   ],
+   "bounds": [
+    68.756,
+    -49.717,
+    70.549,
+    -48.671
+   ],
+   "areaKm2": 6302,
+   "isSmall": true
+  },
+  "SYC": {
+   "id": "SYC",
+   "geoName": "Seychelles",
+   "iso2": "SC",
+   "iso3": "SYC",
+   "labelPoint": [
+    55.48,
+    -4.677
+   ],
+   "bounds": [
+    55.402,
+    -4.75,
+    55.529,
+    -4.618
+   ],
+   "areaKm2": 83,
+   "isSmall": true
+  },
+  "KIR": {
+   "id": "KIR",
+   "geoName": "Kiribati",
+   "iso2": "KI",
+   "iso3": "KIR",
+   "labelPoint": [
+    -157.385,
+    1.82
+   ],
+   "bounds": [
+    -157.449,
+    1.764,
+    -157.191,
+    1.902
+   ],
+   "areaKm2": 178,
+   "isSmall": true
+  },
+  "MHL": {
+   "id": "MHL",
+   "geoName": "Marshall Islands",
+   "iso2": "MH",
+   "iso3": "MHL",
+   "labelPoint": [
+    171.194,
+    7.083
+   ],
+   "bounds": [
+    171.226,
+    7.068,
+    171.394,
+    7.11
+   ],
+   "areaKm2": 16,
+   "isSmall": true
+  },
+  "TTO": {
+   "id": "TTO",
+   "geoName": "Trinidad and Tobago",
+   "iso2": "TT",
+   "iso3": "TTO",
+   "labelPoint": [
+    -60.918,
+    10.999
+   ],
+   "bounds": [
+    -61.712,
+    10.058,
+    -60.949,
+    10.845
+   ],
+   "areaKm2": 4665,
+   "isSmall": true
+  },
+  "GRD": {
+   "id": "GRD",
+   "geoName": "Grenada",
+   "iso2": "GD",
+   "iso3": "GRD",
+   "labelPoint": [
+    -61.68,
+    12.113
+   ],
+   "bounds": [
+    -61.756,
+    12.08,
+    -61.613,
+    12.236
+   ],
+   "areaKm2": 178,
+   "isSmall": true
+  },
+  "VCT": {
+   "id": "VCT",
+   "geoName": "Saint Vincent and the Grenadines",
+   "iso2": "VC",
+   "iso3": "VCT",
+   "labelPoint": [
+    -61.336,
+    13.088
+   ],
+   "bounds": [
+    -61.271,
+    13.146,
+    -61.124,
+    13.369
+   ],
+   "areaKm2": 230,
+   "isSmall": true
+  },
+  "BRB": {
+   "id": "BRB",
+   "geoName": "Barbados",
+   "iso2": "BB",
+   "iso3": "BRB",
+   "labelPoint": [
+    -59.569,
+    13.164
+   ],
+   "bounds": [
+    -59.654,
+    13.085,
+    -59.427,
+    13.295
+   ],
+   "areaKm2": 250,
+   "isSmall": true
+  },
+  "LCA": {
+   "id": "LCA",
+   "geoName": "Saint Lucia",
+   "iso2": "LC",
+   "iso3": "LCA",
+   "labelPoint": [
+    -60.98,
+    13.892
+   ],
+   "bounds": [
+    -61.076,
+    13.722,
+    -60.887,
+    14.01
+   ],
+   "areaKm2": 288,
+   "isSmall": true
+  },
+  "DMA": {
+   "id": "DMA",
+   "geoName": "Dominica",
+   "iso2": "DM",
+   "iso3": "DMA",
+   "labelPoint": [
+    -61.345,
+    15.459
+   ],
+   "bounds": [
+    -61.489,
+    15.202,
+    -61.257,
+    15.579
+   ],
+   "areaKm2": 604,
+   "isSmall": true
+  },
+  "MSR": {
+   "id": "MSR",
+   "geoName": "Montserrat",
+   "iso2": "MS",
+   "iso3": "MSR",
+   "labelPoint": [
+    -62.188,
+    16.737
+   ],
+   "bounds": [
+    -62.23,
+    16.728,
+    -62.147,
+    16.819
+   ],
+   "areaKm2": 42,
+   "isSmall": true
+  },
+  "ATG": {
+   "id": "ATG",
+   "geoName": "Antigua and Barbuda",
+   "iso2": "AG",
+   "iso3": "ATG",
+   "labelPoint": [
+    -61.791,
+    17.352
+   ],
+   "bounds": [
+    -61.884,
+    17.029,
+    -61.686,
+    17.169
+   ],
+   "areaKm2": 147,
+   "isSmall": true
+  },
+  "KNA": {
+   "id": "KNA",
+   "geoName": "Saint Kitts and Nevis",
+   "iso2": "KN",
+   "iso3": "KNA",
+   "labelPoint": [
+    -62.758,
+    17.337
+   ],
+   "bounds": [
+    -62.861,
+    17.266,
+    -62.65,
+    17.416
+   ],
+   "areaKm2": 122,
+   "isSmall": true
+  },
+  "VIR": {
+   "id": "VIR",
+   "geoName": "United States Virgin Islands",
+   "iso2": "VI",
+   "iso3": "VIR",
+   "labelPoint": [
+    -64.779,
+    17.747
+   ],
+   "bounds": [
+    -64.876,
+    17.689,
+    -64.559,
+    17.793
+   ],
+   "areaKm2": 156,
+   "isSmall": true
+  },
+  "BLM": {
+   "id": "BLM",
+   "geoName": "Saint Barthélemy",
+   "iso2": "BL",
+   "iso3": "BLM",
+   "labelPoint": [
+    -62.833,
+    17.902
+   ],
+   "bounds": [
+    -62.857,
+    17.882,
+    -62.792,
+    17.925
+   ],
+   "areaKm2": 15,
+   "isSmall": true
+  },
+  "PRI": {
+   "id": "PRI",
+   "geoName": "Puerto Rico",
+   "iso2": "PR",
+   "iso3": "PRI",
+   "labelPoint": [
+    -66.481,
+    18.235
+   ],
+   "bounds": [
+    -67.271,
+    17.929,
+    -65.629,
+    18.523
+   ],
+   "areaKm2": 8857,
+   "isSmall": true
+  },
+  "AIA": {
+   "id": "AIA",
+   "geoName": "Anguilla",
+   "iso2": "AI",
+   "iso3": "AIA",
+   "labelPoint": [
+    -63.026,
+    18.243
+   ],
+   "bounds": [
+    -63.086,
+    18.218,
+    -63.007,
+    18.273
+   ],
+   "areaKm2": 31,
+   "isSmall": true
+  },
+  "VGB": {
+   "id": "VGB",
+   "geoName": "British Virgin Islands",
+   "iso2": "VG",
+   "iso3": "VGB",
+   "labelPoint": [
+    -64.637,
+    18.427
+   ],
+   "bounds": [
+    -64.662,
+    18.406,
+    -64.56,
+    18.454
+   ],
+   "areaKm2": 33,
+   "isSmall": true
+  },
+  "JAM": {
+   "id": "JAM",
+   "geoName": "Jamaica",
+   "iso2": "JM",
+   "iso3": "JAM",
+   "labelPoint": [
+    -77.319,
+    18.137
+   ],
+   "bounds": [
+    -78.341,
+    17.717,
+    -76.264,
+    18.519
+   ],
+   "areaKm2": 10997,
+   "isSmall": true
+  },
+  "CYM": {
+   "id": "CYM",
+   "geoName": "Cayman Islands",
+   "iso2": "KY",
+   "iso3": "CYM",
+   "labelPoint": [
+    -81.241,
+    19.32
+   ],
+   "bounds": [
+    -81.303,
+    19.291,
+    -81.135,
+    19.368
+   ],
+   "areaKm2": 116,
+   "isSmall": true
+  },
+  "BMU": {
+   "id": "BMU",
+   "geoName": "Bermuda",
+   "iso2": "BM",
+   "iso3": "BMU",
+   "labelPoint": [
+    -64.764,
+    32.297
+   ],
+   "bounds": [
+    -64.755,
+    32.293,
+    -64.676,
+    32.389
+   ],
+   "areaKm2": 20,
+   "isSmall": true
+  },
+  "HMD": {
+   "id": "HMD",
+   "geoName": "Heard Island and McDonald Islands",
+   "iso2": "HM",
+   "iso3": "HMD",
+   "labelPoint": [
+    73.505,
+    -53.103
+   ],
+   "bounds": [
+    73.329,
+    -53.189,
+    73.735,
+    -53.017
+   ],
+   "areaKm2": 289,
+   "isSmall": true
+  },
+  "SHN": {
+   "id": "SHN",
+   "geoName": "Saint Helena",
+   "iso2": "SH",
+   "iso3": "SHN",
+   "labelPoint": [
+    -5.713,
+    -15.95
+   ],
+   "bounds": [
+    -5.77,
+    -16.016,
+    -5.663,
+    -15.909
+   ],
+   "areaKm2": 77,
+   "isSmall": true
+  },
+  "MUS": {
+   "id": "MUS",
+   "geoName": "Mauritius",
+   "iso2": "MU",
+   "iso3": "MUS",
+   "labelPoint": [
+    57.566,
+    -20.3
+   ],
+   "bounds": [
+    57.358,
+    -20.517,
+    57.796,
+    -19.994
+   ],
+   "areaKm2": 1781,
+   "isSmall": true
+  },
+  "COM": {
+   "id": "COM",
+   "geoName": "Comoros",
+   "iso2": "KM",
+   "iso3": "COM",
+   "labelPoint": [
+    43.318,
+    -11.728
+   ],
+   "bounds": [
+    43.263,
+    -11.822,
+    43.467,
+    -11.38
+   ],
+   "areaKm2": 693,
+   "isSmall": true
+  },
+  "STP": {
+   "id": "STP",
+   "geoName": "São Tomé and Príncipe",
+   "iso2": "ST",
+   "iso3": "STP",
+   "labelPoint": [
+    7.021,
+    0.971
+   ],
+   "bounds": [
+    6.462,
+    0.034,
+    6.74,
+    0.407
+   ],
+   "areaKm2": 733,
+   "isSmall": true
+  },
+  "CPV": {
+   "id": "CPV",
+   "geoName": "Cape Verde",
+   "iso2": "CV",
+   "iso3": "CPV",
+   "labelPoint": [
+    -23.639,
+    15.075
+   ],
+   "bounds": [
+    -25.317,
+    14.816,
+    -22.682,
+    17.197
+   ],
+   "areaKm2": 2185,
+   "isSmall": true
+  },
+  "MLT": {
+   "id": "MLT",
+   "geoName": "Malta",
+   "iso2": "MT",
+   "iso3": "MLT",
+   "labelPoint": [
+    14.433,
+    35.893
+   ],
+   "bounds": [
+    14.343,
+    35.801,
+    14.548,
+    35.966
+   ],
+   "areaKm2": 174,
+   "isSmall": true
+  },
+  "JEY": {
+   "id": "JEY",
+   "geoName": "Jersey",
+   "iso2": "JE",
+   "iso3": "JEY",
+   "labelPoint": [
+    -2.09,
+    49.221
+   ],
+   "bounds": [
+    -2.242,
+    49.171,
+    -2.025,
+    49.26
+   ],
+   "areaKm2": 99,
+   "isSmall": true
+  },
+  "GGY": {
+   "id": "GGY",
+   "geoName": "Guernsey",
+   "iso2": "GG",
+   "iso3": "GGY",
+   "labelPoint": [
+    -2.562,
+    49.464
+   ],
+   "bounds": [
+    -2.669,
+    49.431,
+    -2.534,
+    49.494
+   ],
+   "areaKm2": 32,
+   "isSmall": true
+  },
+  "IMN": {
+   "id": "IMN",
+   "geoName": "Isle of Man",
+   "iso2": "IM",
+   "iso3": "IMN",
+   "labelPoint": [
+    -4.53,
+    54.221
+   ],
+   "bounds": [
+    -4.71,
+    54.057,
+    -4.312,
+    54.404
+   ],
+   "areaKm2": 459,
+   "isSmall": true
+  },
+  "ALD": {
+   "id": "ALD",
+   "geoName": "Åland",
+   "iso2": "AX",
+   "iso3": "ALA",
+   "labelPoint": [
+    19.87,
+    60.156
+   ],
+   "bounds": [
+    19.683,
+    60.094,
+    20.209,
+    60.264
+   ],
+   "areaKm2": 364,
+   "isSmall": true
+  },
+  "FRO": {
+   "id": "FRO",
+   "geoName": "Faroe Islands",
+   "iso2": "FO",
+   "iso3": "FRO",
+   "labelPoint": [
+    -7.058,
+    62.186
+   ],
+   "bounds": [
+    -7.223,
+    61.995,
+    -6.609,
+    62.29
+   ],
+   "areaKm2": 371,
+   "isSmall": true
+  },
+  "IOA": {
+   "id": "IOA",
+   "geoName": "Australian Indian Ocean Territories",
+   "iso2": "AU",
+   "iso3": "AUS",
+   "labelPoint": [
+    105.673,
+    -10.491
+   ],
+   "bounds": [
+    105.628,
+    -10.529,
+    105.704,
+    -10.431
+   ],
+   "areaKm2": 42,
+   "isSmall": true
+  },
+  "IOT": {
+   "id": "IOT",
+   "geoName": "British Indian Ocean Territory",
+   "iso2": "IO",
+   "iso3": "IOT",
+   "labelPoint": [
+    71.348,
+    -6.191
+   ],
+   "bounds": [
+    72.371,
+    -7.432,
+    72.481,
+    -7.27
+   ],
+   "areaKm2": 26,
+   "isSmall": true
+  },
+  "SGP": {
+   "id": "SGP",
+   "geoName": "Singapore",
+   "iso2": "SG",
+   "iso3": "SGP",
+   "labelPoint": [
+    103.817,
+    1.367
+   ],
+   "bounds": [
+    103.648,
+    1.269,
+    103.961,
+    1.449
+   ],
+   "areaKm2": 368,
+   "isSmall": true
+  },
+  "NFK": {
+   "id": "NFK",
+   "geoName": "Norfolk Island",
+   "iso2": "NF",
+   "iso3": "NFK",
+   "labelPoint": [
+    167.955,
+    -29.033
+   ],
+   "bounds": [
+    167.926,
+    -29.066,
+    167.985,
+    -28.997
+   ],
+   "areaKm2": 34,
+   "isSmall": true
+  },
+  "COK": {
+   "id": "COK",
+   "geoName": "Cook Islands",
+   "iso2": "CK",
+   "iso3": "COK",
+   "labelPoint": [
+    -159.786,
+    -21.216
+   ],
+   "bounds": [
+    -159.833,
+    -21.254,
+    -159.743,
+    -21.186
+   ],
+   "areaKm2": 49,
+   "isSmall": true
+  },
+  "TON": {
+   "id": "TON",
+   "geoName": "Tonga",
+   "iso2": "TO",
+   "iso3": "TON",
+   "labelPoint": [
+    -175.163,
+    -21.21
+   ],
+   "bounds": [
+    -175.326,
+    -21.268,
+    -175.066,
+    -21.111
+   ],
+   "areaKm2": 207,
+   "isSmall": true
+  },
+  "WLF": {
+   "id": "WLF",
+   "geoName": "Wallis and Futuna",
+   "iso2": "WF",
+   "iso3": "WLF",
+   "labelPoint": [
+    -178.137,
+    -14.286
+   ],
+   "bounds": [
+    -178.147,
+    -14.319,
+    -178.047,
+    -14.244
+   ],
+   "areaKm2": 40,
+   "isSmall": true
+  },
+  "WSM": {
+   "id": "WSM",
+   "geoName": "Samoa",
+   "iso2": "WS",
+   "iso3": "WSM",
+   "labelPoint": [
+    -172.438,
+    -13.639
+   ],
+   "bounds": [
+    -172.75,
+    -14.052,
+    -171.564,
+    -13.463
+   ],
+   "areaKm2": 2281,
+   "isSmall": true
+  },
+  "SLB": {
+   "id": "SLB",
+   "geoName": "Solomon Islands",
+   "iso2": "SB",
+   "iso3": "SLB",
+   "labelPoint": [
+    159.17,
+    -8.03
+   ],
+   "bounds": [
+    156.461,
+    -10.824,
+    162.375,
+    -6.603
+   ],
+   "areaKm2": 22615,
+   "isSmall": false
+  },
+  "TUV": {
+   "id": "TUV",
+   "geoName": "Tuvalu",
+   "iso2": "TV",
+   "iso3": "TUV",
+   "labelPoint": [
+    179.21,
+    -8.514
+   ],
+   "bounds": [
+    179.191,
+    -8.542,
+    179.218,
+    -8.519
+   ],
+   "areaKm2": 2,
+   "isSmall": true
+  },
+  "MDV": {
+   "id": "MDV",
+   "geoName": "Maldives",
+   "iso2": "MV",
+   "iso3": "MDV",
+   "labelPoint": [
+    73.508,
+    4.174
+   ],
+   "bounds": [
+    73.512,
+    4.183,
+    73.546,
+    4.243
+   ],
+   "areaKm2": 10,
+   "isSmall": true
+  },
+  "NRU": {
+   "id": "NRU",
+   "geoName": "Nauru",
+   "iso2": "NR",
+   "iso3": "NRU",
+   "labelPoint": [
+    166.933,
+    -0.52
+   ],
+   "bounds": [
+    166.913,
+    -0.548,
+    166.958,
+    -0.49
+   ],
+   "areaKm2": 19,
+   "isSmall": true
+  },
+  "FSM": {
+   "id": "FSM",
+   "geoName": "Federated States of Micronesia",
+   "iso2": "FM",
+   "iso3": "FSM",
+   "labelPoint": [
+    158.234,
+    6.888
+   ],
+   "bounds": [
+    158.126,
+    6.793,
+    158.291,
+    6.938
+   ],
+   "areaKm2": 128,
+   "isSmall": true
+  },
+  "SGS": {
+   "id": "SGS",
+   "geoName": "South Georgia and the South Sandwich Islands",
+   "iso2": "GS",
+   "iso3": "SGS",
+   "labelPoint": [
+    -31.063,
+    -55.683
+   ],
+   "bounds": [
+    -37.388,
+    -54.887,
+    -35.887,
+    -54.044
+   ],
+   "areaKm2": 3249,
+   "isSmall": true
+  },
+  "FLK": {
+   "id": "FLK",
+   "geoName": "Falkland Islands",
+   "iso2": "FK",
+   "iso3": "FLK",
+   "labelPoint": [
+    -58.739,
+    -51.609
+   ],
+   "bounds": [
+    -60.887,
+    -52.217,
+    -57.781,
+    -51.301
+   ],
+   "areaKm2": 10604,
+   "isSmall": true
+  },
+  "VUT": {
+   "id": "VUT",
+   "geoName": "Vanuatu",
+   "iso2": "VU",
+   "iso3": "VUT",
+   "labelPoint": [
+    166.909,
+    -15.372
+   ],
+   "bounds": [
+    166.523,
+    -16.568,
+    167.813,
+    -14.635
+   ],
+   "areaKm2": 8470,
+   "isSmall": true
+  },
+  "NIU": {
+   "id": "NIU",
+   "geoName": "Niue",
+   "iso2": "NU",
+   "iso3": "NIU",
+   "labelPoint": [
+    -169.863,
+    -19.046
+   ],
+   "bounds": [
+    -169.95,
+    -19.143,
+    -169.794,
+    -18.965
+   ],
+   "areaKm2": 151,
+   "isSmall": true
+  },
+  "ASM": {
+   "id": "ASM",
+   "geoName": "American Samoa",
+   "iso2": "AS",
+   "iso3": "ASM",
+   "labelPoint": [
+    -170.747,
+    -14.327
+   ],
+   "bounds": [
+    -170.831,
+    -14.367,
+    -170.591,
+    -14.252
+   ],
+   "areaKm2": 135,
+   "isSmall": true
+  },
+  "PLW": {
+   "id": "PLW",
+   "geoName": "Palau",
+   "iso2": "PW",
+   "iso3": "PLW",
+   "labelPoint": [
+    134.58,
+    7.518
+   ],
+   "bounds": [
+    134.488,
+    7.421,
+    134.648,
+    7.719
+   ],
+   "areaKm2": 210,
+   "isSmall": true
+  },
+  "GUM": {
+   "id": "GUM",
+   "geoName": "Guam",
+   "iso2": "GU",
+   "iso3": "GUM",
+   "labelPoint": [
+    144.704,
+    13.354
+   ],
+   "bounds": [
+    144.654,
+    13.439,
+    144.907,
+    13.64
+   ],
+   "areaKm2": 258,
+   "isSmall": true
+  },
+  "MNP": {
+   "id": "MNP",
+   "geoName": "Northern Mariana Islands",
+   "iso2": "MP",
+   "iso3": "MNP",
+   "labelPoint": [
+    145.734,
+    15.188
+   ],
+   "bounds": [
+    145.698,
+    15.137,
+    145.788,
+    15.267
+   ],
+   "areaKm2": 51,
+   "isSmall": true
+  },
+  "BHR": {
+   "id": "BHR",
+   "geoName": "Bahrain",
+   "iso2": "BH",
+   "iso3": "BHR",
+   "labelPoint": [
+    50.555,
+    26.056
+   ],
+   "bounds": [
+    50.453,
+    25.855,
+    50.615,
+    26.194
+   ],
+   "areaKm2": 421,
+   "isSmall": true
+  },
+  "MAC": {
+   "id": "MAC",
+   "geoName": "Macau",
+   "iso2": "MO",
+   "iso3": "MAC",
+   "labelPoint": [
+    113.556,
+    22.13
+   ],
+   "bounds": [
+    113.534,
+    22.105,
+    113.567,
+    22.163
+   ],
+   "areaKm2": 14,
+   "isSmall": true
+  },
+  "ATC": {
+   "id": "ATC",
+   "geoName": "Ashmore and Cartier Islands",
+   "iso2": "AU",
+   "iso3": "AUS",
+   "labelPoint": [
+    123.586,
+    -12.433
+   ],
+   "bounds": [
+    123.575,
+    -12.439,
+    123.598,
+    -12.427
+   ],
+   "areaKm2": 3,
+   "isSmall": true
+  }
+ }
+}

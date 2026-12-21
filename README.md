@@ -4,7 +4,7 @@ An interactive educational and analytical atlas of the world's economic
 archetypes, political systems, productive structures and development
 indicators. The map is the interface; the economy is the subject.
 
-> Status: **Phase 0 — Foundation** (project skeleton). See
+> Status: **Phase 1 — Interactive map**. See
 > [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
 
 ## Technology stack
@@ -15,7 +15,7 @@ indicators. The map is the interface; the economy is the subject.
 | [React 19](https://react.dev/) | Reusable interface components (panels, filters, indicators) |
 | [TypeScript](https://www.typescriptlang.org/) | Typed data schemas for countries, classifications and indicators |
 | [Tailwind CSS 4](https://tailwindcss.com/) | Styling through centralized design tokens (`src/app/globals.css`) |
-| [MapLibre GL JS](https://maplibre.org/) | Interactive world map *(Phase 1)* |
+| [MapLibre GL JS](https://maplibre.org/) | Interactive world map |
 | [Recharts](https://recharts.org/) | Indicator charts *(Phase 7)* |
 | [Lucide React](https://lucide.dev/) | Icons |
 | [Vercel](https://vercel.com/) | Hosting and deployment |
@@ -60,17 +60,33 @@ automatically when a source file changes. Stop the server with `Ctrl+C`.
 | `npm run build` | Full production build — must pass before deploying |
 | `npm start` | Serves the production build locally (after `npm run build`) |
 
+## Data scripts
+
+| Command | What it does |
+|---|---|
+| `npm run data:geo` | Rebuilds the map boundary files from Natural Earth (only needed when updating boundaries; outputs are committed) |
+
 ## Project structure
 
 ```
 src/
-  app/            Pages and routes (Next.js App Router)
-  components/     Reusable React components
-docs/             Specification, decisions, data sources, development log
+  app/              Pages and routes (Next.js App Router)
+  components/
+    atlas/          Explorer state: connects the map with the panels
+    layout/         Navigation and page frame
+    map/            World map, controls, tooltip, loading/error states
+  lib/
+    geo/            Access to the generated boundary index
+    map/            Map style, colors, camera rules, MapLibre setup
+  data/geo/         Generated boundary index (committed)
+public/
+  data/geo/         Generated boundary and label files (committed)
+  fonts/glyphs/     Map label fonts
+scripts/            Data build scripts (run manually)
+docs/               Specification, decisions, data sources, development log
 ```
 
-The structure will grow with dedicated folders for map logic, data and
-classification logic — see [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md).
+See [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md) for the reasoning.
 
 ## Documentation
 

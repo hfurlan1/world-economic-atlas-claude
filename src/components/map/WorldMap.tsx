@@ -3,10 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import { Map as MapLibreMap, type MapGeoJSONFeature, type MapMouseEvent } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import type { PrimaryArchetype } from "@/config/taxonomy";
-import { getAllEntities, primaryArchetypeOf } from "@/lib/data/atlasData";
+import { getAllEntities } from "@/lib/data/atlasData";
 import { getBoundary } from "@/lib/geo/boundaryIndex";
-import { MAX_ZOOM, MIN_ZOOM, WORLD_BOUNDS, entityFrame, worldViewOptions } from "@/lib/map/camera";
+import { MAX_ZOOM, MIN_ZOOM, WORLD_BOUNDS, entityFrame, worldViewOptions, type MapInsets } from "@/lib/map/camera";
 import { setEntityState } from "@/lib/map/featureState";
 import { configureMapLibre } from "@/lib/map/maplibreSetup";
 import { INTERACTIVE_LAYERS, LAYER_IDS, buildMapStyle } from "@/lib/map/mapStyle";
@@ -18,8 +17,10 @@ export type MapHover = { id: string; x: number; y: number };
 
 type WorldMapProps = {
   selectedId: string | null;
-  /** When set, entities with another primary archetype are faded out. */
-  highlightedArchetype: PrimaryArchetype | null;
+  /** Entities faded out (outside the active filters or the highlighted archetype). */
+  dimmedIds: ReadonlySet<string>;
+  /** Width covered by floating panels, so the camera frames entities in the visible part. */
+  insets: MapInsets;
   onSelect: (id: string | null) => void;
   onHover: (hover: MapHover | null) => void;
 };
@@ -52,17 +53,20 @@ function supportsWebGL(): boolean {
  * The interactive world map. Owns the MapLibre instance and translates map
  * events (hover, click) into simple callbacks for the rest of the app.
  */
-export default function WorldMap({ selectedId, highlightedArchetype, onSelect, onHover }: WorldMapProps) {
+export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHover }: WorldMapProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const [status, setStatus] = useState<LoadStatus>(() => (supportsWebGL() ? "loading" : "error"));
 
-  // Keep the latest callbacks in refs so the map is created only once.
+  // Keep the latest callbacks and insets in refs so the map is created only once
+  // and the camera does not move again when only the panels change.
   const onSelectRef = useRef(onSelect);
   const onHoverRef = useRef(onHover);
+  const insetsRef = useRef(insets);
   useEffect(() => {
     onSelectRef.current = onSelect;
     onHoverRef.current = onHover;
+    insetsRef.current = insets;
   });
 
   // 1. Create the map once, and attach event handlers.
@@ -77,7 +81,7 @@ export default function WorldMap({ selectedId, highlightedArchetype, onSelect, o
         container,
         style: buildMapStyle(),
         bounds: WORLD_BOUNDS,
-        fitBoundsOptions: { padding: worldViewOptions().padding },
+        fitBoundsOptions: { padding: worldViewOptions(container.clientWidth, insetsRef.current).padding },
         minZoom: MIN_ZOOM,
         maxZoom: MAX_ZOOM,
         dragRotate: false,
@@ -163,7 +167,7 @@ export default function WorldMap({ selectedId, highlightedArchetype, onSelect, o
     setEntityState(map, selectedId, { selected: true });
     const entry = getBoundary(selectedId);
     if (entry) {
-      const { bounds, options } = entityFrame(entry, map.getContainer().clientWidth);
+      const { bounds, options } = entityFrame(entry, map.getContainer().clientWidth, insetsRef.current);
       map.fitBounds(bounds, options);
     }
     return () => {
@@ -171,15 +175,14 @@ export default function WorldMap({ selectedId, highlightedArchetype, onSelect, o
     };
   }, [selectedId, status]);
 
-  // 3. Fade out entities outside the highlighted archetype (legend hover).
+  // 3. Fade out entities outside the active filters / highlighted archetype.
   useEffect(() => {
     const map = mapRef.current;
     if (!map || status !== "ready") return;
     for (const entity of getAllEntities()) {
-      const dimmed = highlightedArchetype !== null && primaryArchetypeOf(entity.id) !== highlightedArchetype;
-      setEntityState(map, entity.id, { dimmed });
+      setEntityState(map, entity.id, { dimmed: dimmedIds.has(entity.id) });
     }
-  }, [highlightedArchetype, status]);
+  }, [dimmedIds, status]);
 
   // 4. Escape clears the selection.
   useEffect(() => {
@@ -192,7 +195,8 @@ export default function WorldMap({ selectedId, highlightedArchetype, onSelect, o
 
   const resetView = () => {
     onSelectRef.current(null);
-    mapRef.current?.fitBounds(WORLD_BOUNDS, worldViewOptions());
+    const map = mapRef.current;
+    map?.fitBounds(WORLD_BOUNDS, worldViewOptions(map.getContainer().clientWidth, insetsRef.current));
   };
 
   return (
@@ -200,14 +204,15 @@ export default function WorldMap({ selectedId, highlightedArchetype, onSelect, o
       {/* MapLibre forces `position: relative` on this element, so it is sized with h-full/w-full. */}
       <div ref={containerRef} className="h-full w-full" aria-label="Interactive world map" role="region" />
       {status === "ready" && (
-        <>
+        // Kept left of the country panel, so the controls are never hidden behind it.
+        <div className="pointer-events-none absolute inset-0" style={{ right: insets.right }}>
           <MapControls
             onZoomIn={() => mapRef.current?.zoomIn()}
             onZoomOut={() => mapRef.current?.zoomOut()}
             onReset={resetView}
           />
           <MapAttribution />
-        </>
+        </div>
       )}
       {status !== "ready" && <MapStatusOverlay status={status} />}
     </div>

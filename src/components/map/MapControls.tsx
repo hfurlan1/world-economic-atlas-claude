@@ -23,7 +23,7 @@ function ControlButton({ icon: Icon, label, onClick }: { icon: LucideIcon; label
 /** Zoom and reset-to-global-view buttons, floating at the bottom right of the map. */
 export function MapControls({ onZoomIn, onZoomOut, onReset }: MapControlsProps) {
   return (
-    <div className="absolute right-4 bottom-10 flex flex-col divide-y divide-line overflow-hidden rounded-md border border-line bg-surface/90 backdrop-blur-md">
+    <div className="pointer-events-auto absolute right-4 bottom-10 flex flex-col divide-y divide-line overflow-hidden rounded-md border border-line bg-surface/90 backdrop-blur-md">
       <ControlButton icon={Plus} label="Zoom in" onClick={onZoomIn} />
       <ControlButton icon={Minus} label="Zoom out" onClick={onZoomOut} />
       <ControlButton icon={Globe2} label="Reset to global view" onClick={onReset} />

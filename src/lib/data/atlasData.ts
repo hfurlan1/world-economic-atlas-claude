@@ -3,6 +3,7 @@ import institutionalJson from "@/data/classifications/institutional.json";
 import analyticalJson from "@/data/classifications/analytical.json";
 import indicatorsJson from "@/data/indicators/indicators.json";
 import { ARCHETYPES, UNCLASSIFIED, type PrimaryArchetype } from "@/config/taxonomy";
+import type { FilterableEntity } from "@/lib/filters/filterEntities";
 import type {
   AnalyticalClassification,
   Entity,
@@ -38,6 +39,14 @@ const indicators = indicatorsFile.entities;
 /** Date of the World Bank release used for the indicator snapshot (the "data reference date"). */
 export const indicatorsUpdatedOn = indicatorsFile.meta.worldBank.lastUpdated;
 
+/** Most recent review date of the analytical classifications (ISO date), or null if none. */
+export const classificationsReviewedOn: string | null =
+  Object.values(analytical)
+    .map((item) => item.reviewDate)
+    .filter((date): date is string => Boolean(date))
+    .sort()
+    .at(-1) ?? null;
+
 /** Most recent year the indicator snapshot covers. */
 export const latestIndicatorYear = indicatorsFile.meta.yearRange[1];
 
@@ -71,4 +80,39 @@ export function countByPrimaryArchetype(): Record<PrimaryArchetype, number> {
   ) as Record<PrimaryArchetype, number>;
   for (const id of Object.keys(entities)) counts[primaryArchetypeOf(id)] += 1;
   return counts;
+}
+
+/** Classification values of every entity, in the shape the filter logic expects. */
+export function getFilterableEntities(): FilterableEntity[] {
+  return Object.keys(entities).map((id) => ({
+    id,
+    primaryArchetype: primaryArchetypeOf(id),
+    secondaryArchetypes: analytical[id]?.secondaryArchetypes ?? [],
+    regimeType: institutional[id].politicalRegime.regimeType,
+    institutionalStructure: institutional[id].institutionalStructure.value,
+    economicSystem: analytical[id]?.economicSystem ?? null,
+    productiveStructure: analytical[id]?.productiveStructure ?? [],
+  }));
+}
+
+/** Entities whose name, alternative names or ISO codes contain the query (case- and accent-insensitive). */
+export function searchEntities(query: string, limit = 8): Entity[] {
+  const normalize = (text: string) => text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+  const q = normalize(query.trim());
+  if (!q) return [];
+  const scored: { entity: Entity; score: number }[] = [];
+  for (const entity of Object.values(entities)) {
+    const name = normalize(entity.name);
+    const others = [...entity.altNames, entity.iso2 ?? "", entity.iso3 ?? ""].map(normalize);
+    let score = -1;
+    if (name.startsWith(q)) score = 0;
+    else if (name.includes(q)) score = 1;
+    else if (others.some((other) => other.startsWith(q))) score = 2;
+    else if (others.some((other) => other.includes(q))) score = 3;
+    if (score >= 0) scored.push({ entity, score });
+  }
+  return scored
+    .sort((a, b) => a.score - b.score || a.entity.name.localeCompare(b.entity.name))
+    .slice(0, limit)
+    .map((item) => item.entity);
 }

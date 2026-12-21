@@ -204,3 +204,30 @@ the reasoning. Newest entries at the bottom.
   Sahrawi Arab Democratic Republic, one party to the dispute
   (`flagCode: null` override). Entities without an ISO code show a neutral
   placeholder.
+
+## TD-017 — Filter rules: OR within a group, AND between groups, faceted counts
+
+- **Decision:** selecting several values of one group widens the result
+  ("State Capitalism *or* State Socialism"); each active group narrows it
+  ("… *and* closed autocracy"). Each option shows how many entities would match
+  if it were selected, given the other groups. The rules are pure functions in
+  `src/lib/filters/filterEntities.ts`, unit-tested with Node's built-in test
+  runner (`npm test`), so no test framework dependency was added.
+- **Alternatives:** AND inside a group (an entity has one primary archetype, so
+  two archetypes would always give zero); plain totals instead of faceted counts
+  (misleading once another group is active).
+- Entities outside the filters are faded, not hidden: geography stays readable
+  and every entity remains selectable. Unclassified entities have no economic
+  system or productive structure, so those groups exclude them.
+
+## TD-018 — Explore panel on the left; camera insets on both sides
+
+- **Decision:** search, filters and legend live in one panel on the left
+  (300 px, `EXPLORE_PANEL_WIDTH`); the archetype filter is the legend. The
+  camera adds the widths of the open panels to its padding for both the world
+  view and a selected entity (`src/lib/map/camera.ts`), dropping them when less
+  than 40 % of the map would remain. Active-filter chips sit at the bottom of the
+  panel so that ticking an option never shifts the list under the pointer.
+- **Alternatives:** a separate legend plus a filter drawer (two overlapping
+  floating boxes); a top filter bar (too many groups for one row).
+

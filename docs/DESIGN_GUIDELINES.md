@@ -58,3 +58,18 @@ Fonts are self-hosted at build time through `next/font`.
   *Data unavailable* in italics.
 - Sector shares are thin neutral bars on a common 0–100 % scale; color stays
   reserved for archetypes.
+
+## Explore panel
+
+- Floats at the left, 300 px wide, same frame as the country panel; can be
+  hidden (a small *Explore* button then shows "X of 242" while filters are active).
+- Order: title → search → "Showing X of 242 entities" + *Reset all* →
+  collapsible filter groups (archetype open by default) → note on coverage →
+  no-results message and active-filter chips → footer with the map layer and
+  the data reference dates.
+- Options are checkbox rows with their faceted count on the right; options with
+  no match are faded but clickable. Archetype rows carry the color swatch and
+  act as the legend (hover/focus highlights the archetype on the map).
+- Filtered-out entities fade to the dimmed opacity; selection and hover still
+  work on them.
+

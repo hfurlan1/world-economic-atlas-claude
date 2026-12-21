@@ -4,7 +4,7 @@ An interactive educational and analytical atlas of the world's economic
 archetypes, political systems, productive structures and development
 indicators. The map is the interface; the economy is the subject.
 
-> Status: **Phase 4 — Country side panel**. See
+> Status: **Phase 5 — Filters and search**. See
 > [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
 
 ## Technology stack
@@ -58,6 +58,7 @@ automatically when a source file changes. Stop the server with `Ctrl+C`.
 |---|---|
 | `npm run typecheck` | TypeScript types across the whole project |
 | `npm run lint` | Code quality rules (ESLint) |
+| `npm test` | Unit tests of the filter logic (Node.js built-in test runner, needs Node.js 22.6+) |
 | `npm run build` | Full production build — must pass before deploying |
 | `npm start` | Serves the production build locally (after `npm run build`) |
 
@@ -77,6 +78,7 @@ src/
   app/              Pages and routes (Next.js App Router)
   components/
     atlas/          Explorer state: connects the map with the panels
+    explore/        Explore panel: search, filters, legend, active-filter summary
     layout/         Navigation and page frame
     map/            World map, controls, tooltip, loading/error states
     panel/          Country side panel and its sections
@@ -84,6 +86,7 @@ src/
   types/            TypeScript data types (the data "contract")
   lib/
     data/           Data access layer: the only module that reads data files
+    filters/        Filter rules and faceted counts (pure functions, unit-tested)
     geo/            Access to the generated boundary index
     map/            Map style, colors, camera rules, MapLibre setup
   data/

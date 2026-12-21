@@ -2,8 +2,8 @@
 
 ## Current status
 
-**Phase 4 — Country side panel: complete.** Phases 0–1 are on `main` on GitHub; Phase 2 is on the
-development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
+**Phase 5 — Combined filters and search: complete.** Phases 0–1 are on `main` on GitHub;
+Phases 2–5 are on the development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 
 ## Phase plan
 
@@ -14,8 +14,8 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 | 2 | Data model and taxonomy; pilot classifications; archetype colors and legend | ✅ Done |
 | 3 | Indicator pipeline (World Bank, UNDP) with source/year/status | ✅ Done |
 | 4 | Country side panel | ✅ Done |
-| 5 | Combined filters, reset, counts, active-filter summary | Next |
-| 6 | Complete classification of all entities (owner review) | Planned |
+| 5 | Combined filters, reset, counts, active-filter summary | ✅ Done |
+| 6 | Complete classification of all entities (owner review) | Next |
 | 7 | Expanded profile, sector charts, methodology page | Planned |
 | 8 | Responsiveness, accessibility, performance, production release | Planned |
 
@@ -168,19 +168,56 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 - Fixed during testing: the close button overlapped scrolled content; an
   "unclassified" sentence appeared twice.
 
+### 2026-12-21 — Phase 5: Combined filters and search
+
+**Done**
+- *Explore* panel on the left (`src/components/explore/`), replacing the
+  floating legend: name search, "Showing X of 242 entities", reset-all, four
+  filter groups (economic archetype, political system = regime type +
+  institutional structure, economic system, productive structure), active
+  filter chips, the map's color layer and the data reference dates. It can be
+  hidden and reopened.
+- The archetype group is also the legend: hovering an item highlights that
+  archetype on the map, ticking it filters. Optional "also match secondary
+  archetypes".
+- Filter rules (TD-017): OR within a group, AND between groups; each option
+  shows how many entities it would add given the other groups ("faceted"
+  counts); options with no match are faded but stay usable.
+- Entities outside the filters are faded on the map and their tooltip says
+  *Outside current filters*; they stay clickable.
+- Search by name, alternative name or ISO code, ignoring case and accents
+  ("cote" finds Côte d'Ivoire); keyboard: arrows, Enter, Escape.
+- Camera reserves room for both panels, also for the world view (TD-018);
+  map controls move left of the country panel instead of hiding behind it.
+- First unit tests (`npm test`, Node.js test runner): 9 tests of the filter logic.
+
+**Verification**
+- `data:check` ✅ `typecheck` ✅ `lint` ✅ `test` (9/9) ✅ `build` ✅.
+- Headless Chromium, dev and production, 1440×900 and 1024×768: rentier → 4,
+  plus secondary → 5, AND closed autocracy → 3 (Saudi Arabia shown, Norway
+  faded); faceted counts; chip removal; reset restores 242; legend hover;
+  search with accents, ISO code, no-result message, Enter selects and frames the
+  entity; Escape clears the search without closing the panel; hide/reopen
+  panel; no console errors or failed requests.
+- Fixed during testing: active-filter chips at the top pushed the list down,
+  so the pointer landed on another archetype after a click (chips moved to the
+  bottom of the panel); map controls were hidden behind the country panel.
+
 ## Known issues
 
 - Vercel project not yet created (requires the owner's account).
-- On tablets the open legend and the side panel together cover much of the
-  map; a compact layout is planned for Phase 8 (phones: bottom sheet).
+- On tablets the explore panel and the country panel together cover much of
+  the map (the explore panel can be hidden); a compact layout is planned for
+  Phase 8 (phones: bottom sheet).
 - Main exports and imports are not yet sourced (planned for Phase 7).
 - Only 34 of 242 entities have analytical classifications; the rest are
   *Unclassified* until Phase 6.
-- At tablet size the open legend covers part of the Americas (it can be
-  collapsed); responsive layout is planned for Phase 8.
 - Regime forms (one-party, military-led, ruling monarchy) come only from the
   Factbook's wording; e.g. the military governments of the Sahel are not yet
   tagged. Analytical tags will be added in Phase 6.
-- Entities are clickable only on the map; keyboard/search access comes in Phase 5.
+- Economic system and productive structure filters only reach the 34
+  classified entities until Phase 6.
+- Filters are not yet kept in the URL (a shareable link of a filtered view is a
+  candidate for Phase 8).
 - Automated browser checks live in a scratch script; a committed Playwright
   test suite is planned for Phase 8.

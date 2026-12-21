@@ -3,8 +3,14 @@ import { getEntity, primaryArchetypeOf } from "@/lib/data/atlasData";
 import { ArchetypeSwatch } from "@/components/atlas/ArchetypeSwatch";
 import type { MapHover } from "./WorldMap";
 
+type MapTooltipProps = {
+  hover: MapHover;
+  /** True when the entity does not match the active filters (it is faded on the map). */
+  outsideFilters: boolean;
+};
+
 /** Small label that follows the cursor: entity name and its primary archetype. */
-export function MapTooltip({ hover }: { hover: MapHover }) {
+export function MapTooltip({ hover, outsideFilters }: MapTooltipProps) {
   const entity = getEntity(hover.id);
   const archetypeId = primaryArchetypeOf(hover.id);
   const archetypeName = archetypeId === UNCLASSIFIED ? UNCLASSIFIED_INFO.name : ARCHETYPES[archetypeId].name;
@@ -20,6 +26,7 @@ export function MapTooltip({ hover }: { hover: MapHover }) {
         <ArchetypeSwatch archetype={archetypeId} />
         {archetypeName}
       </p>
+      {outsideFilters && <p className="mt-0.5 text-[10px] text-ink-faint">Outside current filters</p>}
     </div>
   );
 }

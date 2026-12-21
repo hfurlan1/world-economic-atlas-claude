@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Maximize2, X } from "lucide-react";
+import { ChevronDown, ChevronUp, Maximize2, X } from "lucide-react";
 import { MAIN_INDICATORS } from "@/config/indicators";
-import { SIDE_PANEL_WIDTH } from "@/config/layout";
+import { BOTTOM_SHEET_SHARE, SIDE_PANEL_WIDTH } from "@/config/layout";
 import { getProfile, indicatorsUpdatedOn } from "@/lib/data/atlasData";
 import { IndicatorList } from "@/components/atlas/IndicatorList";
 import { ArchetypeSection, EconomicSystemFacts, PoliticalSection } from "./ClassificationSections";
@@ -14,6 +14,8 @@ import { SectorBars } from "./SectorBars";
 
 type CountryPanelProps = {
   entityId: string;
+  /** "side": floating panel on the right (tablet, desktop). "sheet": bottom sheet (phones). */
+  variant?: "side" | "sheet";
   onSelect: (id: string) => void;
   onClose: () => void;
 };
@@ -23,9 +25,12 @@ type CountryPanelProps = {
  * (MASTER_SPEC §10). Floats over the right side of the map, which stays
  * visible and interactive. The camera leaves room for it (src/lib/map/camera.ts).
  */
-export function CountryPanel({ entityId, onSelect, onClose }: CountryPanelProps) {
+export function CountryPanel({ entityId, variant = "side", onSelect, onClose }: CountryPanelProps) {
   const profile = getProfile(entityId);
   const scrollRef = useRef<HTMLDivElement>(null);
+  // Phones: the sheet covers the lower half of the map, or almost all of it when expanded.
+  const [expanded, setExpanded] = useState(false);
+  const sheet = variant === "sheet";
 
   // A new selection starts at the top of the panel.
   useEffect(() => {
@@ -39,9 +44,25 @@ export function CountryPanel({ entityId, onSelect, onClose }: CountryPanelProps)
     <aside
       aria-labelledby="country-panel-title"
       data-testid="country-panel"
-      className="pointer-events-auto absolute top-4 right-4 bottom-4 flex max-w-[calc(100%-2rem)] flex-col overflow-hidden rounded-md border border-line bg-surface/95 shadow-xl shadow-black/30 backdrop-blur-md"
-      style={{ width: SIDE_PANEL_WIDTH }}
+      className={`pointer-events-auto absolute flex flex-col overflow-hidden rounded-md border border-line bg-surface/95 shadow-xl shadow-black/30 backdrop-blur-md ${
+        sheet ? "inset-x-2 bottom-2 z-10" : "top-4 right-4 bottom-4 z-10 max-w-[calc(100%-2rem)]"
+      }`}
+      style={
+        sheet ? { height: expanded ? "calc(100% - 1rem)" : `${BOTTOM_SHEET_SHARE * 100}%` } : { width: SIDE_PANEL_WIDTH }
+      }
     >
+      {sheet && (
+        <button
+          type="button"
+          onClick={() => setExpanded((value) => !value)}
+          aria-expanded={expanded}
+          aria-label={expanded ? "Show less of the panel" : "Show more of the panel"}
+          data-testid="sheet-toggle"
+          className="absolute top-3 right-12 z-10 flex h-8 w-8 items-center justify-center rounded-sm bg-surface text-ink-muted transition-colors hover:bg-surface-raised hover:text-ink focus-visible:outline focus-visible:outline-1 focus-visible:outline-accent"
+        >
+          {expanded ? <ChevronDown className="h-4 w-4" strokeWidth={1.5} /> : <ChevronUp className="h-4 w-4" strokeWidth={1.5} />}
+        </button>
+      )}
       <button
         type="button"
         onClick={onClose}
@@ -52,8 +73,14 @@ export function CountryPanel({ entityId, onSelect, onClose }: CountryPanelProps)
         <X className="h-4 w-4" strokeWidth={1.5} />
       </button>
 
-      <div ref={scrollRef} className="flex-1 overflow-y-auto overscroll-contain">
-        <EntityHeader entity={entity} onSelect={onSelect} />
+      {/* Focusable so keyboard users can scroll the panel (WCAG: scrollable region must be reachable). */}
+      <div
+        ref={scrollRef}
+        tabIndex={0}
+        aria-label={`Details of ${profile.entity.name}`}
+        className="flex-1 overflow-y-auto overscroll-contain focus-visible:outline focus-visible:outline-1 focus-visible:-outline-offset-1 focus-visible:outline-accent"
+      >
+        <EntityHeader entity={entity} onSelect={onSelect} twoActions={sheet} />
         <ArchetypeSection analytical={analytical} />
         <PanelSection title="Main indicators" testId="indicators-section">
           <IndicatorList indicators={indicators} ids={MAIN_INDICATORS} />

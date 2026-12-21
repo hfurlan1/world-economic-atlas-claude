@@ -29,6 +29,8 @@ type ExplorePanelProps = {
   onHighlightArchetype: (archetype: PrimaryArchetype | null) => void;
   onSelect: (id: string) => void;
   onCollapse: () => void;
+  /** Phones: the panel spans the map's width and sits above the country sheet. */
+  fullWidth?: boolean;
 };
 
 /**
@@ -46,6 +48,7 @@ export function ExplorePanel({
   onHighlightArchetype,
   onSelect,
   onCollapse,
+  fullWidth = false,
 }: ExplorePanelProps) {
   const activeCount = countActiveFilters(filters);
 
@@ -81,8 +84,10 @@ export function ExplorePanel({
     <aside
       aria-label="Explore: search and filters"
       data-testid="explore-panel"
-      className="pointer-events-auto absolute top-4 bottom-4 left-4 flex max-w-[calc(100%-2rem)] flex-col overflow-hidden rounded-md border border-line bg-surface/95 shadow-xl shadow-black/30 backdrop-blur-md"
-      style={{ width: EXPLORE_PANEL_WIDTH }}
+      className={`pointer-events-auto absolute flex flex-col overflow-hidden rounded-md border border-line bg-surface/95 shadow-xl shadow-black/30 backdrop-blur-md ${
+        fullWidth ? "inset-2 z-20" : "top-4 bottom-4 left-4 z-10 max-w-[calc(100%-2rem)]"
+      }`}
+      style={fullWidth ? undefined : { width: EXPLORE_PANEL_WIDTH }}
     >
       <div className="space-y-3 px-4 pt-4 pb-3">
         <div className="flex items-center justify-between">

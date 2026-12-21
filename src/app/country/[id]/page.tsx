@@ -33,7 +33,7 @@ export default function CountryProfilePage({ params }: PageProps<"/country/[id]"
   return (
     <div className="flex h-full flex-col">
       <TopNav />
-      <main className="flex-1 overflow-y-auto" data-testid="country-profile">
+      <main id="main" className="flex-1 overflow-y-auto" data-testid="country-profile">
         <div className="mx-auto grid max-w-6xl gap-12 px-6 py-10 lg:grid-cols-[180px_minmax(0,1fr)] lg:px-10">
           <aside className="order-last lg:order-first">
             <ProfileNav />

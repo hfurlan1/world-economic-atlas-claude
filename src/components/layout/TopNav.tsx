@@ -2,15 +2,17 @@ import Link from "next/link";
 
 type NavItem = {
   label: string;
+  /** Shorter label for phones. */
+  shortLabel?: string;
   href?: string;
   /** Items without an href are shown as upcoming features. */
   upcoming?: boolean;
 };
 
 const NAV_ITEMS: NavItem[] = [
-  { label: "Global Overview", href: "/" },
+  { label: "Global Overview", shortLabel: "Map", href: "/" },
   { label: "Compare", upcoming: true },
-  { label: "About / Methodology", href: "/about" },
+  { label: "About / Methodology", shortLabel: "About", href: "/about" },
 ];
 
 /**
@@ -19,23 +21,31 @@ const NAV_ITEMS: NavItem[] = [
  */
 export function TopNav() {
   return (
-    <header className="pointer-events-auto flex h-14 items-center justify-between border-b border-line bg-ocean/80 px-5 backdrop-blur-md">
+    <header className="pointer-events-auto flex h-14 items-center justify-between gap-4 border-b border-line bg-ocean/80 px-4 backdrop-blur-md sm:px-5">
       <Link href="/" className="flex items-baseline gap-2">
-        <span className="font-serif text-xl tracking-tight text-ink">
+        <span className="font-serif text-lg tracking-tight whitespace-nowrap text-ink sm:text-xl">
           World Economic Atlas
         </span>
       </Link>
 
       <nav aria-label="Main">
-        <ul className="flex items-center gap-6 text-sm">
+        <ul className="flex items-center gap-4 text-sm sm:gap-6">
           {NAV_ITEMS.map((item) => (
-            <li key={item.label}>
+            // Upcoming items are hidden on phones, where space is short.
+            <li key={item.label} className={item.upcoming ? "hidden md:block" : undefined}>
               {item.href ? (
                 <Link
                   href={item.href}
-                  className="text-ink-muted transition-colors hover:text-ink"
+                  className="whitespace-nowrap text-ink-muted transition-colors hover:text-ink"
                 >
-                  {item.label}
+                  {item.shortLabel ? (
+                    <>
+                      <span className="sm:hidden">{item.shortLabel}</span>
+                      <span className="hidden sm:inline">{item.label}</span>
+                    </>
+                  ) : (
+                    item.label
+                  )}
                 </Link>
               ) : (
                 <span

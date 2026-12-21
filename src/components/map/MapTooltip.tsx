@@ -17,7 +17,7 @@ export function MapTooltip({ hover, outsideFilters }: MapTooltipProps) {
 
   return (
     <div
-      className="pointer-events-none absolute z-10 rounded-sm border border-line-strong bg-surface/95 px-2.5 py-1.5 shadow-lg shadow-black/30"
+      className="pointer-events-none absolute z-20 rounded-sm border border-line-strong bg-surface/95 px-2.5 py-1.5 shadow-lg shadow-black/30"
       style={{ left: hover.x + 14, top: hover.y + 14 }}
       role="tooltip"
     >

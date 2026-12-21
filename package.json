@@ -16,7 +16,8 @@
     "data:indicators": "python3 scripts/data/build_indicators.py",
     "data:trade": "python3 scripts/data/build_trade.py",
     "data:evidence": "python3 scripts/data/build_evidence.py",
-    "test": "node --experimental-strip-types --no-warnings --test \"src/**/*.test.ts\""
+    "test": "node --experimental-strip-types --no-warnings --test \"src/**/*.test.ts\"",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "lucide-react": "^1.94.0",
@@ -27,6 +28,8 @@
     "recharts": "^3.11.3"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -39,6 +42,11 @@
     "typescript": "^5"
   },
   "engines": {
-    "node": ">=20.9"
+    "node": ">=22.6"
+  },
+  "overrides": {
+    "@axe-core/playwright": {
+      "playwright-core": "1.63.0"
+    }
   }
 }

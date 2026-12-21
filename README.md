@@ -4,7 +4,7 @@ An interactive educational and analytical atlas of the world's economic
 archetypes, political systems, productive structures and development
 indicators. The map is the interface; the economy is the subject.
 
-> Status: **Phase 7 — Expanded profile, charts and methodology**. See
+> Status: **Phase 8 — Responsiveness, accessibility, tests and release preparation**. See
 > [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
 
 ## Technology stack
@@ -25,7 +25,7 @@ versioned files inside the repository.
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/) **20.9 or newer** (22 LTS recommended).
+- [Node.js](https://nodejs.org/) **22.6 or newer** (22 or 24 LTS).
 - npm (installed together with Node.js).
 - Git.
 - Python 3.10+ — only to rebuild data with `npm run data:registry` (not needed to run the site).
@@ -60,6 +60,7 @@ automatically when a source file changes. Stop the server with `Ctrl+C`.
 | `npm run lint` | Code quality rules (ESLint) |
 | `npm test` | Unit tests of the filter logic and the structural-note rules (Node.js built-in test runner, needs Node.js 22.6+) |
 | `npm run build` | Full production build — must pass before deploying |
+| `npm run test:e2e` | Browser tests (Playwright) of the production build: map, filters, profiles, methodology, accessibility (axe), tablet and phone layouts. Run `npm run build` first; the first time on a computer, run `npx playwright install chromium` |
 | `npm start` | Serves the production build locally (after `npm run build`) |
 
 ## Data scripts
@@ -103,6 +104,7 @@ src/
 public/
   data/geo/         Generated boundary and label files (committed)
   fonts/glyphs/     Map label fonts
+e2e/                Browser tests (Playwright): behaviour, accessibility, layouts
 scripts/            Data build scripts (run manually)
 docs/               Specification, decisions, data sources, development log
 ```
@@ -122,6 +124,15 @@ See [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md) for the reasoning
 
 ## Deployment
 
-The project deploys to Vercel with zero configuration: import the GitHub
-repository in Vercel and every push to `main` is published automatically.
-Detailed steps will be added once the first deployment is configured.
+The project deploys to [Vercel](https://vercel.com/) with no configuration
+file, no environment variables and no API keys:
+
+1. Sign in to Vercel with the GitHub account that owns the repository.
+2. **Add New… → Project**, choose `world-economic-atlas-claude`, keep the
+   detected settings (Framework *Next.js*, build command `npm run build`) and
+   click **Deploy**.
+3. Vercel builds the site (about two minutes) and gives it a public address.
+
+Afterwards, every push to the production branch (`main` by default) is
+published automatically, and every other branch gets its own preview address.
+The data files are committed, so the build never downloads data.

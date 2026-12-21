@@ -2,9 +2,10 @@
 
 ## Current status
 
-**Phase 7 — Expanded profile, charts and methodology: complete** (awaiting
-owner review). Phases 0–1 are on `main` on GitHub; Phases 2–7 are on the
-development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
+**Phase 8 — Responsiveness, accessibility, tests and release preparation:
+complete, except the Vercel deployment itself**, which needs the owner's
+Vercel account. Phases 0–1 are on `main` on GitHub; Phases 2–8 are on the
+development branch `claude/serene-lamport-rdmohw`.
 
 ## Phase plan
 
@@ -18,7 +19,7 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 | 5 | Combined filters, reset, counts, active-filter summary | ✅ Done |
 | 6 | Complete classification of all entities (owner review) | ✅ Done |
 | 7 | Expanded profile, sector charts, methodology page | ✅ Done |
-| 8 | Responsiveness, accessibility, performance, production release | Next |
+| 8 | Responsiveness, accessibility, performance, production release | ✅ Done (deployment pending owner) |
 
 ## Milestones
 
@@ -268,29 +269,50 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
   Nigeria, Greenland, Montserrat and Antarctica profiles render all 8 sections;
   charts show 8 bars where data exists and a *Data unavailable* message
   otherwise; tooltip shows the definition; Nigeria lists fuels, inflation and
-  life expectancy as vulnerabilities; unknown id → not-found page (404 in
-  production); map → profile → back keeps Chile selected; `/?country=JPN`
+  life expectancy as vulnerabilities; unknown id → not-found page; map → profile → back keeps Chile selected; `/?country=JPN`
   opens Japan; Greenland's profile links to Denmark's; methodology lists 12
   archetype entries, 27 indicators, 16 rules; filter regression checks pass;
   no console errors.
 
+### 2026-12-21 — Phase 8: Responsiveness, accessibility, tests, release preparation
+
+**Done**
+- Three layout modes (TD-024): wide; compact (tablets: selecting a country
+  folds the explore panel); phone (explore panel as an overlay, country panel
+  as an expandable bottom sheet, short navigation labels). The camera leaves
+  room for a bottom sheet.
+- Accessibility (TD-025): `ink-faint` raised to reach 4.5:1 contrast; skip link;
+  keyboard order search → map → panel; focusable panel scroll area.
+- End-to-end suite (TD-026): 20 Playwright tests (`npm run test:e2e`) covering
+  the map, filters, search, URL selection, profiles, methodology, axe audits
+  and tablet/phone layouts.
+- Performance baseline with Lighthouse (TD-027).
+- Release preparation: Node ≥ 22.6 in `engines`; deployment steps in README.
+
+**Verification**
+- `data:check` ✅ `test` ✅ (17) `typecheck` ✅ `lint` ✅ `build` ✅
+  `test:e2e` ✅ (20/20, three consecutive runs).
+- axe: 0 violations on map, map + panel, profile and methodology (before: 1–2
+  rules failing per page, contrast and a non-focusable scroll area).
+- Lighthouse accessibility 100 and SEO 100 on all three pages.
+- Headless Chromium at 1440×900, 1180×820, 820×1180 and 390×844: no horizontal
+  overflow, panels inside the viewport, no console errors.
+
 ## Known issues
 
 - Vercel project not yet created (requires the owner's account).
-- On tablets the explore panel and the country panel together cover much of
-  the map (the explore panel can be hidden); a compact layout is planned for
-  Phase 8 (phones: bottom sheet).
+- Metadata text (10–11 px) is small on phones; Lighthouse counts about half of
+  the profile's text as below 12 px.
+- On a portrait phone the world view is slightly wider than the screen
+  (a MapLibre Mercator limit, TD-024).
 - The side panel does not list main exports and imports; they are on the full
   profile (keeping the trade file out of the map's JavaScript, TD-020).
 - Historical Context is a planned section (to be written by region and reviewed
   by the owner).
-- In development, and for non-browser clients, an unknown profile id returns
-  status 200 with the not-found page (noindex); browsers get 404 in production
-  (TD-021).
+- An unknown profile id shows the not-found page (noindex), but its HTTP
+  status can be 200 instead of 404 (TD-021).
 - Regime forms (one-party, military-led, ruling monarchy) come only from the
   Factbook's wording; e.g. the military governments of the Sahel are not yet
   tagged. Analytical regime-form tags are not yet added.
-- Filters are not yet kept in the URL (a shareable link of a filtered view is a
-  candidate for Phase 8).
-- Automated browser checks live in a scratch script; a committed Playwright
-  test suite is planned for Phase 8.
+- Filters are not kept in the URL (only the selected country is).
+- The bottom sheet is expanded with a button; dragging it is not supported.

@@ -277,9 +277,8 @@ the reasoning. Newest entries at the bottom.
   prefetches the shell once and reuses it for every profile link, so opening a
   profile is instant (the Next.js "instant navigation" insight asked for this).
 - **Trade-off:** an unknown id calls `notFound()` after streaming may have
-  begun. In production a browser request gets a real 404; a client that does not
-  ask for HTML can get status 200 with the not-found page, which Next.js marks
-  `noindex`. Acceptable: every valid id is pre-rendered, so only mistyped
+  begun, so the HTTP status is 404 or 200 depending on timing; either way the
+  not-found page is shown and Next.js marks it `noindex`. Acceptable: every valid id is pre-rendered, so only mistyped
   addresses are affected.
 - Charts use **Recharts** (MASTER_SPEC stack) for the two share charts (sector
   value added, export composition): horizontal bars, one hue, values written at
@@ -319,3 +318,62 @@ the reasoning. Newest entries at the bottom.
 - **Alternatives:** `useSearchParams` (needs a Suspense boundary around the
   whole explorer under Cache Components, for no gain); pushing a history entry
   per selection (Back would step through every country clicked).
+
+## TD-024 — Three layout modes for the map page
+
+- **Decision:** the map page has three modes by viewport width — wide
+  (≥ 1280 px), compact (640–1279 px) and phone (< 640 px) — defined in
+  `src/config/layout.ts` and read in React through `useLayoutMode`
+  (`useSyncExternalStore` over `matchMedia`; the server renders the wide
+  layout). In compact mode a selected country folds the explore panel; on
+  phones the country panel is a bottom sheet and the explore panel an overlay.
+  Whether the explore panel is open is stored as the user's own choice, or null
+  for "the default of the current mode", so no effect has to reset it.
+- The camera's `MapInsets` gained a `bottom` side for the sheet.
+- On a portrait phone MapLibre does not let the Mercator world become shorter
+  than the screen, so the world view stays slightly wider than the screen and
+  is panned sideways; the minimum zoom is lowered to 0 for narrow maps.
+- **Alternatives:** CSS breakpoints alone (the camera needs the panel sizes in
+  JavaScript); a separate mobile page (duplicate logic).
+
+## TD-025 — Accessibility fixes and automated checks
+
+- **Decision:** `ink-faint` was raised to `#8c887f` (≥ 4.5:1 on all surfaces);
+  the explore panel now precedes the map in the document so Tab reaches search
+  before the map; a skip link and focusable scroll areas were added. axe
+  (via `@axe-core/playwright`) runs in the end-to-end suite with the WCAG 2.1
+  A/AA and best-practice rules.
+- **Alternatives:** keeping the darker tone for metadata (fails AA for small
+  text); manual audits only (regressions would go unnoticed).
+
+## TD-026 — End-to-end test suite with Playwright
+
+- **Decision:** `e2e/*.spec.ts`, run by `npm run test:e2e` against the
+  production build (`next start` on port 3300, started by Playwright). Three
+  projects: desktop (1440×900) for behaviour and accessibility, tablet
+  (820×1180) and phone (390×844) for layout. `@playwright/test` is pinned to an
+  exact version so the installed browser always matches; an npm `overrides`
+  entry makes `@axe-core/playwright` use the same `playwright-core`.
+- Tests assert behaviour and invariants (legend counts add up to 242; a
+  combined filter shows fewer entities than one filter) rather than numbers
+  that change with each data release.
+- **Alternatives:** Cypress (a second browser-automation stack for no gain);
+  keeping ad-hoc scripts (not reproducible by the owner).
+
+## TD-027 — Performance baseline
+
+Measured with Lighthouse 12 (simulated mid-range phone, slow 4G) on the
+production build, Phase 8:
+
+| Page | Performance | Accessibility | Best practices | SEO | LCP | TBT | CLS |
+|---|---|---|---|---|---|---|---|
+| Map `/` | 63 | 100 | 100 | 100 | 3.2 s | 3.5 s | 0 |
+| Profile `/country/BRA` | 70 | 100 | 96 | 100 | 4.0 s | 0.7 s | 0 |
+| Methodology `/about` | 94 | 100 | 100 | 100 | 2.8 s | 0.2 s | 0 |
+
+On a desktop without throttling the map is interactive in about 1.7 s and the
+first content appears in about 0.16 s. Most of the map's main-thread time is
+MapLibre itself (WebGL rendering, ≈ 260 KB of the 480 KB of compressed
+JavaScript); the profile's is the React runtime and Recharts. No change was
+judged worth its complexity now; candidates if needed: loading the charts only
+when scrolled into view, and simplifying boundary geometry further.

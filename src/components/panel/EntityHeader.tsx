@@ -8,16 +8,18 @@ type EntityHeaderProps = {
   entity: Entity;
   /** Selecting the parent state from a territory's panel. */
   onSelect: (id: string) => void;
+  /** Two buttons (expand and close) sit over the header on phones instead of one. */
+  twoActions?: boolean;
 };
 
 /** Name, flag, legal status and basic geographic facts of an entity. */
-export function EntityHeader({ entity, onSelect }: EntityHeaderProps) {
+export function EntityHeader({ entity, onSelect, twoActions = false }: EntityHeaderProps) {
   const parent = entity.parentId ? getEntity(entity.parentId) : undefined;
   const relation = parentRelation(entity);
 
   return (
     <header className="px-5 pt-5 pb-4">
-      <div className="flex items-start gap-3 pr-8">
+      <div className={`flex items-start gap-3 ${twoActions ? "pr-20" : "pr-8"}`}>
         <Flag code={entity.flagCode} name={entity.name} />
         <div className="min-w-0">
           <h2 id="country-panel-title" className="font-serif text-2xl leading-tight text-ink">

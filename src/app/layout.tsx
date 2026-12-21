@@ -28,7 +28,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${sourceSerif.variable} ${inter.variable} h-full antialiased`}
     >
-      <body className="h-full overflow-hidden font-sans">{children}</body>
+      <body className="h-full overflow-hidden font-sans">
+        {/* First stop for keyboard users: jump past the navigation. Visible only when focused. */}
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-sm focus:bg-surface-raised focus:px-3 focus:py-2 focus:text-sm focus:text-ink focus:outline focus:outline-1 focus:outline-accent"
+        >
+          Skip to main content
+        </a>
+        {children}
+      </body>
     </html>
   );
 }

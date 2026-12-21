@@ -42,7 +42,7 @@ export default function AboutPage() {
   return (
     <div className="flex h-full flex-col">
       <TopNav />
-      <main className="flex-1 overflow-y-auto" data-testid="methodology">
+      <main id="main" className="flex-1 overflow-y-auto" data-testid="methodology">
         <article className="mx-auto max-w-3xl px-6 py-14">
           <h1 className="font-serif text-4xl text-ink">About and Methodology</h1>
           <p className="mt-6 leading-relaxed text-ink-muted">

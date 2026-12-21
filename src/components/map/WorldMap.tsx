@@ -5,7 +5,7 @@ import { Map as MapLibreMap, type MapGeoJSONFeature, type MapMouseEvent } from "
 import "maplibre-gl/dist/maplibre-gl.css";
 import { getAllEntities } from "@/lib/data/atlasData";
 import { getBoundary } from "@/lib/geo/boundaryIndex";
-import { MAX_ZOOM, MIN_ZOOM, WORLD_BOUNDS, entityFrame, worldViewOptions, type MapInsets } from "@/lib/map/camera";
+import { MAX_ZOOM, WORLD_BOUNDS, minZoomFor, entityFrame, worldViewOptions, type MapInsets, type MapSize } from "@/lib/map/camera";
 import { setEntityState } from "@/lib/map/featureState";
 import { configureMapLibre } from "@/lib/map/maplibreSetup";
 import { INTERACTIVE_LAYERS, LAYER_IDS, buildMapStyle } from "@/lib/map/mapStyle";
@@ -53,6 +53,8 @@ function supportsWebGL(): boolean {
  * The interactive world map. Owns the MapLibre instance and translates map
  * events (hover, click) into simple callbacks for the rest of the app.
  */
+const sizeOf = (element: HTMLElement): MapSize => ({ width: element.clientWidth, height: element.clientHeight });
+
 export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHover }: WorldMapProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
@@ -86,8 +88,8 @@ export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHo
         container,
         style: buildMapStyle(),
         bounds: WORLD_BOUNDS,
-        fitBoundsOptions: { padding: worldViewOptions(container.clientWidth, insetsRef.current).padding },
-        minZoom: MIN_ZOOM,
+        fitBoundsOptions: { padding: worldViewOptions(sizeOf(container), insetsRef.current).padding },
+        minZoom: minZoomFor(container.clientWidth),
         maxZoom: MAX_ZOOM,
         dragRotate: false,
         pitchWithRotate: false,
@@ -173,7 +175,7 @@ export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHo
     setEntityState(map, selectedId, { selected: true });
     const entry = getBoundary(selectedId);
     if (entry) {
-      const { bounds, options } = entityFrame(entry, map.getContainer().clientWidth, insetsRef.current);
+      const { bounds, options } = entityFrame(entry, sizeOf(map.getContainer()), insetsRef.current);
       map.fitBounds(bounds, options);
     }
     return () => {
@@ -202,7 +204,7 @@ export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHo
   const resetView = () => {
     onSelectRef.current(null);
     const map = mapRef.current;
-    map?.fitBounds(WORLD_BOUNDS, worldViewOptions(map.getContainer().clientWidth, insetsRef.current));
+    map?.fitBounds(WORLD_BOUNDS, worldViewOptions(sizeOf(map.getContainer()), insetsRef.current));
   };
 
   return (
@@ -210,8 +212,8 @@ export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHo
       {/* MapLibre forces `position: relative` on this element, so it is sized with h-full/w-full. */}
       <div ref={containerRef} className="h-full w-full" aria-label="Interactive world map" role="region" />
       {status === "ready" && (
-        // Kept left of the country panel, so the controls are never hidden behind it.
-        <div className="pointer-events-none absolute inset-0" style={{ right: insets.right }}>
+        // Kept clear of the country panel (or the phone's bottom sheet), so the controls are never hidden behind it.
+        <div className="pointer-events-none absolute inset-0" style={{ right: insets.right, bottom: insets.bottom }}>
           <MapControls
             onZoomIn={() => mapRef.current?.zoomIn()}
             onZoomOut={() => mapRef.current?.zoomOut()}

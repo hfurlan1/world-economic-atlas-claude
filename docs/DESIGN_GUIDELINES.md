@@ -21,7 +21,7 @@ each one as utility classes (`bg-ocean`, `text-ink-muted`, `border-line`…).
 | `surface` / `surface-raised` | `#111821` / `#17202b` | Panels |
 | `line` / `line-strong` | warm white at 9% / 18% | Hairline borders |
 | `ink` | `#e8e4da` | Primary text (warm off-white) |
-| `ink-muted` / `ink-faint` | `#a19d93` / `#6d6a63` | Secondary / tertiary text |
+| `ink-muted` / `ink-faint` | `#a19d93` / `#8c887f` | Secondary / tertiary text (`ink-faint` raised from `#6d6a63` in Phase 8 to reach 4.5:1 on every surface) |
 | `land` | `#27303a` | Land with no classification |
 | `accent` | `#c9a96e` | Selection, focus (muted brass) |
 | `data` | `#b8924a` | Single-series chart marks (deeper brass; passes the lightness, chroma and contrast checks on `surface`) |
@@ -74,6 +74,31 @@ Fonts are self-hosted at build time through `next/font`.
 - Filtered-out entities fade to the dimmed opacity; selection and hover still
   work on them.
 
+## Screen sizes (Phase 8)
+
+| Mode | Width | Map page |
+|---|---|---|
+| Wide | ≥ 1280 px | Explore panel (left) and country panel (right) side by side |
+| Compact | 640–1279 px (tablets, small laptops) | Same panels; selecting a country folds the explore panel (the *Explore* button reopens it) |
+| Phone | < 640 px | Explore panel closed at first and opens over the whole map; the country panel is a bottom sheet over half the map, expandable to full height |
+
+Defined once in `src/config/layout.ts` and read by `useLayoutMode`. The camera
+leaves room for whatever panels are open (left, right or bottom). On phones the
+top navigation uses short labels (*Map*, *About*) and hides upcoming items.
+The profile and methodology pages are single-column reading pages at every
+width; the profile's table of contents appears from 1024 px.
+
+## Accessibility (Phase 8)
+
+- Text colors reach WCAG AA contrast (4.5:1) on every surface.
+- Keyboard order follows the reading order: *Skip to main content* → navigation
+  → explore panel (search, filters) → map and its controls → country panel.
+  Panels float above the map with `z-index`, so their visual position does not
+  depend on document order.
+- The country panel's scrolling area is focusable, so it can be scrolled with
+  the keyboard. Escape closes the selection.
+- `npm run test:e2e` runs axe on the map, the map with a selected country, a
+  profile and the methodology page; any WCAG A/AA violation fails the suite.
 
 ## Full country profile
 

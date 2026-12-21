@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/*
+ * World Economic Atlas — design tokens.
+ *
+ * Every color, font and radius used by the interface is defined here once.
+ * Tailwind reads the `@theme` block and turns each token into utility
+ * classes, e.g. `--color-ink` becomes `text-ink`, `bg-ink`, `border-ink`.
+ * See docs/DESIGN_GUIDELINES.md for the rationale behind each value.
+ */
+@theme {
+  /* Surfaces: a deep, slightly blue "night ocean" family */
+  --color-ocean: #0b1016;
+  --color-surface: #111821;
+  --color-surface-raised: #17202b;
+  --color-line: rgb(232 228 218 / 0.09);
+  --color-line-strong: rgb(232 228 218 / 0.18);
+
+  /* Text: warm off-white, a quiet nod to printed atlases */
+  --color-ink: #e8e4da;
+  --color-ink-muted: #a19d93;
+  --color-ink-faint: #6d6a63;
+
+  /* Land without a classification, and the selection accent (muted brass) */
+  --color-land: #27303a;
+  --color-accent: #c9a96e;
+
+  /* Typography */
+  --font-serif: var(--font-source-serif), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body {
+  background: var(--color-ocean);
+  color: var(--color-ink);
+}
+
+/* Numbers line up in columns (useful for indicator tables). */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}

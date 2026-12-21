@@ -1,0 +1,90 @@
+# World Economic Atlas
+
+An interactive educational and analytical atlas of the world's economic
+archetypes, political systems, productive structures and development
+indicators. The map is the interface; the economy is the subject.
+
+> Status: **Phase 0 — Foundation** (project skeleton). See
+> [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
+
+## Technology stack
+
+| Technology | Role in this project |
+|---|---|
+| [Next.js 16](https://nextjs.org/) (App Router) | Application framework: pages, routing, production build |
+| [React 19](https://react.dev/) | Reusable interface components (panels, filters, indicators) |
+| [TypeScript](https://www.typescriptlang.org/) | Typed data schemas for countries, classifications and indicators |
+| [Tailwind CSS 4](https://tailwindcss.com/) | Styling through centralized design tokens (`src/app/globals.css`) |
+| [MapLibre GL JS](https://maplibre.org/) | Interactive world map *(Phase 1)* |
+| [Recharts](https://recharts.org/) | Indicator charts *(Phase 7)* |
+| [Lucide React](https://lucide.dev/) | Icons |
+| [Vercel](https://vercel.com/) | Hosting and deployment |
+
+No external database and no API keys are required: all data is stored as
+versioned files inside the repository.
+
+## Requirements
+
+- [Node.js](https://nodejs.org/) **20.9 or newer** (22 LTS recommended).
+- npm (installed together with Node.js).
+- Git.
+
+## Installation
+
+Run these commands in a terminal, in the folder where you keep projects:
+
+```bash
+git clone https://github.com/hfurlan1/world-economic-atlas-claude.git
+cd world-economic-atlas-claude
+npm install
+```
+
+`npm install` downloads every library listed in `package.json` into a local
+`node_modules/` folder. It takes a minute or two the first time.
+
+## Local development
+
+```bash
+npm run dev
+```
+
+Then open <http://localhost:3000> in a browser. The page reloads
+automatically when a source file changes. Stop the server with `Ctrl+C`.
+
+## Quality checks
+
+| Command | What it checks |
+|---|---|
+| `npm run typecheck` | TypeScript types across the whole project |
+| `npm run lint` | Code quality rules (ESLint) |
+| `npm run build` | Full production build — must pass before deploying |
+| `npm start` | Serves the production build locally (after `npm run build`) |
+
+## Project structure
+
+```
+src/
+  app/            Pages and routes (Next.js App Router)
+  components/     Reusable React components
+docs/             Specification, decisions, data sources, development log
+```
+
+The structure will grow with dedicated folders for map logic, data and
+classification logic — see [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md).
+
+## Documentation
+
+- [docs/MASTER_SPEC.md](docs/MASTER_SPEC.md) — product and engineering specification
+- [AGENTS.md](AGENTS.md) — working rules for AI coding agents
+- [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) — milestones and status
+- [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md) — architecture decisions
+- [docs/DESIGN_GUIDELINES.md](docs/DESIGN_GUIDELINES.md) — visual design system
+- [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md) — data sources and methodology
+- [docs/TAXONOMY.md](docs/TAXONOMY.md) — economic archetypes
+- [docs/DATA_SCHEMA.md](docs/DATA_SCHEMA.md) — data structures
+
+## Deployment
+
+The project deploys to Vercel with zero configuration: import the GitHub
+repository in Vercel and every push to `main` is published automatically.
+Detailed steps will be added once the first deployment is configured.

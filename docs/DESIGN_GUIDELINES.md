@@ -1,0 +1,37 @@
+# Design Guidelines
+
+## Principles
+
+1. **The map is the dominant element.** Interface elements float over it
+   and stay thin, translucent and few.
+2. **Editorial, not dashboard.** Serif headings, generous spacing, hairline
+   dividers instead of boxes, cards and shadows.
+3. **Restraint.** Muted geographic colors; one accent color for selection.
+4. **Show the source.** Every number carries its year and source, in a
+   quieter tone than the number itself.
+
+## Tokens
+
+All tokens live in `src/app/globals.css` (`@theme` block). Tailwind exposes
+each one as utility classes (`bg-ocean`, `text-ink-muted`, `border-line`…).
+
+| Token | Value | Use |
+|---|---|---|
+| `ocean` | `#0b1016` | Page and sea background |
+| `surface` / `surface-raised` | `#111821` / `#17202b` | Panels |
+| `line` / `line-strong` | warm white at 9% / 18% | Hairline borders |
+| `ink` | `#e8e4da` | Primary text (warm off-white) |
+| `ink-muted` / `ink-faint` | `#a19d93` / `#6d6a63` | Secondary / tertiary text |
+| `land` | `#27303a` | Land with no classification |
+| `accent` | `#c9a96e` | Selection, focus (muted brass) |
+
+Archetype colors will be defined in the centralized taxonomy configuration
+(Phase 2) and documented in [TAXONOMY.md](TAXONOMY.md).
+
+## Typography
+
+- **Source Serif 4** (`font-serif`): brand, headings, country names.
+- **Inter** (`font-sans`): interface text, labels, numbers.
+- Numbers in tables use the `.tabular` class so digits align.
+
+Fonts are self-hosted at build time through `next/font`.

@@ -107,3 +107,57 @@ the reasoning. Newest entries at the bottom.
 - Rotation and pitch are disabled: this is a flat thematic atlas.
 - `window.__atlasMap` is exposed in development builds only, for automated
   browser tests.
+
+## TD-010 — Data model: registry, sourced and analytical classifications
+
+- **Decision:** three layers of data files, all keyed by the entity ID
+  (`ADM0_A3`): the **entity registry** (identity), **institutional
+  classifications** (sourced, generated) and **analytical classifications**
+  (project-made, hand-edited). Types in `src/types/atlas.ts`; vocabularies in
+  `src/config/`; the interface reads data only through `src/lib/data/atlasData.ts`.
+- **Why:** MASTER_SPEC §11–12 require separating official/institutional data
+  from the project's own analysis. Generated and hand-edited files never mix,
+  so re-running a script cannot overwrite curated work.
+- **Alternatives:** one big file per country (simpler to read, but mixes
+  sources and makes regeneration risky); TypeScript data modules (type-checked,
+  but awkward to generate from Python).
+- **Validation:** JSON imports are not type-checked by TypeScript, so
+  `npm run data:check` (`scripts/data/check-data.mjs`) validates every value
+  against the vocabularies in `src/config/`. It imports those `.ts` files
+  directly with Node's built-in type stripping (`--experimental-strip-types`),
+  so the vocabularies are defined once.
+
+## TD-011 — Registry pipeline in Python with pinned sources
+
+- **Decision:** `scripts/data/build_registry.py` builds the registry and the
+  institutional classifications from UN M49, the CIA World Factbook and V-Dem
+  v16, each pinned to a fixed commit. Implements TD-006 for these datasets.
+- **V-Dem access:** v-dem.net is not reachable from the build environment; the
+  dataset is read from V-Dem's official `vdemdata` GitHub package (R data file,
+  read in Python with `pyreadr`). Only `v2x_regime` is extracted.
+- **Curated overrides** live in `scripts/data/entity-overrides.json` and in
+  `INSTITUTIONAL_OVERRIDES` inside the script, each with a reason.
+
+## TD-012 — Fifth sovereignty status: limited recognition
+
+- **Decision:** add `limited-recognition` (Kosovo, Taiwan, Palestine) to the
+  four statuses in MASTER_SPEC §7. Unrecognized or disputed entities
+  (Northern Cyprus, Somaliland, Western Sahara, Siachen) are
+  `other-non-sovereign`, with the internationally recognized state as parent
+  where one exists.
+- **Why:** treating these states as either fully sovereign or as territories
+  would be inaccurate.
+
+## TD-013 — Archetype colors through MapLibre "match" expressions
+
+- **Decision:** the fill color of each entity is a `match` expression on the
+  feature `id`, generated from the classifications when the style is built
+  (`src/lib/map/thematicLayer.ts`). Hover and selection use lighter tints of
+  the same hue. Legend highlighting uses a `dimmed` feature state that lowers
+  opacity; Phase 5 filters will reuse it.
+- **Why:** no need to regenerate the GeoJSON when a classification changes;
+  colors come from one configuration (`src/config/taxonomy.ts`).
+- Map labels use the registry display names through the same mechanism.
+- **Palette limitation:** eleven categories cannot all be distinguished under
+  colour-vision deficiency; the legend highlight, tooltip and selection panel
+  always name the archetype (see TAXONOMY.md).

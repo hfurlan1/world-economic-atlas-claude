@@ -1,0 +1,3689 @@
+{
+ "meta": {
+  "sources": {
+   "vdem": {
+    "name": "V-Dem Dataset v16 (Regimes of the World, v2x_regime)",
+    "version": "v16",
+    "url": "https://raw.githubusercontent.com/vdeminstitute/vdemdata/f4dd26922e658442524dfd954bf14f7ebe622d5d/data/vdem.RData"
+   },
+   "factbook": {
+    "name": "CIA World Factbook via factbook/factbook.json",
+    "version": "144d697",
+    "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/"
+   }
+  }
+ },
+ "entities": {
+  "ABW": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy; part of the Kingdom of the Netherlands",
+    "note": null
+   }
+  },
+  "AFG": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "theocratic-system",
+    "source": "cia-factbook",
+    "sourceText": "theocratic; the United States does not recognize the Taliban Government",
+    "note": "Factbook: 'theocratic'; the Taliban government is not widely recognized."
+   }
+  },
+  "AGO": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "AIA": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (House of Assembly); self-governing overseas territory of the UK",
+    "note": null
+   }
+  },
+  "ALB": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "ALD": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "AND": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (since March 1993) that retains its chiefs of state in the form of a co-principality; the two princes are the President of France and Bishop of Seu d'Urgell, Spain",
+    "note": "Parliamentary co-principality; the two co-princes are constitutional heads of state."
+   }
+  },
+  "ARE": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "ruling-monarchy"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "other-structure",
+    "source": "cia-factbook",
+    "sourceText": "federation of monarchies",
+    "note": "Federation of seven hereditary monarchies (emirates)."
+   }
+  },
+  "ARG": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "ARM": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy; note - constitutional changes adopted in December 2015 transformed the government to a parliamentary system",
+    "note": "Factbook: 'parliamentary democracy' after the 2015 constitutional reform."
+   }
+  },
+  "ASM": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "unincorporated, unorganized Territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches",
+    "note": null
+   }
+  },
+  "ATA": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "the Antarctic Treaty and its follow-on agreements govern the use of Antarctica, ensuring it is used only for peaceful purposes and scientific research; signed in 1959 and in force since 1961, the original Treaty bans military activity, weapons testing, and nuclear waste disposal, while allowing military personnel to assist with research or other peaceful efforts; it promotes international cooperation in science, guarantees the free exchange of research, and freezes territorial claims; the Treaty covers all land and ice south of 60° south latitude, and allows Treaty nations to inspect any station or facilitydecisions are made by consensus at annual meetings, and member countries implement these decisions through their national laws (see “Legal system”); additional agreements have strengthened the Treaty system, including conventions to protect seals (1972) and other marine life (1980), as well as an environmental protocol (1991, took effect in 1998); the protocol bans mining and includes strict rules on environmental impact, waste, pollution, wildlife, and protected areas; as of December 2024, there are 58 member nations: 29 consultative members, including the 7 claimant countries (Argentina, Australia, Chile, France, New Zealand, Norway, and the UK), and 29 non-consultative members; a permanent Antarctic Treaty Secretariat, established in 2004 in Buenos Aires, supports the system",
+    "note": null
+   }
+  },
+  "ATC": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "ATF": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "ATG": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "AUS": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "AUT": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary republic",
+    "note": null
+   }
+  },
+  "AZE": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "BDI": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "BEL": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary democracy under a constitutional monarchy",
+    "note": null
+   }
+  },
+  "BEN": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "BFA": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "BGD": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "BGR": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "BHR": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "constitutional monarchy",
+    "note": null
+   }
+  },
+  "BHS": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "BIH": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "BLM": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Territorial Council); overseas collectivity of France",
+    "note": null
+   }
+  },
+  "BLR": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic in name, although in fact a dictatorship",
+    "note": "Factbook: 'presidential republic in name, although in fact a dictatorship'."
+   }
+  },
+  "BLZ": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (National Assembly) under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "BMU": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "Overseas Territory of the UK with limited self-government; parliamentary democracy",
+    "note": null
+   }
+  },
+  "BOL": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "BRA": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal presidential republic",
+    "note": null
+   }
+  },
+  "BRB": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic; a Commonwealth realm",
+    "note": "Factbook: 'parliamentary republic' since 2021."
+   }
+  },
+  "BRN": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": [
+     "ruling-monarchy"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "absolute-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "absolute monarchy or sultanate",
+    "note": null
+   }
+  },
+  "BTN": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "constitutional monarchy",
+    "note": null
+   }
+  },
+  "BWA": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "CAF": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "CAN": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary democracy (Parliament of Canada) under a constitutional monarchy; a Commonwealth realm; federal and state authorities and responsibilities regulated in constitution",
+    "note": null
+   }
+  },
+  "CHE": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "other-structure",
+    "source": "cia-factbook",
+    "sourceText": "federal republic (formally a confederation)",
+    "note": "Directorial system: a seven-member Federal Council acts collectively as head of state and government."
+   }
+  },
+  "CHL": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "CHN": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "one-party"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "one-party-socialist-republic",
+    "source": "cia-factbook",
+    "sourceText": "communist party-led state",
+    "note": null
+   }
+  },
+  "CIV": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "CMR": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "COD": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "COG": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "COK": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy",
+    "note": null
+   }
+  },
+  "COL": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "COM": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal presidential republic",
+    "note": null
+   }
+  },
+  "CPV": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "CRI": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "CUB": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "one-party"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "one-party-socialist-republic",
+    "source": "cia-factbook",
+    "sourceText": "communist state",
+    "note": null
+   }
+  },
+  "CUW": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy",
+    "note": null
+   }
+  },
+  "CYM": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy; self-governing overseas territory of the UK",
+    "note": null
+   }
+  },
+  "CYN": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "CYP": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "Republic of Cyprus - presidential republic; self-declared \"Turkish Republic of Northern Cyprus\" (TRNC) - parliamentary republic with enhanced presidency",
+    "note": "Factbook: Republic of Cyprus is a presidential republic."
+   }
+  },
+  "CZE": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "DEU": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary republic",
+    "note": null
+   }
+  },
+  "DJI": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "DMA": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "DNK": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "DOM": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "DZA": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "ECU": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "EGY": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "ERI": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "other-structure",
+    "source": "cia-factbook",
+    "sourceText": "authoritarian",
+    "note": "Factbook: 'authoritarian'; the 1997 constitution has never been implemented."
+   }
+  },
+  "ESP": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "EST": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "ETH": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary republic",
+    "note": null
+   }
+  },
+  "FIN": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "FJI": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "FLK": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Legislative Assembly); self-governing overseas territory of the UK",
+    "note": null
+   }
+  },
+  "FRA": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "FRO": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Faroese Parliament); part of the Kingdom of Denmark",
+    "note": null
+   }
+  },
+  "FSM": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "other-structure",
+    "source": "cia-factbook",
+    "sourceText": "federal republic in free association with the US",
+    "note": null
+   }
+  },
+  "GAB": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "GBR": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "GEO": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "GGY": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (States of Deliberation)",
+    "note": null
+   }
+  },
+  "GHA": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "GIB": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Parliament); self-governing overseas territory of the UK",
+    "note": null
+   }
+  },
+  "GIN": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "GMB": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "GNB": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "GNQ": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "GRC": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "GRD": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "GRL": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Parliament of Greenland or Inatsisartut)",
+    "note": null
+   }
+  },
+  "GTM": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "GUM": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches",
+    "note": null
+   }
+  },
+  "GUY": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "HKG": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": "V-Dem codes Hong Kong separately from China.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "presidential limited democracy; a special administrative region of the People's Republic of China",
+    "note": null
+   }
+  },
+  "HMD": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "HND": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "HRV": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "HTI": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "HUN": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "IDN": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "IMN": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Tynwald)",
+    "note": null
+   }
+  },
+  "IND": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary republic",
+    "note": null
+   }
+  },
+  "IOA": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "IOT": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "IRL": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "IRN": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "theocratic-system",
+    "source": "cia-factbook",
+    "sourceText": "theocratic republic",
+    "note": null
+   }
+  },
+  "IRQ": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary republic",
+    "note": null
+   }
+  },
+  "ISL": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "unitary parliamentary republic",
+    "note": null
+   }
+  },
+  "ISR": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy",
+    "note": "Factbook: 'parliamentary democracy'; head of state is a president elected by parliament."
+   }
+  },
+  "ITA": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "JAM": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Parliament) under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "JEY": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Assembly of the States of Jersey)",
+    "note": null
+   }
+  },
+  "JOR": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "JPN": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "KAS": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "KAZ": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "KEN": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "KGZ": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "KHM": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "KIR": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "KNA": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "KOR": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "KOS": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": "Factbook: 'parliamentary republic'."
+   }
+  },
+  "KWT": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "constitutional monarchy (emirate)",
+    "note": null
+   }
+  },
+  "LAO": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "one-party"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "one-party-socialist-republic",
+    "source": "cia-factbook",
+    "sourceText": "communist party-led state",
+    "note": null
+   }
+  },
+  "LBN": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democratic republic",
+    "note": null
+   }
+  },
+  "LBR": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "LBY": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "provisional-arrangement",
+    "source": "cia-factbook",
+    "sourceText": "in transition",
+    "note": "Factbook: 'in transition'."
+   }
+  },
+  "LCA": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "LIE": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "constitutional monarchy",
+    "note": null
+   }
+  },
+  "LKA": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "LSO": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "LTU": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "LUX": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "constitutional monarchy",
+    "note": null
+   }
+  },
+  "LVA": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "MAC": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "executive-led limited democracy; a special administrative region of the People's Republic of China",
+    "note": null
+   }
+  },
+  "MAF": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Territorial Council); overseas collectivity of France",
+    "note": null
+   }
+  },
+  "MAR": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "MCO": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "constitutional monarchy",
+    "note": null
+   }
+  },
+  "MDA": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "MDG": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "MDV": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "MEX": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal presidential republic",
+    "note": null
+   }
+  },
+  "MHL": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "other-structure",
+    "source": "cia-factbook",
+    "sourceText": "mixed presidential-parliamentary system in free association with the US",
+    "note": "Factbook: 'mixed presidential-parliamentary system'; the president is elected by parliament."
+   }
+  },
+  "MKD": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "MLI": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "MLT": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "MMR": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "military-led"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "provisional-arrangement",
+    "source": "cia-factbook",
+    "sourceText": "military regime",
+    "note": "Factbook: 'military regime'."
+   }
+  },
+  "MNE": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "MNG": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "MNP": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "a commonwealth in political union with and under the sovereignty of the US; republican form of government with separate executive, legislative, and judicial branches",
+    "note": null
+   }
+  },
+  "MOZ": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "MRT": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "MSR": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy; self-governing overseas territory of the UK",
+    "note": null
+   }
+  },
+  "MUS": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "MWI": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "MYS": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "NAM": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "NCL": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Territorial Congress); an overseas collectivity of France",
+    "note": null
+   }
+  },
+  "NER": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "provisional-arrangement",
+    "source": "cia-factbook",
+    "sourceText": "formerly, semi-presidential republic",
+    "note": "Factbook: 'formerly, semi-presidential republic'; constitution suspended after the 2023 coup."
+   }
+  },
+  "NFK": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "administered as an overseas territory of Australia",
+    "note": null
+   }
+  },
+  "NGA": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal presidential republic",
+    "note": null
+   }
+  },
+  "NIC": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "NIU": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy",
+    "note": null
+   }
+  },
+  "NLD": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy; part of the Kingdom of the Netherlands",
+    "note": null
+   }
+  },
+  "NOR": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "NPL": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary republic",
+    "note": null
+   }
+  },
+  "NRU": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "NZL": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "OMN": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "ruling-monarchy"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "absolute-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "absolute monarchy",
+    "note": null
+   }
+  },
+  "PAK": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary republic",
+    "note": null
+   }
+  },
+  "PAN": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "PCN": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy",
+    "note": null
+   }
+  },
+  "PER": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "PHL": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "PLW": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic in free association with the US",
+    "note": null
+   }
+  },
+  "PNG": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "POL": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "PRI": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches; note - reference Puerto Rican Federal Relations Act, 2 March 1917, as amended by Public Law 600, 3 July 1950",
+    "note": null
+   }
+  },
+  "PRK": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "one-party"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "one-party-socialist-republic",
+    "source": "cia-factbook",
+    "sourceText": "dictatorship, single-party communist state",
+    "note": null
+   }
+  },
+  "PRT": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "PRY": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "PSX": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": "V-Dem score for Palestine/West Bank; Gaza is coded separately by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "no-data",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "PYF": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Assembly of French Polynesia); an overseas collectivity of France",
+    "note": null
+   }
+  },
+  "QAT": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "ruling-monarchy"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "absolute-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "absolute monarchy",
+    "note": null
+   }
+  },
+  "ROU": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "RUS": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential federation",
+    "note": "Factbook: 'semi-presidential federation'."
+   }
+  },
+  "RWA": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "SAH": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "legal status of territory and issue of sovereignty unresolved; territory contested by Morocco and Polisario Front (Popular Front for the Liberation of the Saguia el Hamra and Rio de Oro), which in February 1976 formally proclaimed a government-in-exile of the Sahrawi Arab Democratic Republic (SADR), near Tindouf, Algeria, led by President Mohamed ABDELAZIZ until his death in May 2016; current President Brahim GHALI elected in July 2016; territory partitioned between Morocco and Mauritania in April 1976 when Spain withdrew, with Morocco acquiring northern two-thirds; Mauritania, under pressure from Polisario guerrillas, abandoned all claims to its portion in August 1979; Morocco moved to occupy that sector shortly thereafter and has since asserted administrative control; the Polisario's government-in-exile was seated as an Organization of African Unity (OAU) member in 1984; Morocco between 1980 and 1987 built a fortified sand berm delineating the roughly 75% of Western Sahara west of the barrier that currently is controlled by Morocco; guerrilla activities continued sporadically until a UN-monitored cease-fire was implemented on 6 September 1991 (Security Council Resolution 690) by the United Nations Mission for the Referendum in Western Sahara (MINURSO)",
+    "note": null
+   }
+  },
+  "SAU": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "ruling-monarchy"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "absolute-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "absolute monarchy",
+    "note": null
+   }
+  },
+  "SDN": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "SDS": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "SEN": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "SGP": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "SGS": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "SHN": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy",
+    "note": null
+   }
+  },
+  "SLB": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "SLE": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "SLV": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "SMR": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "SOL": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": "V-Dem codes Somaliland separately from Somalia.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": null,
+    "sourceText": null,
+    "note": null
+   }
+  },
+  "SOM": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal parliamentary republic",
+    "note": null
+   }
+  },
+  "SPM": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Territorial Council); overseas collectivity of France",
+    "note": null
+   }
+  },
+  "SRB": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "STP": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "SUR": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "SVK": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "SVN": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "SWE": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary constitutional monarchy",
+    "note": null
+   }
+  },
+  "SWZ": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "ruling-monarchy"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "absolute-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "absolute monarchy",
+    "note": null
+   }
+  },
+  "SXM": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy",
+    "note": null
+   }
+  },
+  "SYC": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "SYR": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "provisional-arrangement",
+    "source": "cia-factbook",
+    "sourceText": "transitional presidential republic",
+    "note": "Factbook: 'transitional presidential republic'."
+   }
+  },
+  "TCA": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy",
+    "note": null
+   }
+  },
+  "TCD": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "TGO": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "THA": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "constitutional monarchy",
+    "note": null
+   }
+  },
+  "TJK": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "TKM": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic; authoritarian",
+    "note": null
+   }
+  },
+  "TLS": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "TON": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "constitutional monarchy",
+    "note": null
+   }
+  },
+  "TTO": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "TUN": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "TUR": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "TUV": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "TWN": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": "Factbook: 'semi-presidential republic'."
+   }
+  },
+  "TZA": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "UGA": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "UKR": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "semi-presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "semi-presidential republic",
+    "note": null
+   }
+  },
+  "URY": {
+   "politicalRegime": {
+    "regimeType": "liberal-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "USA": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "constitutional federal republic",
+    "note": "Factbook: 'constitutional federal republic' with an elected president as head of state and government."
+   }
+  },
+  "UZB": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic; highly authoritarian",
+    "note": null
+   }
+  },
+  "VAT": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": [
+     "ruling-monarchy"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "absolute-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "ecclesiastical elective monarchy; self-described as an \"absolute monarchy\"",
+    "note": "Factbook: 'ecclesiastical elective monarchy; self-described as an absolute monarchy'."
+   }
+  },
+  "VCT": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "constitutional-monarchy",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm",
+    "note": null
+   }
+  },
+  "VEN": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "federal presidential republic",
+    "note": null
+   }
+  },
+  "VGB": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "Overseas Territory of the UK with limited self-government; parliamentary democracy",
+    "note": null
+   }
+  },
+  "VIR": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "unincorporated organized territory of the US with local self-government; republican form of territorial government with separate executive, legislative, and judicial branches",
+    "note": null
+   }
+  },
+  "VNM": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": [
+     "one-party"
+    ]
+   },
+   "institutionalStructure": {
+    "value": "one-party-socialist-republic",
+    "source": "cia-factbook",
+    "sourceText": "communist party-led state",
+    "note": null
+   }
+  },
+  "VUT": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "WLF": {
+   "politicalRegime": {
+    "regimeType": "not-applicable",
+    "year": null,
+    "source": null,
+    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "non-sovereign-government",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary democracy (Territorial Assembly); overseas collectivity of France",
+    "note": null
+   }
+  },
+  "WSM": {
+   "politicalRegime": {
+    "regimeType": "no-data",
+    "year": null,
+    "source": null,
+    "note": "Not covered by V-Dem.",
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "YEM": {
+   "politicalRegime": {
+    "regimeType": "closed-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "provisional-arrangement",
+    "source": "cia-factbook",
+    "sourceText": "in transition",
+    "note": "Factbook: 'in transition'."
+   }
+  },
+  "ZAF": {
+   "politicalRegime": {
+    "regimeType": "electoral-democracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "parliamentary-republic",
+    "source": "cia-factbook",
+    "sourceText": "parliamentary republic",
+    "note": null
+   }
+  },
+  "ZMB": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  },
+  "ZWE": {
+   "politicalRegime": {
+    "regimeType": "electoral-autocracy",
+    "year": 2025,
+    "source": "vdem",
+    "note": null,
+    "regimeForms": []
+   },
+   "institutionalStructure": {
+    "value": "presidential-republic",
+    "source": "cia-factbook",
+    "sourceText": "presidential republic",
+    "note": null
+   }
+  }
+ }
+}

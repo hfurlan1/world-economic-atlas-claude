@@ -10,7 +10,9 @@
     "typecheck": "tsc --noEmit",
     "data:geo": "node scripts/geo/build-boundaries.mjs",
     "predev": "node scripts/copy-maplibre-worker.mjs",
-    "prebuild": "node scripts/copy-maplibre-worker.mjs"
+    "prebuild": "node scripts/copy-maplibre-worker.mjs",
+    "data:registry": "python3 scripts/data/build_registry.py",
+    "data:check": "node --experimental-strip-types --no-warnings scripts/data/check-data.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.94.0",

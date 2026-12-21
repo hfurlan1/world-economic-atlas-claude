@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { Map as MapLibreMap, type MapGeoJSONFeature, type MapMouseEvent } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
+import type { PrimaryArchetype } from "@/config/taxonomy";
+import { getAllEntities, primaryArchetypeOf } from "@/lib/data/atlasData";
 import { getBoundary } from "@/lib/geo/boundaryIndex";
 import { MAX_ZOOM, MIN_ZOOM, WORLD_BOUNDS, entityFrame, worldViewOptions } from "@/lib/map/camera";
 import { setEntityState } from "@/lib/map/featureState";
@@ -12,10 +14,12 @@ import { MapAttribution } from "./MapAttribution";
 import { MapControls } from "./MapControls";
 import { MapStatusOverlay } from "./MapStatusOverlay";
 
-export type MapHover = { id: string; name: string; x: number; y: number };
+export type MapHover = { id: string; x: number; y: number };
 
 type WorldMapProps = {
   selectedId: string | null;
+  /** When set, entities with another primary archetype are faded out. */
+  highlightedArchetype: PrimaryArchetype | null;
   onSelect: (id: string | null) => void;
   onHover: (hover: MapHover | null) => void;
 };
@@ -48,7 +52,7 @@ function supportsWebGL(): boolean {
  * The interactive world map. Owns the MapLibre instance and translates map
  * events (hover, click) into simple callbacks for the rest of the app.
  */
-export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProps) {
+export default function WorldMap({ selectedId, highlightedArchetype, onSelect, onHover }: WorldMapProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const [status, setStatus] = useState<LoadStatus>(() => (supportsWebGL() ? "loading" : "error"));
@@ -110,7 +114,7 @@ export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProp
       const markers = candidates.filter((candidate) => candidate.layer.id === LAYER_IDS.markers);
       const feature = markers.length > 0 ? closestToPoint(map, markers, event) : candidates[0];
       const id = feature?.properties?.id;
-      return feature && typeof id === "string" ? { id, name: String(feature.properties.name ?? id) } : null;
+      return feature && typeof id === "string" ? { id } : null;
     };
 
     map.on("mousemove", (event) => {
@@ -167,7 +171,17 @@ export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProp
     };
   }, [selectedId, status]);
 
-  // 3. Escape clears the selection.
+  // 3. Fade out entities outside the highlighted archetype (legend hover).
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || status !== "ready") return;
+    for (const entity of getAllEntities()) {
+      const dimmed = highlightedArchetype !== null && primaryArchetypeOf(entity.id) !== highlightedArchetype;
+      setEntityState(map, entity.id, { dimmed });
+    }
+  }, [highlightedArchetype, status]);
+
+  // 4. Escape clears the selection.
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") onSelectRef.current(null);

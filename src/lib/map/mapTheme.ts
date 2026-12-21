@@ -16,7 +16,7 @@ export const mapTheme = {
   accent: "#c9a96e",
   label: "#a19d93",
   labelStrong: "#e8e4da",
-  labelHalo: "rgba(11, 16, 22, 0.85)",
+  labelHalo: "rgba(11, 16, 22, 0.7)",
   marker: "#4a5562",
   markerStroke: "rgba(232, 228, 218, 0.45)",
 } as const;

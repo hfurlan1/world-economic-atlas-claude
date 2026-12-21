@@ -148,7 +148,7 @@ Treat docs/MASTER_SPEC.md as the authoritative product and engineering specifica
 
 Do not silently change:
 
-- The ten economic archetypes.
+- The eleven economic archetypes (ten in MASTER_SPEC v1.0; the eleventh approved by the owner in v1.1).
 - The three classification dimensions.
 - Geographic coverage.
 - Primary map visualization.

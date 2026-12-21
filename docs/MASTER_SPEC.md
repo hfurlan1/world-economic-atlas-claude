@@ -1,7 +1,7 @@
 # WORLD ECONOMIC ATLAS
 ## Master Product & Engineering Specification
-**Version:** 1.0  
-**Status:** Initial MVP Specification  
+**Version:** 1.1  
+**Status:** Initial MVP Specification (1.1: eleventh archetype and political regime vocabulary approved by the owner, Phase 2)  
 **Interface language:** English
 
 ---
@@ -211,6 +211,18 @@ Examples:
 - Denmark.
 - Netherlands.
 
+## Category 11 — Fragile and Aid-Dependent Economies
+
+*Added in version 1.1 (owner decision, Phase 2).*
+
+Low-income economies where foreign aid, workers' remittances or humanitarian flows are a major source of external finance, often combined with conflict, institutional fragility or a very narrow productive base.
+
+Examples:
+- Nepal.
+- Tajikistan.
+- Yemen.
+- Somalia.
+
 ## Classification rules
 
 These categories are analytical archetypes, not official international classifications.
@@ -244,13 +256,17 @@ In addition to economic archetypes, every country and territory must have three 
 
 Separate the following attributes:
 
-**Regime type:**
-- Democracy.
+**Regime type** (v1.1: V-Dem *Regimes of the World*, approved by the owner in Phase 2):
+- Liberal democracy.
 - Electoral democracy.
-- Authoritarian system.
+- Electoral autocracy.
+- Closed autocracy.
+- Not applicable (non-sovereign entities) / Data unavailable.
+
+**Regime form** (separate tags, may be combined with any regime type):
 - One-party state.
 - Military-led government.
-- Other documented arrangements.
+- Ruling monarchy.
 
 **Institutional structure:**
 - Presidential republic.
@@ -599,7 +615,7 @@ Every country classification should have a documented rationale and, when possib
 
 - Interactive global map.
 - Sovereign countries and dependent territories.
-- Ten economic archetypes.
+- Eleven economic archetypes (ten in v1.0; the eleventh added in v1.1).
 - Distinct category colors.
 - Country and territory selection.
 - Geographical zoom.

@@ -25,8 +25,18 @@ each one as utility classes (`bg-ocean`, `text-ink-muted`, `border-line`…).
 | `land` | `#27303a` | Land with no classification |
 | `accent` | `#c9a96e` | Selection, focus (muted brass) |
 
-Archetype colors will be defined in the centralized taxonomy configuration
-(Phase 2) and documented in [TAXONOMY.md](TAXONOMY.md).
+### Archetype colors
+
+Defined in `src/config/taxonomy.ts` and listed in [TAXONOMY.md](TAXONOMY.md):
+eleven muted hues in a narrow lightness band (OKLCH L 0.50–0.69) so no
+category shouts over the others. Rules:
+
+- Color always comes with a name (legend, tooltip, panels) — never color alone.
+- Hover and selection lighten the entity's own hue; the brass accent marks
+  the selected outline.
+- Unclassified entities keep the neutral `land` color.
+- Map labels use the strong ink (not the accent) when selected, because brass
+  text disappears on warm archetype colors.
 
 ## Typography
 

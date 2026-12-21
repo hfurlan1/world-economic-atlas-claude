@@ -1,5 +1,9 @@
 import type { ExpressionSpecification, StyleSpecification } from "maplibre-gl";
 import { mapTheme } from "./mapTheme";
+import { DIMMED_OPACITY, archetypeFillColor, displayNameExpression, type VariantColors } from "./thematicLayer";
+
+/** Unclassified markers are drawn lighter than land so they stay visible on the ocean. */
+const UNCLASSIFIED_MARKER: VariantColors = { base: mapTheme.marker, hover: mapTheme.landHover, selected: mapTheme.accent };
 
 /**
  * The MapLibre "style" describes everything drawn on the map: where the data
@@ -43,11 +47,27 @@ function byState(selected: string | number, hover: string | number, base: string
   ];
 }
 
+/** Opacity that fades entities outside the highlighted group. */
+function dimmable(base: number): ExpressionSpecification {
+  return ["case", ["boolean", ["feature-state", "dimmed"], false], base * DIMMED_OPACITY, base];
+}
+
 function labelColor(): ExpressionSpecification {
-  return byState(mapTheme.accent, mapTheme.labelStrong, mapTheme.label) as ExpressionSpecification;
+  // Selected labels use the strong ink, not the accent: brass text would vanish on warm archetype colors.
+  return byState(mapTheme.labelStrong, mapTheme.labelStrong, mapTheme.label) as ExpressionSpecification;
 }
 
 export function buildMapStyle(): StyleSpecification {
+  const fillColor = archetypeFillColor();
+  const markerColor = archetypeFillColor(UNCLASSIFIED_MARKER);
+  const labelText = displayNameExpression();
+  const labelPaint = {
+    "text-color": labelColor(),
+    "text-halo-color": mapTheme.labelHalo,
+    "text-halo-width": 1,
+    "text-halo-blur": 0.6,
+    "text-opacity": dimmable(1),
+  };
   return {
     version: 8,
     glyphs: GLYPHS_URL,
@@ -94,7 +114,10 @@ export function buildMapStyle(): StyleSpecification {
         type: "fill",
         source: SOURCE_IDS.boundaries,
         paint: {
-          "fill-color": byState(mapTheme.landSelected, mapTheme.landHover, mapTheme.land),
+          // Colored by primary economic archetype (src/config/taxonomy.ts).
+          "fill-color": fillColor,
+          "fill-opacity": dimmable(1),
+          "fill-opacity-transition": { duration: 250 },
           "fill-antialias": true,
         },
       },
@@ -126,11 +149,12 @@ export function buildMapStyle(): StyleSpecification {
         filter: ["==", ["get", "small"], true],
         paint: {
           "circle-radius": byState(5, 4.5, 3.2),
-          "circle-color": byState(mapTheme.accent, mapTheme.landHover, mapTheme.marker),
+          "circle-color": markerColor,
           "circle-stroke-color": byState(mapTheme.accent, mapTheme.labelStrong, mapTheme.markerStroke),
           "circle-stroke-width": 1,
-          "circle-opacity": ["interpolate", ["linear"], ["zoom"], 5, 1, 7, 0.35],
-          "circle-stroke-opacity": ["interpolate", ["linear"], ["zoom"], 5, 1, 7, 0.35],
+          // A zoom curve must be the outermost expression, so dimming goes inside its stops.
+          "circle-opacity": ["interpolate", ["linear"], ["zoom"], 5, dimmable(1), 7, dimmable(0.35)],
+          "circle-stroke-opacity": ["interpolate", ["linear"], ["zoom"], 5, dimmable(1), 7, dimmable(0.35)],
         },
       },
 
@@ -141,7 +165,7 @@ export function buildMapStyle(): StyleSpecification {
         source: SOURCE_IDS.labelPoints,
         filter: ["all", ["==", ["get", "small"], false], ["<=", ["get", "rank"], 2]],
         layout: {
-          "text-field": ["get", "name"],
+          "text-field": labelText,
           "text-font": LABEL_FONT_STRONG,
           "text-size": ["interpolate", ["linear"], ["zoom"], 0.8, 8.5, 5, 14],
           "text-transform": "uppercase",
@@ -149,7 +173,7 @@ export function buildMapStyle(): StyleSpecification {
           "text-max-width": 8,
           "symbol-sort-key": ["get", "rank"],
         },
-        paint: { "text-color": labelColor(), "text-halo-color": mapTheme.labelHalo, "text-halo-width": 1.2 },
+        paint: labelPaint,
       },
       {
         id: LAYER_IDS.labelsMinor,
@@ -158,13 +182,13 @@ export function buildMapStyle(): StyleSpecification {
         filter: ["all", ["==", ["get", "small"], false], [">", ["get", "rank"], 2]],
         minzoom: 2.8,
         layout: {
-          "text-field": ["get", "name"],
+          "text-field": labelText,
           "text-font": LABEL_FONT,
           "text-size": ["interpolate", ["linear"], ["zoom"], 2.8, 10, 6, 13],
           "text-max-width": 8,
           "symbol-sort-key": ["get", "rank"],
         },
-        paint: { "text-color": labelColor(), "text-halo-color": mapTheme.labelHalo, "text-halo-width": 1.2 },
+        paint: labelPaint,
       },
       {
         id: LAYER_IDS.labelsSmall,
@@ -173,7 +197,7 @@ export function buildMapStyle(): StyleSpecification {
         filter: ["==", ["get", "small"], true],
         minzoom: 3.8,
         layout: {
-          "text-field": ["get", "name"],
+          "text-field": labelText,
           "text-font": LABEL_FONT,
           "text-size": 10.5,
           "text-variable-anchor": ["left", "right", "top", "bottom"],
@@ -181,7 +205,7 @@ export function buildMapStyle(): StyleSpecification {
           "text-max-width": 7,
           "symbol-sort-key": ["get", "rank"],
         },
-        paint: { "text-color": labelColor(), "text-halo-color": mapTheme.labelHalo, "text-halo-width": 1.2 },
+        paint: labelPaint,
       },
     ],
   };

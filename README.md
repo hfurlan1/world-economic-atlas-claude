@@ -4,7 +4,7 @@ An interactive educational and analytical atlas of the world's economic
 archetypes, political systems, productive structures and development
 indicators. The map is the interface; the economy is the subject.
 
-> Status: **Phase 1 — Interactive map**. See
+> Status: **Phase 2 — Data model and taxonomy**. See
 > [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
 
 ## Technology stack
@@ -28,6 +28,7 @@ versioned files inside the repository.
 - [Node.js](https://nodejs.org/) **20.9 or newer** (22 LTS recommended).
 - npm (installed together with Node.js).
 - Git.
+- Python 3.10+ — only to rebuild data with `npm run data:registry` (not needed to run the site).
 
 ## Installation
 
@@ -65,6 +66,8 @@ automatically when a source file changes. Stop the server with `Ctrl+C`.
 | Command | What it does |
 |---|---|
 | `npm run data:geo` | Rebuilds the map boundary files from Natural Earth (only needed when updating boundaries; outputs are committed) |
+| `npm run data:registry` | Rebuilds the entity registry and the sourced political classifications (UN M49, CIA World Factbook, V-Dem). Needs Python 3 and `pip install -r scripts/requirements.txt` |
+| `npm run data:check` | Checks every data file against the taxonomy and vocabularies — run it after editing any classification (needs Node.js 22.6+) |
 
 ## Project structure
 
@@ -75,10 +78,16 @@ src/
     atlas/          Explorer state: connects the map with the panels
     layout/         Navigation and page frame
     map/            World map, controls, tooltip, loading/error states
+  config/           Taxonomy (archetypes, colors), classification vocabularies, sources
+  types/            TypeScript data types (the data "contract")
   lib/
+    data/           Data access layer: the only module that reads data files
     geo/            Access to the generated boundary index
     map/            Map style, colors, camera rules, MapLibre setup
-  data/geo/         Generated boundary index (committed)
+  data/
+    geo/            Generated boundary index
+    entities/       Entity registry (generated)
+    classifications/ Institutional (generated) and analytical (hand-edited) classifications
 public/
   data/geo/         Generated boundary and label files (committed)
   fonts/glyphs/     Map label fonts

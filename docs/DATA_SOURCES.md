@@ -44,7 +44,7 @@ Every input is pinned to a fixed version; downloads are cached in `scripts/.cach
 
 Notes and limitations:
 
-- **Coverage:** V-Dem covers 177 of the 243 entities. Microstates it does not
+- **Coverage:** V-Dem covers 177 of the 242 entities. Microstates it does not
   cover (e.g. Andorra, Monaco, most Caribbean and Pacific island states) show
   *Data unavailable*; non-sovereign entities show *Not applicable* unless V-Dem
   codes them separately (Hong Kong, Somaliland, Palestine/West Bank).
@@ -65,7 +65,7 @@ then `npm run data:check`, review the Git diff and commit.
 `src/data/classifications/analytical.json` is written by hand following
 [TAXONOMY.md](TAXONOMY.md). These are **project-made analytical
 classifications**, not official data; each carries a rationale, status and
-review date. Phase 2 pilot: 34 entities, all *provisional*.
+review date. Phase 2 pilot: 34 entities, reviewed and approved by the owner on 2026-12-21.
 
 ### Map label fonts
 

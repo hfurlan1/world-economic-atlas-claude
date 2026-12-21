@@ -47,17 +47,18 @@ the reasoning. Newest entries at the bottom.
 - **Stable IDs:** Natural Earth `ADM0_A3` (unique; `ISO_A3` is `-99` for
   France, Norway, Kosovo…). ISO codes come from the `_EH` fields.
 - **Entity rules** (`scripts/geo/build-boundaries.mjs`):
-  - 243 selectable entities: the 242 Natural Earth 1:50m entities + Gibraltar.
+  - 242 selectable entities: the 242 Natural Earth 1:50m entities + Gibraltar,
+    minus Siachen Glacier (made a minor area in Phase 2, owner decision).
   - Leased areas merged into the host state (sovereignty stays with the
     host): Baikonur → Kazakhstan, Guantanamo Bay → Cuba.
-  - 13 minor areas drawn as neutral land but not selectable (UN buffer zone
-    in Cyprus, UK sovereign base areas, Bir Tawil, uninhabited or disputed
-    islets/banks). *To be reviewed with the owner in Phase 2.*
+  - 14 minor areas drawn as neutral land but not selectable (UN buffer zone
+    in Cyprus, UK sovereign base areas, Bir Tawil, Siachen Glacier, uninhabited or disputed
+    islets/banks). Reviewed with the owner in Phase 2.
   - French overseas departments remain part of France (legally correct).
 - **Camera framing:** each entity has precomputed bounds that ignore small
   far-away parts (France frames Europe, not French Guiana) and handle the
   antimeridian (Fiji, Russia).
-- **Small entities:** 82 entities under 12,000 km² get a point marker so they
+- **Small entities:** 81 entities under 12,000 km² get a point marker so they
   can be clicked at world zoom. When markers overlap, the one nearest to the
   cursor wins. A name search (Phase 5) will complete this.
 - **Known limitation:** outlines become angular beyond zoom ~6. Automatic
@@ -142,7 +143,7 @@ the reasoning. Newest entries at the bottom.
 
 - **Decision:** add `limited-recognition` (Kosovo, Taiwan, Palestine) to the
   four statuses in MASTER_SPEC §7. Unrecognized or disputed entities
-  (Northern Cyprus, Somaliland, Western Sahara, Siachen) are
+  (Northern Cyprus, Somaliland, Western Sahara) are
   `other-non-sovereign`, with the internationally recognized state as parent
   where one exists.
 - **Why:** treating these states as either fully sovereign or as territories

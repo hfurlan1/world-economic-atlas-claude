@@ -179,14 +179,6 @@
       "parentId": "GBR",
       "sovereigntyNote": "British Crown Dependency."
     },
-    "KAS": {
-      "sovereignty": "other-non-sovereign",
-      "parentId": null,
-      "sovereigntyNote": "Siachen Glacier area, disputed between India and Pakistan.",
-      "name": "Siachen Glacier",
-      "continent": "Asia",
-      "subregion": "Southern Asia"
-    },
     "KOS": {
       "sovereignty": "limited-recognition",
       "parentId": null,

@@ -86,12 +86,12 @@ Rules (MASTER_SPEC §5):
 - Rationales are qualitative. They must not contain statistics; numbers come
   from the indicator pipeline (Phase 3) with source and year.
 
-### Phase 2 pilot (34 entities, all `provisional`)
+### Phase 2 pilot (34 entities, `reviewed`)
 
 The pilot covers every MASTER_SPEC example (including the four Category 11
 examples) plus Mongolia and Kazakhstan, which complete the spec's
-Brazil → China → Mongolia → Kazakhstan exploration route. Judgement calls the
-owner should review:
+Brazil → China → Mongolia → Kazakhstan exploration route. The owner reviewed
+and approved all 34 on 2026-12-21, including these judgement calls:
 
 | Entity | Choice | Why it needs review |
 |---|---|---|
@@ -102,7 +102,7 @@ owner should review:
 | Kazakhstan | Primary *Resource-Rentier*, secondary *Commodity and Agro-Export* | Oil and gas dominate exports and revenue. |
 | Yemen, Somalia | Economic system *Other documented hybrid* | Conflict-fragmented economies fit no standard system. |
 
-The remaining 209 entities are `unclassified` until Phase 6.
+The remaining 208 entities are `unclassified` until Phase 6.
 
 ## Colors
 

@@ -40,7 +40,7 @@ The interface never imports these files directly; it uses
 | `capital` | string \| null | Capital or administrative centre (Factbook, cleaned; multi-capital cases curated). |
 | `capitalNote` | string \| null | E.g. contested status, no official capital. |
 
-### Sovereignty statuses (243 entities)
+### Sovereignty statuses (242 entities)
 
 | Status | Count | Examples |
 |---|---|---|
@@ -48,7 +48,7 @@ The interface never imports these files directly; it uses
 | `limited-recognition` | 3 | Kosovo, Taiwan, Palestine |
 | `special-administrative-region` | 2 | Hong Kong, Macau (parent China) |
 | `dependent-territory` | 36 | Greenland, Puerto Rico, Bermuda, Aruba, New Caledonia… |
-| `other-non-sovereign` | 8 | Åland, Cook Islands, Niue, Antarctica, Western Sahara, Northern Cyprus, Somaliland, Siachen Glacier |
+| `other-non-sovereign` | 7 | Åland, Cook Islands, Niue, Antarctica, Western Sahara, Northern Cyprus, Somaliland |
 
 `limited-recognition` is a fifth status, added to the four in MASTER_SPEC §7,
 so that partially recognized states are neither shown as fully sovereign nor

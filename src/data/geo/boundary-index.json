@@ -4,7 +4,7 @@
   "version": "v5.1.2",
   "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
   "simplification": "mapshaper -simplify 5% weighted keep-shapes",
-  "entityCount": 243
+  "entityCount": 242
  },
  "entities": {
   "IDN": {
@@ -2993,24 +2993,6 @@
     35.644
    ],
    "areaKm2": 3346,
-   "isSmall": true
-  },
-  "KAS": {
-   "id": "KAS",
-   "geoName": "Siachen Glacier",
-   "iso2": null,
-   "iso3": null,
-   "labelPoint": [
-    77.13,
-    35.341
-   ],
-   "bounds": [
-    76.777,
-    35.11,
-    77.8,
-    35.646
-   ],
-   "areaKm2": 2130,
    "isSmall": true
   },
   "ATA": {

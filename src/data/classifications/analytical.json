@@ -1,5 +1,5 @@
 {
-  "_comment": "Analytical classifications made by the project (MASTER_SPEC §5-6). Hand-edited. Phase 2 pilot: provisional until reviewed by the owner. Run `npm run data:check` after editing.",
+  "_comment": "Analytical classifications made by the project (MASTER_SPEC §5-6). Hand-edited. Phase 2 pilot: reviewed and approved by the owner on 2026-12-21. Run `npm run data:check` after editing.",
   "entities": {
     "AUS": {
       "primaryArchetype": "commodity-agro-export",
@@ -16,7 +16,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BGD": {
@@ -31,7 +31,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BHS": {
@@ -49,7 +49,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BRA": {
@@ -68,7 +68,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CHE": {
@@ -88,7 +88,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CHL": {
@@ -104,7 +104,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CHN": {
@@ -122,7 +122,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CUB": {
@@ -140,7 +140,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "DEU": {
@@ -156,7 +156,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "DNK": {
@@ -172,7 +172,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "FJI": {
@@ -188,7 +188,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "HKG": {
@@ -205,7 +205,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "IDN": {
@@ -223,7 +223,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "IND": {
@@ -240,7 +240,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "JPN": {
@@ -256,7 +256,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KAZ": {
@@ -273,7 +273,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KOR": {
@@ -288,7 +288,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KWT": {
@@ -302,7 +302,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LAO": {
@@ -319,7 +319,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LUX": {
@@ -336,7 +336,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MDV": {
@@ -351,7 +351,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MNG": {
@@ -368,7 +368,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NLD": {
@@ -387,7 +387,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NPL": {
@@ -402,7 +402,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PRK": {
@@ -418,7 +418,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PRY": {
@@ -432,7 +432,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "QAT": {
@@ -447,7 +447,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SAU": {
@@ -461,7 +461,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SGP": {
@@ -480,7 +480,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SOM": {
@@ -495,7 +495,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SYC": {
@@ -510,7 +510,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TJK": {
@@ -527,7 +527,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "VNM": {
@@ -543,7 +543,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "YEM": {
@@ -558,7 +558,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     }
   }

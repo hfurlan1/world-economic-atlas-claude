@@ -3,7 +3,7 @@
 ## Current status
 
 **Phase 2 — Data model and taxonomy: complete.** Pilot classifications
-await owner review. Phases 0–1 are on `main` on GitHub; Phase 2 is on the
+reviewed and approved by the owner. Phases 0–1 are on `main` on GitHub; Phase 2 is on the
 development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 
 ## Phase plan
@@ -85,13 +85,15 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 - TypeScript data model (`src/types/atlas.ts`), centralized taxonomy with
   colors and criteria (`src/config/taxonomy.ts`), vocabularies of the three
   classification dimensions (`src/config/dimensions.ts`), source registry.
-- Entity registry for all 243 map entities: display names, sovereignty status
+- Entity registry for all map entities: display names, sovereignty status
   (5 statuses), parent states, UN M49 continent/subregion, capitals, official
   names (`npm run data:registry`, Python, pinned sources).
 - Sourced institutional classifications for all entities: V-Dem 2025 regime
   type (177 entities), Factbook institutional structure and regime forms.
 - 34 pilot analytical classifications (all MASTER_SPEC examples + Mongolia,
-  Kazakhstan), marked *provisional*.
+  Kazakhstan); approved by the owner after review (status *reviewed*).
+- Owner review: Siachen Glacier made a non-selectable minor area
+  (242 selectable entities, 14 minor areas, 81 markers).
 - Data access layer (`src/lib/data/atlasData.ts`) and integrity check
   (`npm run data:check`).
 - Map colored by primary archetype; curated display names in labels and
@@ -111,12 +113,10 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 ## Known issues
 
 - Vercel project not yet created (requires the owner's account).
-- Only 34 of 243 entities have analytical classifications; the rest are
+- Only 34 of 242 entities have analytical classifications; the rest are
   *Unclassified* until Phase 6.
 - At tablet size the open legend covers part of the Americas (it can be
   collapsed); responsive layout is planned for Phase 8.
-- Siachen Glacier is selectable; it could become a non-selectable minor area
-  (owner to decide).
 - Regime forms (one-party, military-led, ruling monarchy) come only from the
   Factbook's wording; e.g. the military governments of the Sahel are not yet
   tagged. Analytical tags will be added in Phase 6.

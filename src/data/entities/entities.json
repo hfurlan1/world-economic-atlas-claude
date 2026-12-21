@@ -1,6 +1,6 @@
 {
  "meta": {
-  "entityCount": 243,
+  "entityCount": 242,
   "sources": {
    "m49": {
     "name": "UN M49 regions via lukes/ISO-3166-Countries-with-Regional-Codes",
@@ -1980,22 +1980,6 @@
    "continent": "Asia",
    "subregion": "Eastern Asia",
    "capital": "Tokyo",
-   "capitalNote": null
-  },
-  "KAS": {
-   "id": "KAS",
-   "iso2": null,
-   "iso3": null,
-   "name": "Siachen Glacier",
-   "officialName": null,
-   "altNames": [],
-   "flagCode": null,
-   "sovereignty": "other-non-sovereign",
-   "parentId": null,
-   "sovereigntyNote": "Siachen Glacier area, disputed between India and Pakistan.",
-   "continent": "Asia",
-   "subregion": "Southern Asia",
-   "capital": null,
    "capitalNote": null
   },
   "KAZ": {

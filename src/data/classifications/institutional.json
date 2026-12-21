@@ -1702,21 +1702,6 @@
     "note": null
    }
   },
-  "KAS": {
-   "politicalRegime": {
-    "regimeType": "not-applicable",
-    "year": null,
-    "source": null,
-    "note": "Non-sovereign entity: national regime classifications apply to the sovereign state.",
-    "regimeForms": []
-   },
-   "institutionalStructure": {
-    "value": "non-sovereign-government",
-    "source": null,
-    "sourceText": null,
-    "note": null
-   }
-  },
   "KAZ": {
    "politicalRegime": {
     "regimeType": "electoral-autocracy",

@@ -42,3 +42,6 @@ next-env.d.ts
 /scripts/.cache
 /public/vendor
 /public/flags
+
+# Python bytecode cache
+__pycache__/

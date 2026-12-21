@@ -1,0 +1,4289 @@
+{
+  "_comment": "Analytical classifications made by the project (MASTER_SPEC §5-6). Hand-edited. Phase 2 pilot (34): reviewed and approved by the owner on 2026-12-21. Phase 6 (208): reviewed and approved by the owner on 2026-12-21; evidence in docs/reviews/classification-evidence.csv. Run `npm run data:check` after editing.",
+  "entities": {
+    "ABW": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "services"
+      ],
+      "rationale": "Tourism is the dominant source of foreign exchange and employment.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "AFG": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Low-income agricultural economy where humanitarian aid has been a major source of external finance since development aid was largely suspended in 2021; coal and fruit are the main exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "AGO": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Crude oil dominates exports and government revenue; the non-oil economy depends heavily on oil-financed public spending.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "AIA": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "financial"
+      ],
+      "rationale": "Small island economy that depends on tourism, with an offshore financial sector.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ALB": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "industrial",
+        "agricultural"
+      ],
+      "rationale": "Tourism is the leading source of foreign exchange, alongside garments and footwear, electricity and workers' remittances.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ALD": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Autonomous region of Finland; the sources used by the atlas publish no separate data for it.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "AND": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "financial",
+        "services"
+      ],
+      "rationale": "Microstate whose economy relies on tourism and duty-free retail, complemented by banking.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ARE": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive",
+        "financial",
+        "tourism",
+        "services"
+      ],
+      "rationale": "Oil revenue, mainly from Abu Dhabi, still underpins public finances, while Dubai is a global hub for trade, aviation, finance and tourism.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ARG": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "Soybeans and soy products, corn, wheat and beef lead exports, with growing oil, gas and lithium; repeated debt and inflation crises have marked the economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ARM": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "technology",
+        "services"
+      ],
+      "rationale": "Copper, gold and molybdenum mining dominate merchandise exports, alongside re-exports to Russia; information technology services and tourism are growing.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ASM": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Tuna canning is the main private industry and export, while a large territorial government is supported by US federal funds.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ATA": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Governed under the Antarctic Treaty: no permanent population, and commercial mineral activity is prohibited.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ATC": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Uninhabited reefs and islands with no resident economy.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ATF": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "No permanent population; the islands host only research and military personnel.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ATG": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "services"
+      ],
+      "rationale": "Tourism is the dominant source of foreign exchange, output and employment.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "AUS": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "advanced-services"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "services"
+      ],
+      "rationale": "High-income, service-dominated economy whose exports are led by mineral and energy commodities (iron ore, coal, gas) and agriculture.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "AUT": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [
+        "advanced-services"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "industrial",
+        "technology",
+        "tourism",
+        "services"
+      ],
+      "rationale": "High-income economy with a strong manufacturing base (machinery, vehicles, pharmaceuticals) closely linked to German supply chains, plus major tourism.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "AZE": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil and gas dominate exports and government revenue, which flows through the state oil fund into public spending.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BDI": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "One of the poorest economies, with a large subsistence farming sector; official aid is a major source of external finance and coffee, tea and gold make up a narrow export base.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BEL": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "services",
+        "industrial",
+        "technology"
+      ],
+      "rationale": "High-income service economy that is also a major chemicals and pharmaceuticals producer and a logistics gateway through the port of Antwerp.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BEN": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Exports are led by cotton, cashew nuts and other farm products, and the economy relies on re-export and transit trade with Nigeria through the port of Cotonou.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BFA": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Gold is by far the leading export, followed by cotton; aid remains an important source of external finance while an armed insurgency and repeated coups have weakened the state.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BGD": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural"
+      ],
+      "rationale": "Industrializing economy whose exports are dominated by ready-made garments; remittances and agriculture remain important.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BGR": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "extractive",
+        "agricultural",
+        "technology"
+      ],
+      "rationale": "Recently high-income economy with growing manufacturing and information-technology services, plus refined copper, fuels and grain exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BHR": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive",
+        "financial",
+        "industrial"
+      ],
+      "rationale": "Oil revenue remains the main source of government income, while aluminium smelting, refining and a regional financial centre diversify the economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BHS": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "financial",
+        "services"
+      ],
+      "rationale": "Economy dominated by international tourism, with offshore financial services as the second major sector.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BIH": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "services"
+      ],
+      "rationale": "Manufacturing exports to the EU (footwear, furniture, metals, wiring) and electricity, with workers' remittances an important source of income.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BLM": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "Luxury tourism and duty-free commerce are the economy of the island.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BLR": {
+      "primaryArchetype": "state-capitalism",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "state-capitalism",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "State-owned enterprises dominate industry and banking, and the state directs investment and credit; potash fertilizer, refined oil products, food and machinery are the main exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BLZ": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Sugar, bananas, citrus and seafood lead exports, while tourism along the coast and cayes is a major source of foreign exchange.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BMU": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "tourism"
+      ],
+      "rationale": "Global centre for reinsurance and international business; tourism is the second pillar.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BOL": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "resource-rentier"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Natural gas exported by the state company, gold, zinc, silver and soy dominate exports and government revenue.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BRA": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive",
+        "industrial",
+        "diversified"
+      ],
+      "rationale": "Large, diversified economy whose exports are led by agricultural, mineral and oil commodities (soybeans, iron ore, crude oil), alongside a broad industrial and service base.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BRB": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "financial",
+        "services"
+      ],
+      "rationale": "Tourism is the leading source of foreign exchange, complemented by international business and financial services.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BRN": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil and liquefied natural gas dominate exports and government revenue, funding a large public sector.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BTN": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Hydropower electricity sold to India by state-owned companies is the main export and a key source of government revenue; tourism is regulated and agriculture employs most people.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "BWA": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "services"
+      ],
+      "rationale": "Diamonds, mined in partnership between the state and De Beers, dominate exports and are a major source of government revenue, which the state has used for public investment and savings.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CAF": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Conflict-affected economy where official and humanitarian aid are a major source of external finance; armed groups control much of the territory, and exports of gold, timber and diamonds are small and partly informal.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CAN": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "advanced-services"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "services",
+        "industrial",
+        "diversified"
+      ],
+      "rationale": "High-income economy whose exports are led by oil, gas, metals, grain and forestry products, with a large service sector and car manufacturing integrated with the United States.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CHE": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "financial-trade-hub",
+        "advanced-industrial"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "financial",
+        "services",
+        "industrial",
+        "technology"
+      ],
+      "rationale": "High-income, service-dominated economy with world-leading finance and insurance, plus high-value manufacturing (pharmaceuticals, precision instruments).",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CHL": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Open, market-oriented economy whose exports are led by copper and other minerals, plus agricultural and food products.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CHN": {
+      "primaryArchetype": "state-capitalism",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "state-capitalism",
+      "productiveStructure": [
+        "industrial",
+        "technology",
+        "diversified"
+      ],
+      "rationale": "State-owned banks and enterprises dominate finance, energy and infrastructure, and the state steers investment through industrial policy, while a large private sector operates within those priorities. Manufacturing remains the core of output and exports.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CIV": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "The world's leading cocoa exporter, with gold, rubber, cashew nuts and refined petroleum; agro-processing and services give it a broader base than most commodity exporters in the region.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CMR": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "diversified"
+      ],
+      "rationale": "Relatively diversified commodity exporter: crude oil, natural gas, cocoa, coffee, timber and cotton, with a broader agricultural and service economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "COD": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Copper and cobalt dominate exports and draw large mining investments, while conflict in the east, weak state capacity and large humanitarian needs keep aid an important source of external finance.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "COG": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil dominates exports and government revenue; timber and mining are secondary.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "COK": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Tourism is the dominant activity; development aid is also an important source of external finance.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "COL": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Oil, coal, gold and coffee dominate exports; the domestic economy is broad and service-based.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "COM": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Archipelago where workers' remittances from the diaspora and official aid are major sources of external finance; exports are limited to cloves, vanilla and essential oils.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CPV": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "services"
+      ],
+      "rationale": "Archipelago whose foreign earnings come mainly from international tourism, complemented by fish exports and workers' remittances.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CRI": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "tourism",
+        "technology"
+      ],
+      "rationale": "Medical devices and other high-technology manufacturing in free zones lead exports, along with bananas, pineapples and coffee; tourism is a major earner.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CUB": {
+      "primaryArchetype": "state-socialism",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "state-socialism",
+      "productiveStructure": [
+        "services",
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Constitutionally socialist economy with predominant state ownership and central planning; small private enterprises are allowed within strict limits. International tourism is a leading source of foreign exchange.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CUW": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "financial",
+        "services"
+      ],
+      "rationale": "Tourism and financial services are the main pillars of the island economy, with port and refining activities.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CYM": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "tourism"
+      ],
+      "rationale": "Major offshore financial centre (investment funds, banking, insurance), with tourism as the second pillar.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CYN": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Not internationally recognized; the sources used by the atlas publish no separate data for it.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CYP": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "financial",
+        "tourism"
+      ],
+      "rationale": "Island economy dominated by services: tourism, shipping management, and financial and professional services; merchandise exports are small.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "CZE": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "industrial",
+        "technology"
+      ],
+      "rationale": "One of Europe's most industrialized economies: cars, vehicle parts and electronics dominate exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "DEU": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "industrial",
+        "technology",
+        "diversified"
+      ],
+      "rationale": "High-income economy with a large, export-oriented manufacturing sector (vehicles, machinery, chemicals) and coordinated wage bargaining; the reference case of the social market economy.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "DJI": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services"
+      ],
+      "rationale": "Ports, logistics and transit trade with Ethiopia, along with fees from foreign military bases, form the core of the economy; domestic production is very limited.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "DMA": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Ecotourism and sales of citizenship-by-investment are major sources of foreign exchange; agriculture is small.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "DNK": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "services",
+        "technology",
+        "diversified"
+      ],
+      "rationale": "High-income Nordic economy dominated by knowledge-intensive services, with a large welfare state and high-value niches (pharmaceuticals, shipping, renewable energy).",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "DOM": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "industrial",
+        "agricultural"
+      ],
+      "rationale": "Tourism is the largest source of foreign exchange, together with workers' remittances, free-zone manufacturing (medical devices, tobacco, garments) and gold.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "DZA": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Hydrocarbons make up almost all exports and the bulk of state revenue, which the state distributes through public employment, subsidies and state-owned enterprises.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ECU": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Crude oil, shrimp, bananas and cocoa dominate exports of this dollarized economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "EGY": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "tourism",
+        "agricultural",
+        "diversified"
+      ],
+      "rationale": "Diversified economy: manufacturing, tourism, Suez Canal fees, natural gas and workers' remittances are all major sources of foreign exchange; the military and the state play a large economic role.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ERI": {
+      "primaryArchetype": "centralized-authoritarian",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Highly closed economy under tight state and party control, with very limited published statistics; mining of copper, zinc and gold provides most exports while most people rely on farming.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ESP": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "services",
+        "tourism",
+        "agricultural",
+        "industrial"
+      ],
+      "rationale": "Large service economy with world-leading tourism, plus cars, food and pharmaceuticals as main exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "EST": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "technology",
+        "services",
+        "industrial"
+      ],
+      "rationale": "Digital, information-technology and business services are a defining strength, alongside wood products and electronics.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ETH": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "state-capitalism",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Large, mainly agricultural economy whose exports are led by coffee, oilseeds, flowers and pulses; the state directs development through public investment and state-owned enterprises (including the national airline and telecoms), and aid remains significant.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "FIN": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "technology",
+        "industrial",
+        "services"
+      ],
+      "rationale": "High-income economy combining knowledge-intensive services with strong technology, paper, forestry and machinery industries.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "FJI": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Tourism is the largest source of foreign exchange; sugar and other agricultural exports and remittances complement it.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "FLK": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Fishing, especially for squid, is the main source of income, alongside sheep farming and tourism.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "FRA": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "services",
+        "industrial",
+        "technology",
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Large service economy with world-class aerospace, pharmaceutical, luxury and agri-food industries; one of the most visited tourist destinations.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "FRO": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Fishing and aquaculture provide almost all exports; the economy also receives an annual block grant from Denmark.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "FSM": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Grants under the Compact of Free Association with the United States finance much of the public sector; fishing licence fees are the other main revenue.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GAB": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil, together with manganese and timber, dominates exports, and oil revenue is the main source of government income.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GBR": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "services",
+        "technology"
+      ],
+      "rationale": "Service economy built on finance, professional services and creative industries, with London among the world's leading financial centres.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GEO": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Small open economy driven by transit and re-export trade, tourism, wine and copper ore; workers' remittances are also significant.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GGY": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "services"
+      ],
+      "rationale": "Offshore financial centre: banking, fund management and insurance dominate the island's economy.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GHA": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Gold, cocoa and crude oil dominate exports; commodity price cycles have repeatedly shaped growth and public finances.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GIB": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "services",
+        "tourism"
+      ],
+      "rationale": "Financial services, online gaming, port and shipping services and tourism form the economy of this small territory.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GIN": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Exports are dominated by bauxite and gold, Guinea being among the world's largest bauxite producers; most of the population works in agriculture.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GMB": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "tourism",
+        "services"
+      ],
+      "rationale": "Small economy where workers' remittances and official aid are major sources of external finance; groundnuts, re-export trade and beach tourism are the other main earners.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GNB": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Cashew nuts are almost the only export, and official aid and remittances are major sources of external finance amid recurring political instability.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GNQ": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil and gas production dominates exports and government revenue; the non-hydrocarbon economy remains small.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GRC": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Service economy built on tourism and one of the world's largest merchant shipping fleets, with refined fuels, food and pharmaceuticals as main goods exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GRD": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Tourism is the dominant source of foreign exchange, with nutmeg and other spices as traditional exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GRL": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Fishing, especially shrimp and halibut, provides almost all exports, and an annual block grant from Denmark finances a large share of public spending.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GTM": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "industrial"
+      ],
+      "rationale": "Workers' remittances from the United States are a major source of income; garments, bananas, coffee, cardamom and sugar lead exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GUM": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "services"
+      ],
+      "rationale": "Tourism, mainly from East Asia, and spending by US military bases are the pillars of the island economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "GUY": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Offshore oil production since 2019 has transformed the economy and now dominates exports and government revenue; gold, rice and sugar are traditional exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "HKG": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "advanced-services"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "services"
+      ],
+      "rationale": "Special Administrative Region with its own economic system: a free port and leading international financial centre that intermediates trade and capital flows with mainland China.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "HMD": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Uninhabited sub-Antarctic islands with no resident economy.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "HND": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "industrial"
+      ],
+      "rationale": "Workers' remittances are a major source of income; garments, coffee, palm oil and shrimp lead exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "HRV": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "services",
+        "industrial"
+      ],
+      "rationale": "Service economy in which coastal tourism is a major sector, with manufacturing of pharmaceuticals, ships and electrical equipment.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "HTI": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "agricultural",
+        "industrial"
+      ],
+      "rationale": "The poorest economy in the Americas, heavily dependent on remittances and aid; armed gangs control much of the capital and key roads.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "HUN": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "technology"
+      ],
+      "rationale": "Car, battery and electronics manufacturing, largely by foreign investors, dominates exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "IDN": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Industrializing middle-income economy with growing manufacturing and mineral processing, while coal, palm oil and minerals remain key exports.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "IMN": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "services",
+        "technology"
+      ],
+      "rationale": "Financial services, insurance and online gaming are the island's main industries, with tourism declining in importance.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "IND": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "industrial",
+        "agricultural",
+        "diversified"
+      ],
+      "rationale": "Large economy in structural transformation, with fast-growing service exports (IT, business services), expanding manufacturing and a still large agricultural workforce.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "IOA": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Two separate island groups with different economies (phosphate mining on Christmas Island, tourism and coconuts on the Cocos Islands); the sources used by the atlas publish no data for them together.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "IOT": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "No permanent civilian population; the territory hosts a military facility and has no resident economy to classify.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "IRL": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "technology",
+        "industrial"
+      ],
+      "rationale": "Hub for multinational companies: pharmaceutical and technology firms book large exports and profits there, and Dublin is a major centre for investment funds and aircraft leasing.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "IRN": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [
+        "state-capitalism"
+      ],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "Oil, gas and petrochemicals dominate exports and state revenue; large state-owned and state-linked conglomerates, including religious foundations, control much of the economy under international sanctions.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "IRQ": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Crude oil provides almost all exports and the vast majority of government revenue, which pays for a very large public payroll.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ISL": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "agricultural",
+        "industrial",
+        "tourism"
+      ],
+      "rationale": "Fish and aluminium smelted with renewable energy dominate goods exports, and tourism has become a leading source of foreign exchange.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ISR": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "technology",
+        "industrial",
+        "services"
+      ],
+      "rationale": "High-income economy built on technology: software, cybersecurity and research services lead exports, alongside semiconductors, medical devices and diamonds.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ITA": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [
+        "advanced-services"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "industrial",
+        "services",
+        "tourism"
+      ],
+      "rationale": "Large, diversified economy with a strong manufacturing base (machinery, pharmaceuticals, vehicles, fashion and food) and major tourism.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "JAM": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "extractive",
+        "services"
+      ],
+      "rationale": "Tourism is the leading source of foreign exchange, together with workers' remittances and exports of alumina.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "JEY": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "services"
+      ],
+      "rationale": "Offshore banking and finance dominate the economy of the island.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "JOR": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "extractive",
+        "tourism",
+        "services"
+      ],
+      "rationale": "Manufactures, phosphates and potash lead exports and tourism is important, but foreign grants and workers' remittances remain major sources of external finance.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "JPN": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "technology",
+        "diversified"
+      ],
+      "rationale": "High-income economy with sophisticated manufacturing (vehicles, electronics, machinery) and extensive industrial supply chains, with long-term coordination between firms, banks and government.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KAZ": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Oil and gas dominate exports and fiscal revenue, with state holding companies owning the leading firms; metals and grain are further commodity exports.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KEN": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "agricultural",
+        "technology"
+      ],
+      "rationale": "Regional services hub with a fast-growing financial technology and telecommunications sector; tea, cut flowers and horticulture lead merchandise exports and tourism is significant.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KGZ": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Workers' remittances, mainly from Russia, are a major source of income; gold is the leading export.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KHM": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Garment, footwear and travel-goods manufacturing for export drives growth, alongside tourism and agriculture.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KIR": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Fishing licence fees from foreign fleets and official aid are the main sources of government revenue and external finance; copra and fish are the main exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KNA": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "Tourism and sales of citizenship-by-investment are the main sources of foreign exchange.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KOR": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "technology"
+      ],
+      "rationale": "Advanced manufacturing exporter (semiconductors, electronics, vehicles, ships) built on large business groups and a history of state-guided industrialization.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KOS": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "industrial"
+      ],
+      "rationale": "Workers' remittances from a large diaspora are a major source of income and finance a large trade deficit; exports are small.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "KWT": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil dominates exports and government revenue; most citizens are employed by the state.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LAO": {
+      "primaryArchetype": "state-socialism",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "market-socialism",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "One-party socialist state that retains state ownership of key sectors, but has operated market mechanisms since the 1986 New Economic Mechanism — hence the economic system is market socialism. Exports rely on electricity (hydropower), minerals and agricultural goods.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LBN": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "services",
+        "financial"
+      ],
+      "rationale": "Since the financial collapse of 2019 the economy depends heavily on remittances from the diaspora and on aid; it was previously a regional banking and services centre.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LBR": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Official aid and workers' remittances are major sources of external finance; iron ore, gold and rubber dominate exports, and the country runs one of the world's largest ship registries.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LBY": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil and gas provide almost all exports and government revenue; political division since 2011 has repeatedly disrupted production and public finances.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LCA": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "Tourism is the dominant source of foreign exchange, output and employment.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LIE": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "industrial",
+        "financial"
+      ],
+      "rationale": "Highly industrialized microstate (precision machinery, dental products, vehicle parts) that is also a private banking and wealth-management centre.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LKA": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Garments lead exports, followed by tea, rubber products and gems; tourism and workers' remittances are major earners.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LSO": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural"
+      ],
+      "rationale": "Workers' remittances from South Africa and transfers from the Southern African Customs Union are major sources of income; garments, diamonds and water exports form a narrow production base.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LTU": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "industrial"
+      ],
+      "rationale": "Service economy with strong transport, logistics and business services and a diversified manufacturing sector (furniture, plastics, refined fuels).",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LUX": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "advanced-services"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "financial",
+        "services"
+      ],
+      "rationale": "International financial centre specialized in investment funds, banking and cross-border services, within a continental European social model.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "LVA": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "agricultural",
+        "industrial"
+      ],
+      "rationale": "High-income service economy (transit, logistics, business services) with wood, food and grain as leading goods exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MAC": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "tourism",
+        "services"
+      ],
+      "rationale": "Gaming and tourism dominate output, employment and exports, making Macau one of the most tourism-dependent economies in the world.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MAF": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "The economy is extremely reliant on tourism, with duty-free commerce and yachting.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MAR": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "extractive",
+        "tourism"
+      ],
+      "rationale": "Expanding car and aerospace manufacturing, phosphates and fertilizers, agricultural exports and tourism give Morocco a diversified, industrializing export base.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MCO": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "tourism",
+        "financial",
+        "services"
+      ],
+      "rationale": "Tourism and banking are the largest sectors of the microstate, alongside luxury real estate.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MDA": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "industrial"
+      ],
+      "rationale": "Agricultural products (grain, sunflower oil, wine) and wiring for car makers lead exports, while workers' remittances and aid are important sources of external finance.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MDG": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "Exports of vanilla, cloves, nickel and cobalt, plus garments from export zones; official aid is an important source of external finance in one of the world's poorest economies.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MDV": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "services"
+      ],
+      "rationale": "Archipelagic economy where resort tourism is the leading source of foreign exchange and government revenue; fishing is the main other sector.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MEX": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Manufacturing integrated with the United States (cars, computers, electrical equipment) dominates exports; remittances and oil are also important.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MHL": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "agricultural"
+      ],
+      "rationale": "Grants under the Compact of Free Association with the United States are a major source of public revenue; the country also runs one of the world's largest ship registries.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MKD": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural"
+      ],
+      "rationale": "Foreign-owned plants making car catalysts, wiring and seats dominate exports; workers' remittances are significant.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MLI": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Gold is the dominant export, followed by cotton; aid remains an important source of external finance while armed conflict and military rule have weakened the state.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MLT": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "financial",
+        "tourism",
+        "technology"
+      ],
+      "rationale": "Island economy built on services: online gaming, financial services and tourism, plus electronics and pharmaceutical manufacturing.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MMR": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "Natural gas, agricultural products, garments and mined minerals are the main exports; civil war since the 2021 coup has severely disrupted the economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MNE": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "extractive"
+      ],
+      "rationale": "Coastal tourism is the main source of foreign exchange; electricity, aluminium and other metals are the main goods exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MNG": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "resource-rentier"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Exports are dominated by mining (coal, copper), and mining revenue weighs heavily on the budget; herding remains a major source of employment.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MNP": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "Tourism, mainly from East Asia, has been the main industry since the garment sector closed.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MOZ": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Large mining and energy projects (coal, aluminium, natural gas) dominate exports, while official aid remains an important source of external finance and an insurgency affects the north.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MRT": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Iron ore, gold, copper and fish dominate exports; offshore gas production has recently started.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MSR": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Volcanic eruptions destroyed much of the island's economy, and a new capital and port are being developed; the sources used by the atlas are not sufficient to choose an archetype.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MUS": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "financial",
+        "tourism",
+        "industrial",
+        "services"
+      ],
+      "rationale": "Island economy that has become an international financial centre for investment into Africa and Asia, alongside tourism, textiles, sugar and fish processing.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MWI": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Low-income farming economy where official aid is a major source of external finance; tobacco, tea and legumes make up a narrow export base.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "MYS": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "technology",
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Electronics and semiconductors lead exports, with oil, gas and palm oil as major commodity exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NAM": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Mining of diamonds, uranium and gold, along with fish and beef, dominates exports; the economy is closely tied to South Africa.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NCL": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "tourism"
+      ],
+      "rationale": "Nickel mining and smelting dominate exports, the territory holding a large share of world nickel reserves; French public spending is a large part of the economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NER": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Low-income economy where official and humanitarian aid have been a major source of external finance; uranium, gold and, more recently, crude oil make up most exports, amid conflict and military rule.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NFK": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "Tourism is the main industry of the island, which is administered by Australia.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NGA": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "services",
+        "diversified"
+      ],
+      "rationale": "Crude oil and gas make up most exports and a large share of government revenue, while agriculture, trade and services form a large and diverse domestic economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NIC": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "Workers' remittances are a major source of income; gold, coffee, beef and garments lead exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NIU": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Small island economy reliant on support from New Zealand, with tourism, postage stamps and subsistence farming; emigration has greatly reduced the population.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NLD": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "services",
+        "financial",
+        "technology",
+        "agricultural"
+      ],
+      "rationale": "Service-dominated advanced economy and a European logistics and trade gateway (port of Rotterdam), with a highly productive agro-food export sector.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NOR": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "resource-rentier"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "extractive",
+        "services",
+        "agricultural"
+      ],
+      "rationale": "High-income welfare economy whose exports are dominated by oil and gas; the state captures most petroleum revenue and saves it in a sovereign wealth fund. Fish is the other major export.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NPL": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Low-income economy where workers' remittances are a very large source of external finance and household income, with a narrow export base and large agricultural employment.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NRU": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "extractive"
+      ],
+      "rationale": "With phosphate reserves largely exhausted, revenue comes mainly from aid, fishing licences and hosting Australia's offshore asylum processing.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "NZL": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "advanced-services"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "agricultural",
+        "services",
+        "tourism"
+      ],
+      "rationale": "High-income economy whose exports are led by dairy, meat, wood and fruit, with tourism and a large service sector.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "OMN": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil and gas dominate exports and government revenue, despite diversification into logistics, metals and tourism.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PAK": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural"
+      ],
+      "rationale": "Textiles and garments lead exports, followed by rice; workers' remittances are a major source of foreign exchange.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PAN": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "services",
+        "financial"
+      ],
+      "rationale": "The Panama Canal, the Colón Free Zone, ports, banking and ship registration make Panama a global logistics and services hub.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PCN": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Tiny island community that depends on aid from the United Kingdom and the EU, with sales of stamps, handicrafts and honey.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PER": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Copper, gold, zinc and agricultural exports (grapes, avocados, blueberries) dominate trade.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PHL": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "technology",
+        "services"
+      ],
+      "rationale": "Electronics and semiconductors dominate merchandise exports, and business-process outsourcing and workers' remittances are major sources of foreign exchange.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PLW": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "Tourism is the dominant source of foreign exchange, and grants under the Compact of Free Association with the United States are a major source of public revenue.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PNG": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "resource-rentier"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Natural gas, gold, copper and palm oil dominate exports through large resource projects, while most people live from subsistence farming.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "POL": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Large, diversified manufacturing economy (vehicle parts, batteries, furniture, food) deeply integrated into European supply chains.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PRI": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "industrial",
+        "services"
+      ],
+      "rationale": "Pharmaceutical and medical-device manufacturing dominates output and exports, much of it by US firms; federal transfers support household incomes.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PRK": {
+      "primaryArchetype": "centralized-authoritarian",
+      "secondaryArchetypes": [],
+      "economicSystem": "state-socialism",
+      "productiveStructure": [
+        "industrial",
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Highly centralized command economy under a single leadership, with very limited and sanctioned international trade and no reliable official statistics.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PRT": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services",
+        "tourism",
+        "industrial"
+      ],
+      "rationale": "Service economy with major tourism, plus manufactured exports of cars, garments and refined fuels.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PRY": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Exports dominated by agricultural commodities (soybeans, beef) and hydroelectric power from binational dams.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PSX": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "agricultural",
+        "industrial",
+        "services"
+      ],
+      "rationale": "Economy under occupation and blockade, highly dependent on aid and on work and trade through Israel, which controls borders and customs; the war in Gaza has destroyed much of its economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "PYF": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Tourism is the main source of foreign exchange, with black pearls and fish as exports; French public spending is a large part of the economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "QAT": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive",
+        "financial"
+      ],
+      "rationale": "Natural gas (LNG) and oil dominate exports and government revenue, distributed through public spending and a large sovereign wealth fund.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ROU": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "technology"
+      ],
+      "rationale": "Car and machinery manufacturing, information-technology services and grain exports drive a fast-converging economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "RUS": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [
+        "state-capitalism"
+      ],
+      "economicSystem": "state-capitalism",
+      "productiveStructure": [
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "Oil, gas, coal and metals dominate exports and a large share of federal revenue; state-controlled companies lead energy, banking and defence, and sanctions and war have reshaped trade.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "RWA": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive",
+        "tourism",
+        "services"
+      ],
+      "rationale": "Fast-growing economy with exports of minerals, coffee and tea and expanding tourism and services; official aid is still an important source of external finance.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SAH": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Disputed territory largely administered by Morocco; its economy is not reported separately in recent data.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SAU": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil exports, through the state-owned national oil company, provide the dominant share of export earnings and fiscal revenue; diversification efforts are under way.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SDN": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Civil war since 2023 has devastated the economy and made humanitarian aid essential; gold, livestock and oilseeds are the main exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SDS": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "resource-rentier"
+      ],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Crude oil provides almost all exports and government revenue, but recurrent conflict and humanitarian crises make aid a major source of external finance.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SEN": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Gold, fish, phosphoric acid and refined petroleum lead exports, and offshore oil and gas began production recently; workers' remittances are also important.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SGP": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "financial",
+        "services",
+        "industrial",
+        "technology"
+      ],
+      "rationale": "Global hub for trade, shipping, finance and corporate headquarters, with trade far exceeding GDP; also retains a high-technology manufacturing base (electronics, chemicals). State investment companies hold major stakes, hence a mixed market economy.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SGS": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "No permanent population; only research staff and government officers are present.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SHN": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Small island territory whose budget depends on significant financial support from the United Kingdom; fishing, coffee and tourism are small.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SLB": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Official aid is a major source of external finance; logs dominate exports, with fish and gold.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SLE": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Iron ore, rutile, diamonds and bauxite dominate exports, while official aid remains an important source of external finance.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SLV": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "services"
+      ],
+      "rationale": "Workers' remittances from the United States are a major source of income, alongside garment and electronics assembly for export.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SMR": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "financial",
+        "tourism"
+      ],
+      "rationale": "Manufacturing (machinery, food, pharmaceuticals) closely integrated with Italy is the largest sector, alongside banking and tourism.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SOL": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "Self-declared state without international recognition; the sources used by the atlas publish no separate data for it.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SOM": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Fragile, largely informal economy dependent on remittances and aid, with livestock as the main export; state capacity is limited.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SPM": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Small fishing economy that relies on substantial support from the French government.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SRB": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Foreign-invested manufacturing (wiring, cars, electrical equipment), copper mining and farm products drive exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "STP": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Small island economy where official aid is a major source of external finance; cocoa remains the main export and tourism is growing.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SUR": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Gold, oil and fish dominate exports; offshore oil discoveries are under development.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SVK": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "industrial"
+      ],
+      "rationale": "Car manufacturing dominates exports, making Slovakia one of the world's largest car producers relative to its size.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SVN": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "industrial",
+        "technology"
+      ],
+      "rationale": "Pharmaceuticals, vehicles and electrical machinery lead exports of this highly industrialized economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SWE": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "social-market",
+      "productiveStructure": [
+        "technology",
+        "industrial",
+        "services"
+      ],
+      "rationale": "Knowledge-intensive economy combining services with strong engineering, vehicle, pharmaceutical and forestry industries.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SWZ": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural"
+      ],
+      "rationale": "Small industrialized economy tied to South Africa: soft-drink concentrates, sugar and textiles lead exports, and revenue from the Southern African Customs Union is an important part of the budget.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SXM": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "Tourism dominates the economy; trade is largely re-export to the French part of the island.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SYC": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "services"
+      ],
+      "rationale": "Small island economy led by international tourism, with industrial tuna fishing and processing as the second pillar.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "SYR": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "More than a decade of civil war has shattered the economy; humanitarian aid and remittances are major sources of external finance.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TCA": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "financial-trade-hub"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "tourism",
+        "financial"
+      ],
+      "rationale": "Tourism dominates the economy, alongside an offshore financial sector.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TCD": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Crude oil provides most exports and a large share of government revenue, while most people depend on subsistence farming and herding and humanitarian aid supports large refugee populations.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TGO": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "services"
+      ],
+      "rationale": "Phosphates, cotton and cashew nuts are the main exports, and the port of Lomé makes Togo a regional transit and logistics centre.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "THA": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Car, electronics and machinery manufacturing lead exports, with rice, rubber and other farm products; tourism is a major source of foreign exchange.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TJK": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Lower-income economy highly dependent on remittances from migrant workers, with exports concentrated in aluminium, gold and cotton.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TKM": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [
+        "centralized-authoritarian"
+      ],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Natural gas dominates exports and state revenue; the economy is dominated by state-owned enterprises under a closed, authoritarian leadership with very limited economic data.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TLS": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Withdrawals from the petroleum fund finance most of the state budget as offshore oil and gas fields decline; most people depend on farming and aid remains significant.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TON": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Workers' remittances, mainly from New Zealand, Australia and the United States, and aid are major sources of income; tourism and farm exports are small.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TTO": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "Natural gas, petrochemicals (ammonia, methanol) and oil dominate exports and are a major source of government revenue.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TUN": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Export manufacturing of garments, electrical wiring and car parts for Europe, plus tourism and olive oil, give Tunisia a diversified economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TUR": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "agricultural",
+        "tourism",
+        "diversified"
+      ],
+      "rationale": "Large, diversified economy with cars, machinery, textiles and steel leading exports, plus tourism and agriculture.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TUV": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "services"
+      ],
+      "rationale": "Aid, fishing licence fees and income from the internet domain and a trust fund finance almost all government spending.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TWN": {
+      "primaryArchetype": "advanced-industrial",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "industrial",
+        "technology"
+      ],
+      "rationale": "High-income economy built on advanced manufacturing: semiconductors, computers and electronic components dominate exports.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "TZA": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Gold is the leading export, followed by cashew nuts, coffee and other farm products; tourism, including Zanzibar and wildlife safaris, is a major source of foreign exchange.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "UGA": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Gold and coffee lead exports, followed by fish and other farm products; most employment is in agriculture.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "UKR": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "industrial"
+      ],
+      "rationale": "Since the full-scale invasion of 2022, foreign grants and loans finance a large share of the state budget; grain, sunflower oil and iron ore are the main exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "URY": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "advanced-services"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "services"
+      ],
+      "rationale": "High-income economy whose exports are led by pulp, beef, soybeans, rice and dairy; services, including software, are well developed.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "USA": {
+      "primaryArchetype": "advanced-services",
+      "secondaryArchetypes": [
+        "advanced-industrial"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "services",
+        "technology",
+        "financial",
+        "industrial",
+        "diversified"
+      ],
+      "rationale": "The world's largest economy, led by knowledge-intensive services (technology, finance, research) with large advanced manufacturing and energy industries.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "UZB": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "extractive",
+        "industrial"
+      ],
+      "rationale": "Gold, cotton yarn and textiles, natural gas and fertilizers lead exports; market reforms are opening a large state-dominated economy, and remittances are important.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "VAT": {
+      "primaryArchetype": "unclassified",
+      "secondaryArchetypes": [],
+      "economicSystem": null,
+      "productiveStructure": [],
+      "rationale": "The Vatican City's finances serve the Holy See and its museums; it is not a national economy comparable to the others in the atlas.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "VCT": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "commodity-agro-export"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Tourism is the leading source of foreign exchange, with bananas and other farm products as traditional exports.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "VEN": {
+      "primaryArchetype": "resource-rentier",
+      "secondaryArchetypes": [],
+      "economicSystem": "rentier-state",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Oil provides almost all exports and state revenue through the state oil company; years of economic collapse, hyperinflation and sanctions have driven mass emigration.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "VGB": {
+      "primaryArchetype": "financial-trade-hub",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "liberal-market",
+      "productiveStructure": [
+        "financial",
+        "tourism"
+      ],
+      "rationale": "Incorporation of offshore companies and tourism are the two pillars of the economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "VIR": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism"
+      ],
+      "rationale": "Tourism is the main economic activity, with rum production and an oil refinery.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "VNM": {
+      "primaryArchetype": "emerging-industrializing",
+      "secondaryArchetypes": [],
+      "economicSystem": "market-socialism",
+      "productiveStructure": [
+        "industrial",
+        "technology",
+        "agricultural"
+      ],
+      "rationale": "Rapidly industrializing economy deeply integrated into global electronics and garment supply chains; the one-party state describes its system as a 'socialist-oriented market economy', hence market socialism.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "VUT": {
+      "primaryArchetype": "tourism-dependent",
+      "secondaryArchetypes": [
+        "aid-remittance-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "tourism",
+        "agricultural"
+      ],
+      "rationale": "Tourism is the main source of foreign exchange; workers' remittances, aid and citizenship-by-investment sales are also important.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "WLF": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural"
+      ],
+      "rationale": "Subsistence farming economy heavily reliant on French subsidies and on remittances from New Caledonia.",
+      "sources": [
+        "atlas-analysis",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "WSM": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [
+        "tourism-dependent"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "agricultural",
+        "tourism"
+      ],
+      "rationale": "Workers' remittances and official aid are major sources of external finance, and tourism is the leading export.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "YEM": {
+      "primaryArchetype": "aid-remittance-dependent",
+      "secondaryArchetypes": [],
+      "economicSystem": "hybrid-other",
+      "productiveStructure": [
+        "agricultural",
+        "extractive"
+      ],
+      "rationale": "Economy fragmented by prolonged armed conflict, heavily reliant on humanitarian aid and remittances; former oil exports have largely stopped.",
+      "sources": [
+        "atlas-analysis"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ZAF": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [
+        "emerging-industrializing"
+      ],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "industrial",
+        "financial",
+        "diversified"
+      ],
+      "rationale": "The most industrialized economy in Africa, with a large financial sector and car manufacturing, but exports remain dominated by gold, platinum-group metals, coal and iron ore.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ZMB": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive"
+      ],
+      "rationale": "Copper dominates exports and is a major source of government revenue; copper price cycles strongly affect growth.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    },
+    "ZWE": {
+      "primaryArchetype": "commodity-agro-export",
+      "secondaryArchetypes": [],
+      "economicSystem": "mixed-market",
+      "productiveStructure": [
+        "extractive",
+        "agricultural"
+      ],
+      "rationale": "Gold, platinum-group metals, tobacco, lithium and diamonds lead exports; repeated currency crises have shaped the economy.",
+      "sources": [
+        "atlas-analysis",
+        "world-bank-wdi",
+        "cia-factbook"
+      ],
+      "status": "reviewed",
+      "reviewDate": "2026-12-21"
+    }
+  }
+}

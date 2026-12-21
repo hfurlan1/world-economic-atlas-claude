@@ -6,7 +6,7 @@ export default function HomePage() {
   return (
     <div className="flex h-full flex-col">
       <TopNav />
-      <main className="relative flex-1">
+      <main id="main" className="relative flex-1">
         <AtlasExplorer />
       </main>
     </div>

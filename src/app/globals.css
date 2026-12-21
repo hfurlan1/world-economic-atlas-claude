@@ -19,11 +19,14 @@
   /* Text: warm off-white, a quiet nod to printed atlases */
   --color-ink: #e8e4da;
   --color-ink-muted: #a19d93;
-  --color-ink-faint: #6d6a63;
+  --color-ink-faint: #8c887f; /* ≥ 4.5:1 on every surface (WCAG AA for small text) */
 
   /* Land without a classification, and the selection accent (muted brass) */
   --color-land: #27303a;
   --color-accent: #c9a96e;
+
+  /* Single-series chart marks (a deeper brass; validated for lightness, chroma and contrast on surface) */
+  --color-data: #b8924a;
 
   /* Typography */
   --font-serif: var(--font-source-serif), Georgia, "Times New Roman", serif;

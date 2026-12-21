@@ -1,0 +1,4292 @@
+{
+ "meta": {
+  "entityCount": 242,
+  "sources": {
+   "m49": {
+    "name": "UN M49 regions via lukes/ISO-3166-Countries-with-Regional-Codes",
+    "version": "145f1ad",
+    "url": "https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/145f1ad3caff212ed25f42b0ee2c8b92a75af895/all/all.csv"
+   },
+   "factbook": {
+    "name": "CIA World Factbook via factbook/factbook.json",
+    "version": "144d697",
+    "url": "https://raw.githubusercontent.com/factbook/factbook.json/144d6977b2b01ac1cbd220de754c0a005616760b/"
+   }
+  }
+ },
+ "entities": {
+  "ABW": {
+   "id": "ABW",
+   "iso2": "AW",
+   "iso3": "ABW",
+   "name": "Aruba",
+   "officialName": "Country of Aruba",
+   "altNames": [
+    "Country of Aruba"
+   ],
+   "flagCode": "aw",
+   "sovereignty": "dependent-territory",
+   "parentId": "NLD",
+   "sovereigntyNote": "Constituent country of the Kingdom of the Netherlands.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Oranjestad",
+   "capitalNote": null
+  },
+  "AFG": {
+   "id": "AFG",
+   "iso2": "AF",
+   "iso3": "AFG",
+   "name": "Afghanistan",
+   "officialName": "Islamic Republic of Afghanistan (prior to 15 August 2021); current country name disputed",
+   "altNames": [
+    "Islamic Republic of Afghanistan (prior to 15 August 2021); current country name disputed"
+   ],
+   "flagCode": "af",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "Kabul",
+   "capitalNote": null
+  },
+  "AGO": {
+   "id": "AGO",
+   "iso2": "AO",
+   "iso3": "AGO",
+   "name": "Angola",
+   "officialName": "Republic of Angola",
+   "altNames": [
+    "Republic of Angola"
+   ],
+   "flagCode": "ao",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "Luanda",
+   "capitalNote": null
+  },
+  "AIA": {
+   "id": "AIA",
+   "iso2": "AI",
+   "iso3": "AIA",
+   "name": "Anguilla",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ai",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "The Valley",
+   "capitalNote": null
+  },
+  "ALB": {
+   "id": "ALB",
+   "iso2": "AL",
+   "iso3": "ALB",
+   "name": "Albania",
+   "officialName": "Republic of Albania",
+   "altNames": [
+    "Republic of Albania"
+   ],
+   "flagCode": "al",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Tirana",
+   "capitalNote": null
+  },
+  "ALD": {
+   "id": "ALD",
+   "iso2": "AX",
+   "iso3": "ALA",
+   "name": "Åland",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ax",
+   "sovereignty": "other-non-sovereign",
+   "parentId": "FIN",
+   "sovereigntyNote": "Autonomous region of Finland.",
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": null,
+   "capitalNote": null
+  },
+  "AND": {
+   "id": "AND",
+   "iso2": "AD",
+   "iso3": "AND",
+   "name": "Andorra",
+   "officialName": "Principality of Andorra",
+   "altNames": [
+    "Principality of Andorra"
+   ],
+   "flagCode": "ad",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Andorra la Vella",
+   "capitalNote": null
+  },
+  "ARE": {
+   "id": "ARE",
+   "iso2": "AE",
+   "iso3": "ARE",
+   "name": "United Arab Emirates",
+   "officialName": "United Arab Emirates",
+   "altNames": [],
+   "flagCode": "ae",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Abu Dhabi",
+   "capitalNote": null
+  },
+  "ARG": {
+   "id": "ARG",
+   "iso2": "AR",
+   "iso3": "ARG",
+   "name": "Argentina",
+   "officialName": "Argentine Republic",
+   "altNames": [
+    "Argentine Republic"
+   ],
+   "flagCode": "ar",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Buenos Aires",
+   "capitalNote": null
+  },
+  "ARM": {
+   "id": "ARM",
+   "iso2": "AM",
+   "iso3": "ARM",
+   "name": "Armenia",
+   "officialName": "Republic of Armenia",
+   "altNames": [
+    "Republic of Armenia"
+   ],
+   "flagCode": "am",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Yerevan",
+   "capitalNote": null
+  },
+  "ASM": {
+   "id": "ASM",
+   "iso2": "AS",
+   "iso3": "ASM",
+   "name": "American Samoa",
+   "officialName": "American Samoa",
+   "altNames": [],
+   "flagCode": "as",
+   "sovereignty": "dependent-territory",
+   "parentId": "USA",
+   "sovereigntyNote": "Unincorporated territory of the United States.",
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Pago Pago",
+   "capitalNote": null
+  },
+  "ATA": {
+   "id": "ATA",
+   "iso2": "AQ",
+   "iso3": "ATA",
+   "name": "Antarctica",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "aq",
+   "sovereignty": "other-non-sovereign",
+   "parentId": null,
+   "sovereigntyNote": "Governed under the Antarctic Treaty System; territorial claims are suspended.",
+   "continent": "Antarctica",
+   "subregion": "Antarctica",
+   "capital": null,
+   "capitalNote": null
+  },
+  "ATC": {
+   "id": "ATC",
+   "iso2": null,
+   "iso3": null,
+   "name": "Ashmore and Cartier Islands",
+   "officialName": "Territory of Ashmore and Cartier Islands",
+   "altNames": [
+    "Territory of Ashmore and Cartier Islands"
+   ],
+   "flagCode": null,
+   "sovereignty": "dependent-territory",
+   "parentId": "AUS",
+   "sovereigntyNote": "External territory of Australia.",
+   "continent": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "capital": null,
+   "capitalNote": null
+  },
+  "ATF": {
+   "id": "ATF",
+   "iso2": "TF",
+   "iso3": "ATF",
+   "name": "French Southern Lands",
+   "officialName": "Territory of the French Southern and Antarctic Lands",
+   "altNames": [
+    "French Southern and Antarctic Lands",
+    "Territory of the French Southern and Antarctic Lands"
+   ],
+   "flagCode": "tf",
+   "sovereignty": "dependent-territory",
+   "parentId": "FRA",
+   "sovereigntyNote": "French overseas territory.",
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": null,
+   "capitalNote": null
+  },
+  "ATG": {
+   "id": "ATG",
+   "iso2": "AG",
+   "iso3": "ATG",
+   "name": "Antigua and Barbuda",
+   "officialName": "Antigua and Barbuda",
+   "altNames": [],
+   "flagCode": "ag",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Saint John's",
+   "capitalNote": null
+  },
+  "AUS": {
+   "id": "AUS",
+   "iso2": "AU",
+   "iso3": "AUS",
+   "name": "Australia",
+   "officialName": "Commonwealth of Australia",
+   "altNames": [
+    "Commonwealth of Australia"
+   ],
+   "flagCode": "au",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "capital": "Canberra",
+   "capitalNote": null
+  },
+  "AUT": {
+   "id": "AUT",
+   "iso2": "AT",
+   "iso3": "AUT",
+   "name": "Austria",
+   "officialName": "Republic of Austria",
+   "altNames": [
+    "Republic of Austria"
+   ],
+   "flagCode": "at",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Vienna",
+   "capitalNote": null
+  },
+  "AZE": {
+   "id": "AZE",
+   "iso2": "AZ",
+   "iso3": "AZE",
+   "name": "Azerbaijan",
+   "officialName": "Republic of Azerbaijan",
+   "altNames": [
+    "Republic of Azerbaijan"
+   ],
+   "flagCode": "az",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Baku",
+   "capitalNote": null
+  },
+  "BDI": {
+   "id": "BDI",
+   "iso2": "BI",
+   "iso3": "BDI",
+   "name": "Burundi",
+   "officialName": "Republic of Burundi",
+   "altNames": [
+    "Republic of Burundi"
+   ],
+   "flagCode": "bi",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Gitega (political); Bujumbura (economic)",
+   "capitalNote": null
+  },
+  "BEL": {
+   "id": "BEL",
+   "iso2": "BE",
+   "iso3": "BEL",
+   "name": "Belgium",
+   "officialName": "Kingdom of Belgium",
+   "altNames": [
+    "Kingdom of Belgium"
+   ],
+   "flagCode": "be",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Brussels",
+   "capitalNote": null
+  },
+  "BEN": {
+   "id": "BEN",
+   "iso2": "BJ",
+   "iso3": "BEN",
+   "name": "Benin",
+   "officialName": "Republic of Benin",
+   "altNames": [
+    "Republic of Benin"
+   ],
+   "flagCode": "bj",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Porto-Novo (official); Cotonou (seat of government)",
+   "capitalNote": null
+  },
+  "BFA": {
+   "id": "BFA",
+   "iso2": "BF",
+   "iso3": "BFA",
+   "name": "Burkina Faso",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "bf",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Ouagadougou",
+   "capitalNote": null
+  },
+  "BGD": {
+   "id": "BGD",
+   "iso2": "BD",
+   "iso3": "BGD",
+   "name": "Bangladesh",
+   "officialName": "People's Republic of Bangladesh",
+   "altNames": [
+    "People's Republic of Bangladesh"
+   ],
+   "flagCode": "bd",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "Dhaka",
+   "capitalNote": null
+  },
+  "BGR": {
+   "id": "BGR",
+   "iso2": "BG",
+   "iso3": "BGR",
+   "name": "Bulgaria",
+   "officialName": "Republic of Bulgaria",
+   "altNames": [
+    "Republic of Bulgaria"
+   ],
+   "flagCode": "bg",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Sofia",
+   "capitalNote": null
+  },
+  "BHR": {
+   "id": "BHR",
+   "iso2": "BH",
+   "iso3": "BHR",
+   "name": "Bahrain",
+   "officialName": "Kingdom of Bahrain",
+   "altNames": [
+    "Kingdom of Bahrain"
+   ],
+   "flagCode": "bh",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Manama",
+   "capitalNote": null
+  },
+  "BHS": {
+   "id": "BHS",
+   "iso2": "BS",
+   "iso3": "BHS",
+   "name": "Bahamas",
+   "officialName": "Commonwealth of The Bahamas",
+   "altNames": [
+    "Commonwealth of The Bahamas",
+    "The Bahamas"
+   ],
+   "flagCode": "bs",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Nassau",
+   "capitalNote": null
+  },
+  "BIH": {
+   "id": "BIH",
+   "iso2": "BA",
+   "iso3": "BIH",
+   "name": "Bosnia and Herzegovina",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ba",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Sarajevo",
+   "capitalNote": null
+  },
+  "BLM": {
+   "id": "BLM",
+   "iso2": "BL",
+   "iso3": "BLM",
+   "name": "Saint Barthélemy",
+   "officialName": "Overseas Collectivity of Saint Barthelemy",
+   "altNames": [
+    "Overseas Collectivity of Saint Barthelemy",
+    "Saint Barthelemy"
+   ],
+   "flagCode": "bl",
+   "sovereignty": "dependent-territory",
+   "parentId": "FRA",
+   "sovereigntyNote": "French overseas collectivity.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Gustavia",
+   "capitalNote": null
+  },
+  "BLR": {
+   "id": "BLR",
+   "iso2": "BY",
+   "iso3": "BLR",
+   "name": "Belarus",
+   "officialName": "Republic of Belarus",
+   "altNames": [
+    "Republic of Belarus"
+   ],
+   "flagCode": "by",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Minsk",
+   "capitalNote": null
+  },
+  "BLZ": {
+   "id": "BLZ",
+   "iso2": "BZ",
+   "iso3": "BLZ",
+   "name": "Belize",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "bz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Central America",
+   "capital": "Belmopan",
+   "capitalNote": null
+  },
+  "BMU": {
+   "id": "BMU",
+   "iso2": "BM",
+   "iso3": "BMU",
+   "name": "Bermuda",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "bm",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory.",
+   "continent": "North America",
+   "subregion": "Northern America",
+   "capital": "Hamilton",
+   "capitalNote": null
+  },
+  "BOL": {
+   "id": "BOL",
+   "iso2": "BO",
+   "iso3": "BOL",
+   "name": "Bolivia",
+   "officialName": "Plurinational State of Bolivia",
+   "altNames": [
+    "Plurinational State of Bolivia"
+   ],
+   "flagCode": "bo",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "La Paz (seat of government); Sucre (constitutional)",
+   "capitalNote": null
+  },
+  "BRA": {
+   "id": "BRA",
+   "iso2": "BR",
+   "iso3": "BRA",
+   "name": "Brazil",
+   "officialName": "Federative Republic of Brazil",
+   "altNames": [
+    "Federative Republic of Brazil"
+   ],
+   "flagCode": "br",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Brasília",
+   "capitalNote": null
+  },
+  "BRB": {
+   "id": "BRB",
+   "iso2": "BB",
+   "iso3": "BRB",
+   "name": "Barbados",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "bb",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Bridgetown",
+   "capitalNote": null
+  },
+  "BRN": {
+   "id": "BRN",
+   "iso2": "BN",
+   "iso3": "BRN",
+   "name": "Brunei",
+   "officialName": "Brunei Darussalam",
+   "altNames": [
+    "Brunei Darussalam"
+   ],
+   "flagCode": "bn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Bandar Seri Begawan",
+   "capitalNote": null
+  },
+  "BTN": {
+   "id": "BTN",
+   "iso2": "BT",
+   "iso3": "BTN",
+   "name": "Bhutan",
+   "officialName": "Kingdom of Bhutan",
+   "altNames": [
+    "Kingdom of Bhutan"
+   ],
+   "flagCode": "bt",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "Thimphu",
+   "capitalNote": null
+  },
+  "BWA": {
+   "id": "BWA",
+   "iso2": "BW",
+   "iso3": "BWA",
+   "name": "Botswana",
+   "officialName": "Republic of Botswana",
+   "altNames": [
+    "Republic of Botswana"
+   ],
+   "flagCode": "bw",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Southern Africa",
+   "capital": "Gaborone",
+   "capitalNote": null
+  },
+  "CAF": {
+   "id": "CAF",
+   "iso2": "CF",
+   "iso3": "CAF",
+   "name": "Central African Republic",
+   "officialName": "Central African Republic",
+   "altNames": [],
+   "flagCode": "cf",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "Bangui",
+   "capitalNote": null
+  },
+  "CAN": {
+   "id": "CAN",
+   "iso2": "CA",
+   "iso3": "CAN",
+   "name": "Canada",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ca",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Northern America",
+   "capital": "Ottawa",
+   "capitalNote": null
+  },
+  "CHE": {
+   "id": "CHE",
+   "iso2": "CH",
+   "iso3": "CHE",
+   "name": "Switzerland",
+   "officialName": "Swiss Confederation",
+   "altNames": [
+    "Swiss Confederation"
+   ],
+   "flagCode": "ch",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Bern",
+   "capitalNote": null
+  },
+  "CHL": {
+   "id": "CHL",
+   "iso2": "CL",
+   "iso3": "CHL",
+   "name": "Chile",
+   "officialName": "Republic of Chile",
+   "altNames": [
+    "Republic of Chile"
+   ],
+   "flagCode": "cl",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Santiago (legislature: Valparaíso)",
+   "capitalNote": null
+  },
+  "CHN": {
+   "id": "CHN",
+   "iso2": "CN",
+   "iso3": "CHN",
+   "name": "China",
+   "officialName": "People's Republic of China",
+   "altNames": [
+    "People's Republic of China"
+   ],
+   "flagCode": "cn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Eastern Asia",
+   "capital": "Beijing",
+   "capitalNote": null
+  },
+  "CIV": {
+   "id": "CIV",
+   "iso2": "CI",
+   "iso3": "CIV",
+   "name": "Côte d'Ivoire",
+   "officialName": "Republic of Côte d'Ivoire",
+   "altNames": [
+    "Ivory Coast",
+    "Republic of Côte d'Ivoire"
+   ],
+   "flagCode": "ci",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Yamoussoukro (official); Abidjan (economic)",
+   "capitalNote": null
+  },
+  "CMR": {
+   "id": "CMR",
+   "iso2": "CM",
+   "iso3": "CMR",
+   "name": "Cameroon",
+   "officialName": "Republic of Cameroon",
+   "altNames": [
+    "Republic of Cameroon"
+   ],
+   "flagCode": "cm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "Yaounde",
+   "capitalNote": null
+  },
+  "COD": {
+   "id": "COD",
+   "iso2": "CD",
+   "iso3": "COD",
+   "name": "Democratic Republic of the Congo",
+   "officialName": "Democratic Republic of the Congo",
+   "altNames": [
+    "DRC"
+   ],
+   "flagCode": "cd",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "Kinshasa",
+   "capitalNote": null
+  },
+  "COG": {
+   "id": "COG",
+   "iso2": "CG",
+   "iso3": "COG",
+   "name": "Republic of the Congo",
+   "officialName": "Republic of the Congo",
+   "altNames": [
+    "Congo (Brazzaville)"
+   ],
+   "flagCode": "cg",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "Brazzaville",
+   "capitalNote": null
+  },
+  "COK": {
+   "id": "COK",
+   "iso2": "CK",
+   "iso3": "COK",
+   "name": "Cook Islands",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ck",
+   "sovereignty": "other-non-sovereign",
+   "parentId": "NZL",
+   "sovereigntyNote": "Self-governing state in free association with New Zealand; not a UN member.",
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Avarua",
+   "capitalNote": null
+  },
+  "COL": {
+   "id": "COL",
+   "iso2": "CO",
+   "iso3": "COL",
+   "name": "Colombia",
+   "officialName": "Republic of Colombia",
+   "altNames": [
+    "Republic of Colombia"
+   ],
+   "flagCode": "co",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Bogotá",
+   "capitalNote": null
+  },
+  "COM": {
+   "id": "COM",
+   "iso2": "KM",
+   "iso3": "COM",
+   "name": "Comoros",
+   "officialName": "Union of the Comoros",
+   "altNames": [
+    "Union of the Comoros"
+   ],
+   "flagCode": "km",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Moroni",
+   "capitalNote": null
+  },
+  "CPV": {
+   "id": "CPV",
+   "iso2": "CV",
+   "iso3": "CPV",
+   "name": "Cabo Verde",
+   "officialName": "Republic of Cabo Verde",
+   "altNames": [
+    "Cape Verde",
+    "Republic of Cabo Verde"
+   ],
+   "flagCode": "cv",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Praia",
+   "capitalNote": null
+  },
+  "CRI": {
+   "id": "CRI",
+   "iso2": "CR",
+   "iso3": "CRI",
+   "name": "Costa Rica",
+   "officialName": "Republic of Costa Rica",
+   "altNames": [
+    "Republic of Costa Rica"
+   ],
+   "flagCode": "cr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Central America",
+   "capital": "San José",
+   "capitalNote": null
+  },
+  "CUB": {
+   "id": "CUB",
+   "iso2": "CU",
+   "iso3": "CUB",
+   "name": "Cuba",
+   "officialName": "Republic of Cuba",
+   "altNames": [
+    "Republic of Cuba"
+   ],
+   "flagCode": "cu",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Havana",
+   "capitalNote": null
+  },
+  "CUW": {
+   "id": "CUW",
+   "iso2": "CW",
+   "iso3": "CUW",
+   "name": "Curaçao",
+   "officialName": "Country of Curacao",
+   "altNames": [
+    "Country of Curacao",
+    "Curacao"
+   ],
+   "flagCode": "cw",
+   "sovereignty": "dependent-territory",
+   "parentId": "NLD",
+   "sovereigntyNote": "Constituent country of the Kingdom of the Netherlands.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Willemstad",
+   "capitalNote": null
+  },
+  "CYM": {
+   "id": "CYM",
+   "iso2": "KY",
+   "iso3": "CYM",
+   "name": "Cayman Islands",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ky",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "George Town",
+   "capitalNote": null
+  },
+  "CYN": {
+   "id": "CYN",
+   "iso2": null,
+   "iso3": null,
+   "name": "Northern Cyprus",
+   "officialName": null,
+   "altNames": [
+    "Turkish Republic of Northern Cyprus"
+   ],
+   "flagCode": null,
+   "sovereignty": "other-non-sovereign",
+   "parentId": "CYP",
+   "sovereigntyNote": "Self-declared state recognized only by Türkiye; internationally regarded as part of Cyprus.",
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": null,
+   "capitalNote": null
+  },
+  "CYP": {
+   "id": "CYP",
+   "iso2": "CY",
+   "iso3": "CYP",
+   "name": "Cyprus",
+   "officialName": "Republic of Cyprus",
+   "altNames": [
+    "Republic of Cyprus"
+   ],
+   "flagCode": "cy",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Nicosia",
+   "capitalNote": null
+  },
+  "CZE": {
+   "id": "CZE",
+   "iso2": "CZ",
+   "iso3": "CZE",
+   "name": "Czechia",
+   "officialName": "Czech Republic",
+   "altNames": [
+    "Czech Republic"
+   ],
+   "flagCode": "cz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Prague",
+   "capitalNote": null
+  },
+  "DEU": {
+   "id": "DEU",
+   "iso2": "DE",
+   "iso3": "DEU",
+   "name": "Germany",
+   "officialName": "Federal Republic of Germany",
+   "altNames": [
+    "Federal Republic of Germany"
+   ],
+   "flagCode": "de",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Berlin",
+   "capitalNote": null
+  },
+  "DJI": {
+   "id": "DJI",
+   "iso2": "DJ",
+   "iso3": "DJI",
+   "name": "Djibouti",
+   "officialName": "Republic of Djibouti",
+   "altNames": [
+    "Republic of Djibouti"
+   ],
+   "flagCode": "dj",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Djibouti",
+   "capitalNote": null
+  },
+  "DMA": {
+   "id": "DMA",
+   "iso2": "DM",
+   "iso3": "DMA",
+   "name": "Dominica",
+   "officialName": "Commonwealth of Dominica",
+   "altNames": [
+    "Commonwealth of Dominica"
+   ],
+   "flagCode": "dm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Roseau",
+   "capitalNote": null
+  },
+  "DNK": {
+   "id": "DNK",
+   "iso2": "DK",
+   "iso3": "DNK",
+   "name": "Denmark",
+   "officialName": "Kingdom of Denmark",
+   "altNames": [
+    "Kingdom of Denmark"
+   ],
+   "flagCode": "dk",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Copenhagen",
+   "capitalNote": null
+  },
+  "DOM": {
+   "id": "DOM",
+   "iso2": "DO",
+   "iso3": "DOM",
+   "name": "Dominican Republic",
+   "officialName": "Dominican Republic",
+   "altNames": [
+    "The Dominican"
+   ],
+   "flagCode": "do",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Santo Domingo",
+   "capitalNote": null
+  },
+  "DZA": {
+   "id": "DZA",
+   "iso2": "DZ",
+   "iso3": "DZA",
+   "name": "Algeria",
+   "officialName": "People's Democratic Republic of Algeria",
+   "altNames": [
+    "People's Democratic Republic of Algeria"
+   ],
+   "flagCode": "dz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Northern Africa",
+   "capital": "Algiers",
+   "capitalNote": null
+  },
+  "ECU": {
+   "id": "ECU",
+   "iso2": "EC",
+   "iso3": "ECU",
+   "name": "Ecuador",
+   "officialName": "Republic of Ecuador",
+   "altNames": [
+    "Republic of Ecuador"
+   ],
+   "flagCode": "ec",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Quito",
+   "capitalNote": null
+  },
+  "EGY": {
+   "id": "EGY",
+   "iso2": "EG",
+   "iso3": "EGY",
+   "name": "Egypt",
+   "officialName": "Arab Republic of Egypt",
+   "altNames": [
+    "Arab Republic of Egypt"
+   ],
+   "flagCode": "eg",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Northern Africa",
+   "capital": "Cairo",
+   "capitalNote": null
+  },
+  "ERI": {
+   "id": "ERI",
+   "iso2": "ER",
+   "iso3": "ERI",
+   "name": "Eritrea",
+   "officialName": "State of Eritrea",
+   "altNames": [
+    "State of Eritrea"
+   ],
+   "flagCode": "er",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Asmara",
+   "capitalNote": null
+  },
+  "ESP": {
+   "id": "ESP",
+   "iso2": "ES",
+   "iso3": "ESP",
+   "name": "Spain",
+   "officialName": "Kingdom of Spain",
+   "altNames": [
+    "Kingdom of Spain"
+   ],
+   "flagCode": "es",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Madrid",
+   "capitalNote": null
+  },
+  "EST": {
+   "id": "EST",
+   "iso2": "EE",
+   "iso3": "EST",
+   "name": "Estonia",
+   "officialName": "Republic of Estonia",
+   "altNames": [
+    "Republic of Estonia"
+   ],
+   "flagCode": "ee",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Tallinn",
+   "capitalNote": null
+  },
+  "ETH": {
+   "id": "ETH",
+   "iso2": "ET",
+   "iso3": "ETH",
+   "name": "Ethiopia",
+   "officialName": "Federal Democratic Republic of Ethiopia",
+   "altNames": [
+    "Federal Democratic Republic of Ethiopia"
+   ],
+   "flagCode": "et",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Addis Ababa",
+   "capitalNote": null
+  },
+  "FIN": {
+   "id": "FIN",
+   "iso2": "FI",
+   "iso3": "FIN",
+   "name": "Finland",
+   "officialName": "Republic of Finland",
+   "altNames": [
+    "Republic of Finland"
+   ],
+   "flagCode": "fi",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Helsinki",
+   "capitalNote": null
+  },
+  "FJI": {
+   "id": "FJI",
+   "iso2": "FJ",
+   "iso3": "FJI",
+   "name": "Fiji",
+   "officialName": "Republic of Fiji",
+   "altNames": [
+    "Republic of Fiji"
+   ],
+   "flagCode": "fj",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Melanesia",
+   "capital": "Suva",
+   "capitalNote": null
+  },
+  "FLK": {
+   "id": "FLK",
+   "iso2": "FK",
+   "iso3": "FLK",
+   "name": "Falkland Islands",
+   "officialName": null,
+   "altNames": [
+    "Falkland Islands (Islas Malvinas)"
+   ],
+   "flagCode": "fk",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory; sovereignty claimed by Argentina.",
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Stanley",
+   "capitalNote": null
+  },
+  "FRA": {
+   "id": "FRA",
+   "iso2": "FR",
+   "iso3": "FRA",
+   "name": "France",
+   "officialName": "French Republic",
+   "altNames": [
+    "French Republic"
+   ],
+   "flagCode": "fr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Paris",
+   "capitalNote": null
+  },
+  "FRO": {
+   "id": "FRO",
+   "iso2": "FO",
+   "iso3": "FRO",
+   "name": "Faroe Islands",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "fo",
+   "sovereignty": "dependent-territory",
+   "parentId": "DNK",
+   "sovereigntyNote": "Self-governing territory within the Kingdom of Denmark.",
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Torshavn",
+   "capitalNote": null
+  },
+  "FSM": {
+   "id": "FSM",
+   "iso2": "FM",
+   "iso3": "FSM",
+   "name": "Micronesia",
+   "officialName": "Federated States of Micronesia",
+   "altNames": [
+    "Federated States of Micronesia"
+   ],
+   "flagCode": "fm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Micronesia",
+   "capital": "Palikir",
+   "capitalNote": null
+  },
+  "GAB": {
+   "id": "GAB",
+   "iso2": "GA",
+   "iso3": "GAB",
+   "name": "Gabon",
+   "officialName": "Gabonese Republic",
+   "altNames": [
+    "Gabonese Republic"
+   ],
+   "flagCode": "ga",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "Libreville",
+   "capitalNote": null
+  },
+  "GBR": {
+   "id": "GBR",
+   "iso2": "GB",
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "officialName": "United Kingdom of Great Britain and Northern Ireland; note - the island of Great Britain includes England, Scotland, and Wales",
+   "altNames": [
+    "United Kingdom of Great Britain and Northern Ireland; note - the island of Great Britain includes England, Scotland, and Wales"
+   ],
+   "flagCode": "gb",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "London",
+   "capitalNote": null
+  },
+  "GEO": {
+   "id": "GEO",
+   "iso2": "GE",
+   "iso3": "GEO",
+   "name": "Georgia",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ge",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Tbilisi",
+   "capitalNote": null
+  },
+  "GGY": {
+   "id": "GGY",
+   "iso2": "GG",
+   "iso3": "GGY",
+   "name": "Guernsey",
+   "officialName": "Bailiwick of Guernsey",
+   "altNames": [
+    "Bailiwick of Guernsey"
+   ],
+   "flagCode": "gg",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Crown Dependency.",
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Saint Peter Port",
+   "capitalNote": null
+  },
+  "GHA": {
+   "id": "GHA",
+   "iso2": "GH",
+   "iso3": "GHA",
+   "name": "Ghana",
+   "officialName": "Republic of Ghana",
+   "altNames": [
+    "Republic of Ghana"
+   ],
+   "flagCode": "gh",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Accra",
+   "capitalNote": null
+  },
+  "GIB": {
+   "id": "GIB",
+   "iso2": "GI",
+   "iso3": "GIB",
+   "name": "Gibraltar",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "gi",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory; sovereignty claimed by Spain.",
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Gibraltar",
+   "capitalNote": null
+  },
+  "GIN": {
+   "id": "GIN",
+   "iso2": "GN",
+   "iso3": "GIN",
+   "name": "Guinea",
+   "officialName": "Republic of Guinea",
+   "altNames": [
+    "Republic of Guinea"
+   ],
+   "flagCode": "gn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Conakry",
+   "capitalNote": null
+  },
+  "GMB": {
+   "id": "GMB",
+   "iso2": "GM",
+   "iso3": "GMB",
+   "name": "Gambia",
+   "officialName": "Republic of The Gambia",
+   "altNames": [
+    "Republic of The Gambia",
+    "The Gambia"
+   ],
+   "flagCode": "gm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Banjul",
+   "capitalNote": null
+  },
+  "GNB": {
+   "id": "GNB",
+   "iso2": "GW",
+   "iso3": "GNB",
+   "name": "Guinea-Bissau",
+   "officialName": "Republic of Guinea-Bissau",
+   "altNames": [
+    "Republic of Guinea-Bissau"
+   ],
+   "flagCode": "gw",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Bissau",
+   "capitalNote": null
+  },
+  "GNQ": {
+   "id": "GNQ",
+   "iso2": "GQ",
+   "iso3": "GNQ",
+   "name": "Equatorial Guinea",
+   "officialName": "Republic of Equatorial Guinea",
+   "altNames": [
+    "Republic of Equatorial Guinea"
+   ],
+   "flagCode": "gq",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "Malabo",
+   "capitalNote": null
+  },
+  "GRC": {
+   "id": "GRC",
+   "iso2": "GR",
+   "iso3": "GRC",
+   "name": "Greece",
+   "officialName": "Hellenic Republic",
+   "altNames": [
+    "Hellenic Republic"
+   ],
+   "flagCode": "gr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Athens",
+   "capitalNote": null
+  },
+  "GRD": {
+   "id": "GRD",
+   "iso2": "GD",
+   "iso3": "GRD",
+   "name": "Grenada",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "gd",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Saint George's",
+   "capitalNote": null
+  },
+  "GRL": {
+   "id": "GRL",
+   "iso2": "GL",
+   "iso3": "GRL",
+   "name": "Greenland",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "gl",
+   "sovereignty": "dependent-territory",
+   "parentId": "DNK",
+   "sovereigntyNote": "Self-governing territory within the Kingdom of Denmark.",
+   "continent": "North America",
+   "subregion": "Northern America",
+   "capital": "Nuuk",
+   "capitalNote": null
+  },
+  "GTM": {
+   "id": "GTM",
+   "iso2": "GT",
+   "iso3": "GTM",
+   "name": "Guatemala",
+   "officialName": "Republic of Guatemala",
+   "altNames": [
+    "Republic of Guatemala"
+   ],
+   "flagCode": "gt",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Central America",
+   "capital": "Guatemala City",
+   "capitalNote": null
+  },
+  "GUM": {
+   "id": "GUM",
+   "iso2": "GU",
+   "iso3": "GUM",
+   "name": "Guam",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "gu",
+   "sovereignty": "dependent-territory",
+   "parentId": "USA",
+   "sovereigntyNote": "Unincorporated territory of the United States.",
+   "continent": "Oceania",
+   "subregion": "Micronesia",
+   "capital": "Hagatna",
+   "capitalNote": null
+  },
+  "GUY": {
+   "id": "GUY",
+   "iso2": "GY",
+   "iso3": "GUY",
+   "name": "Guyana",
+   "officialName": "Cooperative Republic of Guyana",
+   "altNames": [
+    "Cooperative Republic of Guyana"
+   ],
+   "flagCode": "gy",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Georgetown",
+   "capitalNote": null
+  },
+  "HKG": {
+   "id": "HKG",
+   "iso2": "HK",
+   "iso3": "HKG",
+   "name": "Hong Kong",
+   "officialName": "Hong Kong Special Administrative Region",
+   "altNames": [
+    "Hong Kong Special Administrative Region"
+   ],
+   "flagCode": "hk",
+   "sovereignty": "special-administrative-region",
+   "parentId": "CHN",
+   "sovereigntyNote": "Special Administrative Region of the People's Republic of China.",
+   "continent": "Asia",
+   "subregion": "Eastern Asia",
+   "capital": null,
+   "capitalNote": null
+  },
+  "HMD": {
+   "id": "HMD",
+   "iso2": "HM",
+   "iso3": "HMD",
+   "name": "Heard Island and McDonald Islands",
+   "officialName": "Territory of Heard Island and McDonald Islands",
+   "altNames": [
+    "Territory of Heard Island and McDonald Islands"
+   ],
+   "flagCode": "hm",
+   "sovereignty": "dependent-territory",
+   "parentId": "AUS",
+   "sovereigntyNote": "External territory of Australia.",
+   "continent": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "capital": null,
+   "capitalNote": null
+  },
+  "HND": {
+   "id": "HND",
+   "iso2": "HN",
+   "iso3": "HND",
+   "name": "Honduras",
+   "officialName": "Republic of Honduras",
+   "altNames": [
+    "Republic of Honduras"
+   ],
+   "flagCode": "hn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Central America",
+   "capital": "Tegucigalpa",
+   "capitalNote": null
+  },
+  "HRV": {
+   "id": "HRV",
+   "iso2": "HR",
+   "iso3": "HRV",
+   "name": "Croatia",
+   "officialName": "Republic of Croatia",
+   "altNames": [
+    "Republic of Croatia"
+   ],
+   "flagCode": "hr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Zagreb",
+   "capitalNote": null
+  },
+  "HTI": {
+   "id": "HTI",
+   "iso2": "HT",
+   "iso3": "HTI",
+   "name": "Haiti",
+   "officialName": "Republic of Haiti",
+   "altNames": [
+    "Republic of Haiti"
+   ],
+   "flagCode": "ht",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Port-au-Prince",
+   "capitalNote": null
+  },
+  "HUN": {
+   "id": "HUN",
+   "iso2": "HU",
+   "iso3": "HUN",
+   "name": "Hungary",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "hu",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Budapest",
+   "capitalNote": null
+  },
+  "IDN": {
+   "id": "IDN",
+   "iso2": "ID",
+   "iso3": "IDN",
+   "name": "Indonesia",
+   "officialName": "Republic of Indonesia",
+   "altNames": [
+    "Republic of Indonesia"
+   ],
+   "flagCode": "id",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Jakarta",
+   "capitalNote": null
+  },
+  "IMN": {
+   "id": "IMN",
+   "iso2": "IM",
+   "iso3": "IMN",
+   "name": "Isle of Man",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "im",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Crown Dependency.",
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Douglas",
+   "capitalNote": null
+  },
+  "IND": {
+   "id": "IND",
+   "iso2": "IN",
+   "iso3": "IND",
+   "name": "India",
+   "officialName": "Republic of India",
+   "altNames": [
+    "Republic of India"
+   ],
+   "flagCode": "in",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "New Delhi",
+   "capitalNote": null
+  },
+  "IOA": {
+   "id": "IOA",
+   "iso2": null,
+   "iso3": null,
+   "name": "Christmas and Cocos Islands",
+   "officialName": null,
+   "altNames": [
+    "Australian Indian Ocean Territories"
+   ],
+   "flagCode": null,
+   "sovereignty": "dependent-territory",
+   "parentId": "AUS",
+   "sovereigntyNote": "Christmas Island and the Cocos (Keeling) Islands, external territories of Australia, drawn as one map entity.",
+   "continent": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "capital": null,
+   "capitalNote": null
+  },
+  "IOT": {
+   "id": "IOT",
+   "iso2": "IO",
+   "iso3": "IOT",
+   "name": "British Indian Ocean Territory",
+   "officialName": "British Indian Ocean Territory",
+   "altNames": [],
+   "flagCode": "io",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory; sovereignty claimed by Mauritius.",
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": null,
+   "capitalNote": null
+  },
+  "IRL": {
+   "id": "IRL",
+   "iso2": "IE",
+   "iso3": "IRL",
+   "name": "Ireland",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ie",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Dublin",
+   "capitalNote": null
+  },
+  "IRN": {
+   "id": "IRN",
+   "iso2": "IR",
+   "iso3": "IRN",
+   "name": "Iran",
+   "officialName": "Islamic Republic of Iran",
+   "altNames": [
+    "Islamic Republic of Iran"
+   ],
+   "flagCode": "ir",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "Tehran",
+   "capitalNote": null
+  },
+  "IRQ": {
+   "id": "IRQ",
+   "iso2": "IQ",
+   "iso3": "IRQ",
+   "name": "Iraq",
+   "officialName": "Republic of Iraq",
+   "altNames": [
+    "Republic of Iraq"
+   ],
+   "flagCode": "iq",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Baghdad",
+   "capitalNote": null
+  },
+  "ISL": {
+   "id": "ISL",
+   "iso2": "IS",
+   "iso3": "ISL",
+   "name": "Iceland",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "is",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Reykjavik",
+   "capitalNote": null
+  },
+  "ISR": {
+   "id": "ISR",
+   "iso2": "IL",
+   "iso3": "ISR",
+   "name": "Israel",
+   "officialName": "State of Israel",
+   "altNames": [
+    "State of Israel"
+   ],
+   "flagCode": "il",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Jerusalem",
+   "capitalNote": "Israel designates Jerusalem as its capital; this status is not recognized by most states."
+  },
+  "ITA": {
+   "id": "ITA",
+   "iso2": "IT",
+   "iso3": "ITA",
+   "name": "Italy",
+   "officialName": "Italian Republic",
+   "altNames": [
+    "Italian Republic"
+   ],
+   "flagCode": "it",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Rome",
+   "capitalNote": null
+  },
+  "JAM": {
+   "id": "JAM",
+   "iso2": "JM",
+   "iso3": "JAM",
+   "name": "Jamaica",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "jm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Kingston",
+   "capitalNote": null
+  },
+  "JEY": {
+   "id": "JEY",
+   "iso2": "JE",
+   "iso3": "JEY",
+   "name": "Jersey",
+   "officialName": "Bailiwick of Jersey",
+   "altNames": [
+    "Bailiwick of Jersey"
+   ],
+   "flagCode": "je",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Crown Dependency.",
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Saint Helier",
+   "capitalNote": null
+  },
+  "JOR": {
+   "id": "JOR",
+   "iso2": "JO",
+   "iso3": "JOR",
+   "name": "Jordan",
+   "officialName": "Hashemite Kingdom of Jordan",
+   "altNames": [
+    "Hashemite Kingdom of Jordan"
+   ],
+   "flagCode": "jo",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Amman",
+   "capitalNote": null
+  },
+  "JPN": {
+   "id": "JPN",
+   "iso2": "JP",
+   "iso3": "JPN",
+   "name": "Japan",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "jp",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Eastern Asia",
+   "capital": "Tokyo",
+   "capitalNote": null
+  },
+  "KAZ": {
+   "id": "KAZ",
+   "iso2": "KZ",
+   "iso3": "KAZ",
+   "name": "Kazakhstan",
+   "officialName": "Republic of Kazakhstan",
+   "altNames": [
+    "Republic of Kazakhstan"
+   ],
+   "flagCode": "kz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Central Asia",
+   "capital": "Astana",
+   "capitalNote": null
+  },
+  "KEN": {
+   "id": "KEN",
+   "iso2": "KE",
+   "iso3": "KEN",
+   "name": "Kenya",
+   "officialName": "Republic of Kenya",
+   "altNames": [
+    "Republic of Kenya"
+   ],
+   "flagCode": "ke",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Nairobi",
+   "capitalNote": null
+  },
+  "KGZ": {
+   "id": "KGZ",
+   "iso2": "KG",
+   "iso3": "KGZ",
+   "name": "Kyrgyzstan",
+   "officialName": "Kyrgyz Republic",
+   "altNames": [
+    "Kyrgyz Republic"
+   ],
+   "flagCode": "kg",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Central Asia",
+   "capital": "Bishkek",
+   "capitalNote": null
+  },
+  "KHM": {
+   "id": "KHM",
+   "iso2": "KH",
+   "iso3": "KHM",
+   "name": "Cambodia",
+   "officialName": "Kingdom of Cambodia",
+   "altNames": [
+    "Kingdom of Cambodia"
+   ],
+   "flagCode": "kh",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Phnom Penh",
+   "capitalNote": null
+  },
+  "KIR": {
+   "id": "KIR",
+   "iso2": "KI",
+   "iso3": "KIR",
+   "name": "Kiribati",
+   "officialName": "Republic of Kiribati",
+   "altNames": [
+    "Republic of Kiribati"
+   ],
+   "flagCode": "ki",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Micronesia",
+   "capital": "Tarawa",
+   "capitalNote": null
+  },
+  "KNA": {
+   "id": "KNA",
+   "iso2": "KN",
+   "iso3": "KNA",
+   "name": "Saint Kitts and Nevis",
+   "officialName": "Federation of Saint Kitts and Nevis",
+   "altNames": [
+    "Federation of Saint Kitts and Nevis"
+   ],
+   "flagCode": "kn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Basseterre",
+   "capitalNote": null
+  },
+  "KOR": {
+   "id": "KOR",
+   "iso2": "KR",
+   "iso3": "KOR",
+   "name": "South Korea",
+   "officialName": "Republic of Korea",
+   "altNames": [
+    "Republic of Korea"
+   ],
+   "flagCode": "kr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Eastern Asia",
+   "capital": "Seoul",
+   "capitalNote": null
+  },
+  "KOS": {
+   "id": "KOS",
+   "iso2": "XK",
+   "iso3": null,
+   "name": "Kosovo",
+   "officialName": "Republic of Kosovo",
+   "altNames": [
+    "Republic of Kosovo"
+   ],
+   "flagCode": "xk",
+   "sovereignty": "limited-recognition",
+   "parentId": null,
+   "sovereigntyNote": "Declared independence from Serbia in 2008; recognized by part of the international community; not a UN member.",
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Pristina",
+   "capitalNote": null
+  },
+  "KWT": {
+   "id": "KWT",
+   "iso2": "KW",
+   "iso3": "KWT",
+   "name": "Kuwait",
+   "officialName": "State of Kuwait",
+   "altNames": [
+    "State of Kuwait"
+   ],
+   "flagCode": "kw",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Kuwait City",
+   "capitalNote": null
+  },
+  "LAO": {
+   "id": "LAO",
+   "iso2": "LA",
+   "iso3": "LAO",
+   "name": "Laos",
+   "officialName": "Lao People's Democratic Republic",
+   "altNames": [
+    "Lao People's Democratic Republic"
+   ],
+   "flagCode": "la",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Vientiane",
+   "capitalNote": null
+  },
+  "LBN": {
+   "id": "LBN",
+   "iso2": "LB",
+   "iso3": "LBN",
+   "name": "Lebanon",
+   "officialName": "Lebanese Republic",
+   "altNames": [
+    "Lebanese Republic"
+   ],
+   "flagCode": "lb",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Beirut",
+   "capitalNote": null
+  },
+  "LBR": {
+   "id": "LBR",
+   "iso2": "LR",
+   "iso3": "LBR",
+   "name": "Liberia",
+   "officialName": "Republic of Liberia",
+   "altNames": [
+    "Republic of Liberia"
+   ],
+   "flagCode": "lr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Monrovia",
+   "capitalNote": null
+  },
+  "LBY": {
+   "id": "LBY",
+   "iso2": "LY",
+   "iso3": "LBY",
+   "name": "Libya",
+   "officialName": "State of Libya",
+   "altNames": [
+    "State of Libya"
+   ],
+   "flagCode": "ly",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Northern Africa",
+   "capital": "Tripoli",
+   "capitalNote": null
+  },
+  "LCA": {
+   "id": "LCA",
+   "iso2": "LC",
+   "iso3": "LCA",
+   "name": "Saint Lucia",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "lc",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Castries",
+   "capitalNote": null
+  },
+  "LIE": {
+   "id": "LIE",
+   "iso2": "LI",
+   "iso3": "LIE",
+   "name": "Liechtenstein",
+   "officialName": "Principality of Liechtenstein",
+   "altNames": [
+    "Principality of Liechtenstein"
+   ],
+   "flagCode": "li",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Vaduz",
+   "capitalNote": null
+  },
+  "LKA": {
+   "id": "LKA",
+   "iso2": "LK",
+   "iso3": "LKA",
+   "name": "Sri Lanka",
+   "officialName": "Democratic Socialist Republic of Sri Lanka",
+   "altNames": [
+    "Democratic Socialist Republic of Sri Lanka"
+   ],
+   "flagCode": "lk",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "Sri Jayawardenepura Kotte (legislative); Colombo (executive)",
+   "capitalNote": null
+  },
+  "LSO": {
+   "id": "LSO",
+   "iso2": "LS",
+   "iso3": "LSO",
+   "name": "Lesotho",
+   "officialName": "Kingdom of Lesotho",
+   "altNames": [
+    "Kingdom of Lesotho"
+   ],
+   "flagCode": "ls",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Southern Africa",
+   "capital": "Maseru",
+   "capitalNote": null
+  },
+  "LTU": {
+   "id": "LTU",
+   "iso2": "LT",
+   "iso3": "LTU",
+   "name": "Lithuania",
+   "officialName": "Republic of Lithuania",
+   "altNames": [
+    "Republic of Lithuania"
+   ],
+   "flagCode": "lt",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Vilnius",
+   "capitalNote": null
+  },
+  "LUX": {
+   "id": "LUX",
+   "iso2": "LU",
+   "iso3": "LUX",
+   "name": "Luxembourg",
+   "officialName": "Grand Duchy of Luxembourg",
+   "altNames": [
+    "Grand Duchy of Luxembourg"
+   ],
+   "flagCode": "lu",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Luxembourg",
+   "capitalNote": null
+  },
+  "LVA": {
+   "id": "LVA",
+   "iso2": "LV",
+   "iso3": "LVA",
+   "name": "Latvia",
+   "officialName": "Republic of Latvia",
+   "altNames": [
+    "Republic of Latvia"
+   ],
+   "flagCode": "lv",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Riga",
+   "capitalNote": null
+  },
+  "MAC": {
+   "id": "MAC",
+   "iso2": "MO",
+   "iso3": "MAC",
+   "name": "Macau",
+   "officialName": "Macau Special Administrative Region",
+   "altNames": [
+    "Macau Special Administrative Region"
+   ],
+   "flagCode": "mo",
+   "sovereignty": "special-administrative-region",
+   "parentId": "CHN",
+   "sovereigntyNote": "Special Administrative Region of the People's Republic of China.",
+   "continent": "Asia",
+   "subregion": "Eastern Asia",
+   "capital": null,
+   "capitalNote": null
+  },
+  "MAF": {
+   "id": "MAF",
+   "iso2": "MF",
+   "iso3": "MAF",
+   "name": "Saint Martin",
+   "officialName": "Overseas Collectivity of Saint Martin",
+   "altNames": [
+    "Overseas Collectivity of Saint Martin"
+   ],
+   "flagCode": "mf",
+   "sovereignty": "dependent-territory",
+   "parentId": "FRA",
+   "sovereigntyNote": "French overseas collectivity.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Marigot",
+   "capitalNote": null
+  },
+  "MAR": {
+   "id": "MAR",
+   "iso2": "MA",
+   "iso3": "MAR",
+   "name": "Morocco",
+   "officialName": "Kingdom of Morocco",
+   "altNames": [
+    "Kingdom of Morocco"
+   ],
+   "flagCode": "ma",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Northern Africa",
+   "capital": "Rabat",
+   "capitalNote": null
+  },
+  "MCO": {
+   "id": "MCO",
+   "iso2": "MC",
+   "iso3": "MCO",
+   "name": "Monaco",
+   "officialName": "Principality of Monaco",
+   "altNames": [
+    "Principality of Monaco"
+   ],
+   "flagCode": "mc",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Monaco",
+   "capitalNote": null
+  },
+  "MDA": {
+   "id": "MDA",
+   "iso2": "MD",
+   "iso3": "MDA",
+   "name": "Moldova",
+   "officialName": "Republic of Moldova",
+   "altNames": [
+    "Republic of Moldova"
+   ],
+   "flagCode": "md",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Chisinau",
+   "capitalNote": null
+  },
+  "MDG": {
+   "id": "MDG",
+   "iso2": "MG",
+   "iso3": "MDG",
+   "name": "Madagascar",
+   "officialName": "Republic of Madagascar",
+   "altNames": [
+    "Republic of Madagascar"
+   ],
+   "flagCode": "mg",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Antananarivo",
+   "capitalNote": null
+  },
+  "MDV": {
+   "id": "MDV",
+   "iso2": "MV",
+   "iso3": "MDV",
+   "name": "Maldives",
+   "officialName": "Republic of Maldives",
+   "altNames": [
+    "Republic of Maldives"
+   ],
+   "flagCode": "mv",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "Malé",
+   "capitalNote": null
+  },
+  "MEX": {
+   "id": "MEX",
+   "iso2": "MX",
+   "iso3": "MEX",
+   "name": "Mexico",
+   "officialName": "United Mexican States",
+   "altNames": [
+    "United Mexican States"
+   ],
+   "flagCode": "mx",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Central America",
+   "capital": "Mexico City",
+   "capitalNote": null
+  },
+  "MHL": {
+   "id": "MHL",
+   "iso2": "MH",
+   "iso3": "MHL",
+   "name": "Marshall Islands",
+   "officialName": "Republic of the Marshall Islands",
+   "altNames": [
+    "Republic of the Marshall Islands"
+   ],
+   "flagCode": "mh",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Micronesia",
+   "capital": "Majuro",
+   "capitalNote": null
+  },
+  "MKD": {
+   "id": "MKD",
+   "iso2": "MK",
+   "iso3": "MKD",
+   "name": "North Macedonia",
+   "officialName": "Republic of North Macedonia",
+   "altNames": [
+    "Republic of North Macedonia"
+   ],
+   "flagCode": "mk",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Skopje",
+   "capitalNote": null
+  },
+  "MLI": {
+   "id": "MLI",
+   "iso2": "ML",
+   "iso3": "MLI",
+   "name": "Mali",
+   "officialName": "Republic of Mali",
+   "altNames": [
+    "Republic of Mali"
+   ],
+   "flagCode": "ml",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Bamako",
+   "capitalNote": null
+  },
+  "MLT": {
+   "id": "MLT",
+   "iso2": "MT",
+   "iso3": "MLT",
+   "name": "Malta",
+   "officialName": "Republic of Malta",
+   "altNames": [
+    "Republic of Malta"
+   ],
+   "flagCode": "mt",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Valletta",
+   "capitalNote": null
+  },
+  "MMR": {
+   "id": "MMR",
+   "iso2": "MM",
+   "iso3": "MMR",
+   "name": "Myanmar",
+   "officialName": "Union of Burma",
+   "altNames": [
+    "Burma",
+    "Union of Burma"
+   ],
+   "flagCode": "mm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Naypyidaw",
+   "capitalNote": null
+  },
+  "MNE": {
+   "id": "MNE",
+   "iso2": "ME",
+   "iso3": "MNE",
+   "name": "Montenegro",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "me",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Podgorica",
+   "capitalNote": null
+  },
+  "MNG": {
+   "id": "MNG",
+   "iso2": "MN",
+   "iso3": "MNG",
+   "name": "Mongolia",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "mn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Eastern Asia",
+   "capital": "Ulaanbaatar",
+   "capitalNote": null
+  },
+  "MNP": {
+   "id": "MNP",
+   "iso2": "MP",
+   "iso3": "MNP",
+   "name": "Northern Mariana Islands",
+   "officialName": "Commonwealth of the Northern Mariana Islands",
+   "altNames": [
+    "Commonwealth of the Northern Mariana Islands"
+   ],
+   "flagCode": "mp",
+   "sovereignty": "dependent-territory",
+   "parentId": "USA",
+   "sovereigntyNote": "Commonwealth in political union with the United States.",
+   "continent": "Oceania",
+   "subregion": "Micronesia",
+   "capital": "Saipan",
+   "capitalNote": null
+  },
+  "MOZ": {
+   "id": "MOZ",
+   "iso2": "MZ",
+   "iso3": "MOZ",
+   "name": "Mozambique",
+   "officialName": "Republic of Mozambique",
+   "altNames": [
+    "Republic of Mozambique"
+   ],
+   "flagCode": "mz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Maputo",
+   "capitalNote": null
+  },
+  "MRT": {
+   "id": "MRT",
+   "iso2": "MR",
+   "iso3": "MRT",
+   "name": "Mauritania",
+   "officialName": "Islamic Republic of Mauritania",
+   "altNames": [
+    "Islamic Republic of Mauritania"
+   ],
+   "flagCode": "mr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Nouakchott",
+   "capitalNote": null
+  },
+  "MSR": {
+   "id": "MSR",
+   "iso2": "MS",
+   "iso3": "MSR",
+   "name": "Montserrat",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ms",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Plymouth",
+   "capitalNote": null
+  },
+  "MUS": {
+   "id": "MUS",
+   "iso2": "MU",
+   "iso3": "MUS",
+   "name": "Mauritius",
+   "officialName": "Republic of Mauritius",
+   "altNames": [
+    "Republic of Mauritius"
+   ],
+   "flagCode": "mu",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Port Louis",
+   "capitalNote": null
+  },
+  "MWI": {
+   "id": "MWI",
+   "iso2": "MW",
+   "iso3": "MWI",
+   "name": "Malawi",
+   "officialName": "Republic of Malawi",
+   "altNames": [
+    "Republic of Malawi"
+   ],
+   "flagCode": "mw",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Lilongwe",
+   "capitalNote": null
+  },
+  "MYS": {
+   "id": "MYS",
+   "iso2": "MY",
+   "iso3": "MYS",
+   "name": "Malaysia",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "my",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Kuala Lumpur (seat of government: Putrajaya)",
+   "capitalNote": null
+  },
+  "NAM": {
+   "id": "NAM",
+   "iso2": "NA",
+   "iso3": "NAM",
+   "name": "Namibia",
+   "officialName": "Republic of Namibia",
+   "altNames": [
+    "Republic of Namibia"
+   ],
+   "flagCode": "na",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Southern Africa",
+   "capital": "Windhoek",
+   "capitalNote": null
+  },
+  "NCL": {
+   "id": "NCL",
+   "iso2": "NC",
+   "iso3": "NCL",
+   "name": "New Caledonia",
+   "officialName": "Territory of New Caledonia and Dependencies",
+   "altNames": [
+    "Territory of New Caledonia and Dependencies"
+   ],
+   "flagCode": "nc",
+   "sovereignty": "dependent-territory",
+   "parentId": "FRA",
+   "sovereigntyNote": "French special collectivity (sui generis).",
+   "continent": "Oceania",
+   "subregion": "Melanesia",
+   "capital": "Noumea",
+   "capitalNote": null
+  },
+  "NER": {
+   "id": "NER",
+   "iso2": "NE",
+   "iso3": "NER",
+   "name": "Niger",
+   "officialName": "Republic of Niger",
+   "altNames": [
+    "Republic of Niger"
+   ],
+   "flagCode": "ne",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Niamey",
+   "capitalNote": null
+  },
+  "NFK": {
+   "id": "NFK",
+   "iso2": "NF",
+   "iso3": "NFK",
+   "name": "Norfolk Island",
+   "officialName": "Territory of Norfolk Island",
+   "altNames": [
+    "Territory of Norfolk Island"
+   ],
+   "flagCode": "nf",
+   "sovereignty": "dependent-territory",
+   "parentId": "AUS",
+   "sovereigntyNote": "External territory of Australia.",
+   "continent": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "capital": "Kingston",
+   "capitalNote": null
+  },
+  "NGA": {
+   "id": "NGA",
+   "iso2": "NG",
+   "iso3": "NGA",
+   "name": "Nigeria",
+   "officialName": "Federal Republic of Nigeria",
+   "altNames": [
+    "Federal Republic of Nigeria"
+   ],
+   "flagCode": "ng",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Abuja",
+   "capitalNote": null
+  },
+  "NIC": {
+   "id": "NIC",
+   "iso2": "NI",
+   "iso3": "NIC",
+   "name": "Nicaragua",
+   "officialName": "Republic of Nicaragua",
+   "altNames": [
+    "Republic of Nicaragua"
+   ],
+   "flagCode": "ni",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Central America",
+   "capital": "Managua",
+   "capitalNote": null
+  },
+  "NIU": {
+   "id": "NIU",
+   "iso2": "NU",
+   "iso3": "NIU",
+   "name": "Niue",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "nu",
+   "sovereignty": "other-non-sovereign",
+   "parentId": "NZL",
+   "sovereigntyNote": "Self-governing state in free association with New Zealand; not a UN member.",
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Alofi",
+   "capitalNote": null
+  },
+  "NLD": {
+   "id": "NLD",
+   "iso2": "NL",
+   "iso3": "NLD",
+   "name": "Netherlands",
+   "officialName": "Kingdom of the Netherlands",
+   "altNames": [
+    "Kingdom of the Netherlands"
+   ],
+   "flagCode": "nl",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Western Europe",
+   "capital": "Amsterdam (seat of government: The Hague)",
+   "capitalNote": null
+  },
+  "NOR": {
+   "id": "NOR",
+   "iso2": "NO",
+   "iso3": "NOR",
+   "name": "Norway",
+   "officialName": "Kingdom of Norway",
+   "altNames": [
+    "Kingdom of Norway"
+   ],
+   "flagCode": "no",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Oslo",
+   "capitalNote": null
+  },
+  "NPL": {
+   "id": "NPL",
+   "iso2": "NP",
+   "iso3": "NPL",
+   "name": "Nepal",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "np",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "Kathmandu",
+   "capitalNote": null
+  },
+  "NRU": {
+   "id": "NRU",
+   "iso2": "NR",
+   "iso3": "NRU",
+   "name": "Nauru",
+   "officialName": "Republic of Nauru",
+   "altNames": [
+    "Republic of Nauru"
+   ],
+   "flagCode": "nr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Micronesia",
+   "capital": null,
+   "capitalNote": "No official capital; government offices are in Yaren."
+  },
+  "NZL": {
+   "id": "NZL",
+   "iso2": "NZ",
+   "iso3": "NZL",
+   "name": "New Zealand",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "nz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "capital": "Wellington",
+   "capitalNote": null
+  },
+  "OMN": {
+   "id": "OMN",
+   "iso2": "OM",
+   "iso3": "OMN",
+   "name": "Oman",
+   "officialName": "Sultanate of Oman",
+   "altNames": [
+    "Sultanate of Oman"
+   ],
+   "flagCode": "om",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Muscat",
+   "capitalNote": null
+  },
+  "PAK": {
+   "id": "PAK",
+   "iso2": "PK",
+   "iso3": "PAK",
+   "name": "Pakistan",
+   "officialName": "Islamic Republic of Pakistan",
+   "altNames": [
+    "Islamic Republic of Pakistan"
+   ],
+   "flagCode": "pk",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Southern Asia",
+   "capital": "Islamabad",
+   "capitalNote": null
+  },
+  "PAN": {
+   "id": "PAN",
+   "iso2": "PA",
+   "iso3": "PAN",
+   "name": "Panama",
+   "officialName": "Republic of Panama",
+   "altNames": [
+    "Republic of Panama"
+   ],
+   "flagCode": "pa",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Central America",
+   "capital": "Panama City",
+   "capitalNote": null
+  },
+  "PCN": {
+   "id": "PCN",
+   "iso2": "PN",
+   "iso3": "PCN",
+   "name": "Pitcairn Islands",
+   "officialName": "Pitcairn, Henderson, Ducie, and Oeno Islands",
+   "altNames": [
+    "Pitcairn, Henderson, Ducie, and Oeno Islands"
+   ],
+   "flagCode": "pn",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory.",
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Adamstown",
+   "capitalNote": null
+  },
+  "PER": {
+   "id": "PER",
+   "iso2": "PE",
+   "iso3": "PER",
+   "name": "Peru",
+   "officialName": "Republic of Peru",
+   "altNames": [
+    "Republic of Peru"
+   ],
+   "flagCode": "pe",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Lima",
+   "capitalNote": null
+  },
+  "PHL": {
+   "id": "PHL",
+   "iso2": "PH",
+   "iso3": "PHL",
+   "name": "Philippines",
+   "officialName": "Republic of the Philippines",
+   "altNames": [
+    "Republic of the Philippines"
+   ],
+   "flagCode": "ph",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Manila",
+   "capitalNote": null
+  },
+  "PLW": {
+   "id": "PLW",
+   "iso2": "PW",
+   "iso3": "PLW",
+   "name": "Palau",
+   "officialName": "Republic of Palau",
+   "altNames": [
+    "Republic of Palau"
+   ],
+   "flagCode": "pw",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Micronesia",
+   "capital": "Ngerulmud",
+   "capitalNote": null
+  },
+  "PNG": {
+   "id": "PNG",
+   "iso2": "PG",
+   "iso3": "PNG",
+   "name": "Papua New Guinea",
+   "officialName": "Independent State of Papua New Guinea",
+   "altNames": [
+    "Independent State of Papua New Guinea"
+   ],
+   "flagCode": "pg",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Melanesia",
+   "capital": "Port Moresby",
+   "capitalNote": null
+  },
+  "POL": {
+   "id": "POL",
+   "iso2": "PL",
+   "iso3": "POL",
+   "name": "Poland",
+   "officialName": "Republic of Poland",
+   "altNames": [
+    "Republic of Poland"
+   ],
+   "flagCode": "pl",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Warsaw",
+   "capitalNote": null
+  },
+  "PRI": {
+   "id": "PRI",
+   "iso2": "PR",
+   "iso3": "PRI",
+   "name": "Puerto Rico",
+   "officialName": "Commonwealth of Puerto Rico",
+   "altNames": [
+    "Commonwealth of Puerto Rico"
+   ],
+   "flagCode": "pr",
+   "sovereignty": "dependent-territory",
+   "parentId": "USA",
+   "sovereigntyNote": "Unincorporated territory (commonwealth) of the United States.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "San Juan",
+   "capitalNote": null
+  },
+  "PRK": {
+   "id": "PRK",
+   "iso2": "KP",
+   "iso3": "PRK",
+   "name": "North Korea",
+   "officialName": "Democratic People's Republic of Korea",
+   "altNames": [
+    "Democratic People's Republic of Korea"
+   ],
+   "flagCode": "kp",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Eastern Asia",
+   "capital": "Pyongyang",
+   "capitalNote": null
+  },
+  "PRT": {
+   "id": "PRT",
+   "iso2": "PT",
+   "iso3": "PRT",
+   "name": "Portugal",
+   "officialName": "Portuguese Republic",
+   "altNames": [
+    "Portuguese Republic"
+   ],
+   "flagCode": "pt",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Lisbon",
+   "capitalNote": null
+  },
+  "PRY": {
+   "id": "PRY",
+   "iso2": "PY",
+   "iso3": "PRY",
+   "name": "Paraguay",
+   "officialName": "Republic of Paraguay",
+   "altNames": [
+    "Republic of Paraguay"
+   ],
+   "flagCode": "py",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Asunción",
+   "capitalNote": null
+  },
+  "PSX": {
+   "id": "PSX",
+   "iso2": "PS",
+   "iso3": "PSE",
+   "name": "Palestine",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ps",
+   "sovereignty": "limited-recognition",
+   "parentId": null,
+   "sovereigntyNote": "State of Palestine: UN non-member observer state, recognized by a majority of UN members.",
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": null,
+   "capitalNote": null
+  },
+  "PYF": {
+   "id": "PYF",
+   "iso2": "PF",
+   "iso3": "PYF",
+   "name": "French Polynesia",
+   "officialName": "Overseas Lands of French Polynesia",
+   "altNames": [
+    "Overseas Lands of French Polynesia"
+   ],
+   "flagCode": "pf",
+   "sovereignty": "dependent-territory",
+   "parentId": "FRA",
+   "sovereigntyNote": "French overseas collectivity.",
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Papeete",
+   "capitalNote": null
+  },
+  "QAT": {
+   "id": "QAT",
+   "iso2": "QA",
+   "iso3": "QAT",
+   "name": "Qatar",
+   "officialName": "State of Qatar",
+   "altNames": [
+    "State of Qatar"
+   ],
+   "flagCode": "qa",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Doha",
+   "capitalNote": null
+  },
+  "ROU": {
+   "id": "ROU",
+   "iso2": "RO",
+   "iso3": "ROU",
+   "name": "Romania",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ro",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Bucharest",
+   "capitalNote": null
+  },
+  "RUS": {
+   "id": "RUS",
+   "iso2": "RU",
+   "iso3": "RUS",
+   "name": "Russia",
+   "officialName": "Russian Federation",
+   "altNames": [
+    "Russian Federation"
+   ],
+   "flagCode": "ru",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Moscow",
+   "capitalNote": null
+  },
+  "RWA": {
+   "id": "RWA",
+   "iso2": "RW",
+   "iso3": "RWA",
+   "name": "Rwanda",
+   "officialName": "Republic of Rwanda",
+   "altNames": [
+    "Republic of Rwanda"
+   ],
+   "flagCode": "rw",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Kigali",
+   "capitalNote": null
+  },
+  "SAH": {
+   "id": "SAH",
+   "iso2": "EH",
+   "iso3": "ESH",
+   "name": "Western Sahara",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": null,
+   "sovereignty": "other-non-sovereign",
+   "parentId": null,
+   "sovereigntyNote": "Non-self-governing territory (UN list); sovereignty disputed between Morocco and the Sahrawi Arab Democratic Republic.",
+   "continent": "Africa",
+   "subregion": "Northern Africa",
+   "capital": null,
+   "capitalNote": null
+  },
+  "SAU": {
+   "id": "SAU",
+   "iso2": "SA",
+   "iso3": "SAU",
+   "name": "Saudi Arabia",
+   "officialName": "Kingdom of Saudi Arabia",
+   "altNames": [
+    "Kingdom of Saudi Arabia"
+   ],
+   "flagCode": "sa",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Riyadh",
+   "capitalNote": null
+  },
+  "SDN": {
+   "id": "SDN",
+   "iso2": "SD",
+   "iso3": "SDN",
+   "name": "Sudan",
+   "officialName": "Republic of the Sudan",
+   "altNames": [
+    "Republic of the Sudan"
+   ],
+   "flagCode": "sd",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Northern Africa",
+   "capital": "Khartoum",
+   "capitalNote": null
+  },
+  "SDS": {
+   "id": "SDS",
+   "iso2": "SS",
+   "iso3": "SSD",
+   "name": "South Sudan",
+   "officialName": "Republic of South Sudan",
+   "altNames": [
+    "Republic of South Sudan"
+   ],
+   "flagCode": "ss",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Juba",
+   "capitalNote": null
+  },
+  "SEN": {
+   "id": "SEN",
+   "iso2": "SN",
+   "iso3": "SEN",
+   "name": "Senegal",
+   "officialName": "Republic of Senegal",
+   "altNames": [
+    "Republic of Senegal"
+   ],
+   "flagCode": "sn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Dakar",
+   "capitalNote": null
+  },
+  "SGP": {
+   "id": "SGP",
+   "iso2": "SG",
+   "iso3": "SGP",
+   "name": "Singapore",
+   "officialName": "Republic of Singapore",
+   "altNames": [
+    "Republic of Singapore"
+   ],
+   "flagCode": "sg",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Singapore",
+   "capitalNote": null
+  },
+  "SGS": {
+   "id": "SGS",
+   "iso2": "GS",
+   "iso3": "SGS",
+   "name": "South Georgia and the South Sandwich Islands",
+   "officialName": "South Georgia and the South Sandwich Islands",
+   "altNames": [
+    "South Georgia and South Sandwich Islands"
+   ],
+   "flagCode": "gs",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory; sovereignty claimed by Argentina.",
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": null,
+   "capitalNote": null
+  },
+  "SHN": {
+   "id": "SHN",
+   "iso2": "SH",
+   "iso3": "SHN",
+   "name": "Saint Helena",
+   "officialName": "Saint Helena, Ascension, and Tristan da Cunha",
+   "altNames": [
+    "Saint Helena, Ascension, and Tristan da Cunha"
+   ],
+   "flagCode": "sh",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory.",
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Jamestown",
+   "capitalNote": null
+  },
+  "SLB": {
+   "id": "SLB",
+   "iso2": "SB",
+   "iso3": "SLB",
+   "name": "Solomon Islands",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "sb",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Melanesia",
+   "capital": "Honiara",
+   "capitalNote": null
+  },
+  "SLE": {
+   "id": "SLE",
+   "iso2": "SL",
+   "iso3": "SLE",
+   "name": "Sierra Leone",
+   "officialName": "Republic of Sierra Leone",
+   "altNames": [
+    "Republic of Sierra Leone"
+   ],
+   "flagCode": "sl",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Freetown",
+   "capitalNote": null
+  },
+  "SLV": {
+   "id": "SLV",
+   "iso2": "SV",
+   "iso3": "SLV",
+   "name": "El Salvador",
+   "officialName": "Republic of El Salvador",
+   "altNames": [
+    "Republic of El Salvador"
+   ],
+   "flagCode": "sv",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Central America",
+   "capital": "San Salvador",
+   "capitalNote": null
+  },
+  "SMR": {
+   "id": "SMR",
+   "iso2": "SM",
+   "iso3": "SMR",
+   "name": "San Marino",
+   "officialName": "Republic of San Marino",
+   "altNames": [
+    "Republic of San Marino"
+   ],
+   "flagCode": "sm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "San Marino",
+   "capitalNote": null
+  },
+  "SOL": {
+   "id": "SOL",
+   "iso2": null,
+   "iso3": null,
+   "name": "Somaliland",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": null,
+   "sovereignty": "other-non-sovereign",
+   "parentId": "SOM",
+   "sovereigntyNote": "Self-declared state, not internationally recognized; internationally regarded as part of Somalia.",
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": null,
+   "capitalNote": null
+  },
+  "SOM": {
+   "id": "SOM",
+   "iso2": "SO",
+   "iso3": "SOM",
+   "name": "Somalia",
+   "officialName": "Federal Republic of Somalia",
+   "altNames": [
+    "Federal Republic of Somalia"
+   ],
+   "flagCode": "so",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Mogadishu",
+   "capitalNote": null
+  },
+  "SPM": {
+   "id": "SPM",
+   "iso2": "PM",
+   "iso3": "SPM",
+   "name": "Saint Pierre and Miquelon",
+   "officialName": "Territorial Collectivity of Saint Pierre and Miquelon",
+   "altNames": [
+    "Territorial Collectivity of Saint Pierre and Miquelon"
+   ],
+   "flagCode": "pm",
+   "sovereignty": "dependent-territory",
+   "parentId": "FRA",
+   "sovereigntyNote": "French overseas collectivity.",
+   "continent": "North America",
+   "subregion": "Northern America",
+   "capital": "Saint-Pierre",
+   "capitalNote": null
+  },
+  "SRB": {
+   "id": "SRB",
+   "iso2": "RS",
+   "iso3": "SRB",
+   "name": "Serbia",
+   "officialName": "Republic of Serbia",
+   "altNames": [
+    "Republic of Serbia"
+   ],
+   "flagCode": "rs",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Belgrade",
+   "capitalNote": null
+  },
+  "STP": {
+   "id": "STP",
+   "iso2": "ST",
+   "iso3": "STP",
+   "name": "São Tomé and Príncipe",
+   "officialName": "Democratic Republic of Sao Tome and Principe",
+   "altNames": [
+    "Democratic Republic of Sao Tome and Principe",
+    "Sao Tome and Principe"
+   ],
+   "flagCode": "st",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "Sao Tome",
+   "capitalNote": null
+  },
+  "SUR": {
+   "id": "SUR",
+   "iso2": "SR",
+   "iso3": "SUR",
+   "name": "Suriname",
+   "officialName": "Republic of Suriname",
+   "altNames": [
+    "Republic of Suriname"
+   ],
+   "flagCode": "sr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Paramaribo",
+   "capitalNote": null
+  },
+  "SVK": {
+   "id": "SVK",
+   "iso2": "SK",
+   "iso3": "SVK",
+   "name": "Slovakia",
+   "officialName": "Slovak Republic",
+   "altNames": [
+    "Slovak Republic"
+   ],
+   "flagCode": "sk",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Bratislava",
+   "capitalNote": null
+  },
+  "SVN": {
+   "id": "SVN",
+   "iso2": "SI",
+   "iso3": "SVN",
+   "name": "Slovenia",
+   "officialName": "Republic of Slovenia",
+   "altNames": [
+    "Republic of Slovenia"
+   ],
+   "flagCode": "si",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Ljubljana",
+   "capitalNote": null
+  },
+  "SWE": {
+   "id": "SWE",
+   "iso2": "SE",
+   "iso3": "SWE",
+   "name": "Sweden",
+   "officialName": "Kingdom of Sweden",
+   "altNames": [
+    "Kingdom of Sweden"
+   ],
+   "flagCode": "se",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Northern Europe",
+   "capital": "Stockholm",
+   "capitalNote": null
+  },
+  "SWZ": {
+   "id": "SWZ",
+   "iso2": "SZ",
+   "iso3": "SWZ",
+   "name": "Eswatini",
+   "officialName": "Kingdom of Eswatini",
+   "altNames": [
+    "Kingdom of Eswatini"
+   ],
+   "flagCode": "sz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Southern Africa",
+   "capital": "Mbabane (administrative); Lobamba (legislative)",
+   "capitalNote": null
+  },
+  "SXM": {
+   "id": "SXM",
+   "iso2": "SX",
+   "iso3": "SXM",
+   "name": "Sint Maarten",
+   "officialName": "Country of Sint Maarten",
+   "altNames": [
+    "Country of Sint Maarten"
+   ],
+   "flagCode": "sx",
+   "sovereignty": "dependent-territory",
+   "parentId": "NLD",
+   "sovereigntyNote": "Constituent country of the Kingdom of the Netherlands.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Philipsburg",
+   "capitalNote": null
+  },
+  "SYC": {
+   "id": "SYC",
+   "iso2": "SC",
+   "iso3": "SYC",
+   "name": "Seychelles",
+   "officialName": "Republic of Seychelles",
+   "altNames": [
+    "Republic of Seychelles"
+   ],
+   "flagCode": "sc",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Victoria",
+   "capitalNote": null
+  },
+  "SYR": {
+   "id": "SYR",
+   "iso2": "SY",
+   "iso3": "SYR",
+   "name": "Syria",
+   "officialName": "Syrian Arab Republic",
+   "altNames": [
+    "Syrian Arab Republic"
+   ],
+   "flagCode": "sy",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Damascus",
+   "capitalNote": null
+  },
+  "TCA": {
+   "id": "TCA",
+   "iso2": "TC",
+   "iso3": "TCA",
+   "name": "Turks and Caicos Islands",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "tc",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Grand Turk",
+   "capitalNote": null
+  },
+  "TCD": {
+   "id": "TCD",
+   "iso2": "TD",
+   "iso3": "TCD",
+   "name": "Chad",
+   "officialName": "Republic of Chad",
+   "altNames": [
+    "Republic of Chad"
+   ],
+   "flagCode": "td",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Middle Africa",
+   "capital": "N'Djamena",
+   "capitalNote": null
+  },
+  "TGO": {
+   "id": "TGO",
+   "iso2": "TG",
+   "iso3": "TGO",
+   "name": "Togo",
+   "officialName": "Togolese Republic",
+   "altNames": [
+    "Togolese Republic"
+   ],
+   "flagCode": "tg",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Western Africa",
+   "capital": "Lome",
+   "capitalNote": null
+  },
+  "THA": {
+   "id": "THA",
+   "iso2": "TH",
+   "iso3": "THA",
+   "name": "Thailand",
+   "officialName": "Kingdom of Thailand",
+   "altNames": [
+    "Kingdom of Thailand"
+   ],
+   "flagCode": "th",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Bangkok",
+   "capitalNote": null
+  },
+  "TJK": {
+   "id": "TJK",
+   "iso2": "TJ",
+   "iso3": "TJK",
+   "name": "Tajikistan",
+   "officialName": "Republic of Tajikistan",
+   "altNames": [
+    "Republic of Tajikistan"
+   ],
+   "flagCode": "tj",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Central Asia",
+   "capital": "Dushanbe",
+   "capitalNote": null
+  },
+  "TKM": {
+   "id": "TKM",
+   "iso2": "TM",
+   "iso3": "TKM",
+   "name": "Turkmenistan",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "tm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Central Asia",
+   "capital": "Ashgabat",
+   "capitalNote": null
+  },
+  "TLS": {
+   "id": "TLS",
+   "iso2": "TL",
+   "iso3": "TLS",
+   "name": "Timor-Leste",
+   "officialName": "Democratic Republic of Timor-Leste",
+   "altNames": [
+    "Democratic Republic of Timor-Leste",
+    "East Timor"
+   ],
+   "flagCode": "tl",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Dili",
+   "capitalNote": null
+  },
+  "TON": {
+   "id": "TON",
+   "iso2": "TO",
+   "iso3": "TON",
+   "name": "Tonga",
+   "officialName": "Kingdom of Tonga",
+   "altNames": [
+    "Kingdom of Tonga"
+   ],
+   "flagCode": "to",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Nuku'alofa",
+   "capitalNote": null
+  },
+  "TTO": {
+   "id": "TTO",
+   "iso2": "TT",
+   "iso3": "TTO",
+   "name": "Trinidad and Tobago",
+   "officialName": "Republic of Trinidad and Tobago",
+   "altNames": [
+    "Republic of Trinidad and Tobago"
+   ],
+   "flagCode": "tt",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Port of Spain",
+   "capitalNote": null
+  },
+  "TUN": {
+   "id": "TUN",
+   "iso2": "TN",
+   "iso3": "TUN",
+   "name": "Tunisia",
+   "officialName": "Republic of Tunisia",
+   "altNames": [
+    "Republic of Tunisia"
+   ],
+   "flagCode": "tn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Northern Africa",
+   "capital": "Tunis",
+   "capitalNote": null
+  },
+  "TUR": {
+   "id": "TUR",
+   "iso2": "TR",
+   "iso3": "TUR",
+   "name": "Türkiye",
+   "officialName": "Republic of Turkey",
+   "altNames": [
+    "Republic of Turkey",
+    "Turkey"
+   ],
+   "flagCode": "tr",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Ankara",
+   "capitalNote": null
+  },
+  "TUV": {
+   "id": "TUV",
+   "iso2": "TV",
+   "iso3": "TUV",
+   "name": "Tuvalu",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "tv",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Funafuti",
+   "capitalNote": null
+  },
+  "TWN": {
+   "id": "TWN",
+   "iso2": "TW",
+   "iso3": "TWN",
+   "name": "Taiwan",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "tw",
+   "sovereignty": "limited-recognition",
+   "parentId": null,
+   "sovereigntyNote": "Governed by the Republic of China; claimed by the People's Republic of China; recognized by few states; not a UN member.",
+   "continent": "Asia",
+   "subregion": "Eastern Asia",
+   "capital": "Taipei",
+   "capitalNote": null
+  },
+  "TZA": {
+   "id": "TZA",
+   "iso2": "TZ",
+   "iso3": "TZA",
+   "name": "Tanzania",
+   "officialName": "United Republic of Tanzania",
+   "altNames": [
+    "United Republic of Tanzania"
+   ],
+   "flagCode": "tz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Dodoma",
+   "capitalNote": null
+  },
+  "UGA": {
+   "id": "UGA",
+   "iso2": "UG",
+   "iso3": "UGA",
+   "name": "Uganda",
+   "officialName": "Republic of Uganda",
+   "altNames": [
+    "Republic of Uganda"
+   ],
+   "flagCode": "ug",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Kampala",
+   "capitalNote": null
+  },
+  "UKR": {
+   "id": "UKR",
+   "iso2": "UA",
+   "iso3": "UKR",
+   "name": "Ukraine",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "ua",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Eastern Europe",
+   "capital": "Kyiv",
+   "capitalNote": null
+  },
+  "URY": {
+   "id": "URY",
+   "iso2": "UY",
+   "iso3": "URY",
+   "name": "Uruguay",
+   "officialName": "Oriental Republic of Uruguay",
+   "altNames": [
+    "Oriental Republic of Uruguay"
+   ],
+   "flagCode": "uy",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Montevideo",
+   "capitalNote": null
+  },
+  "USA": {
+   "id": "USA",
+   "iso2": "US",
+   "iso3": "USA",
+   "name": "United States",
+   "officialName": "United States of America",
+   "altNames": [
+    "United States of America"
+   ],
+   "flagCode": "us",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Northern America",
+   "capital": "Washington, D.C.",
+   "capitalNote": null
+  },
+  "UZB": {
+   "id": "UZB",
+   "iso2": "UZ",
+   "iso3": "UZB",
+   "name": "Uzbekistan",
+   "officialName": "Republic of Uzbekistan",
+   "altNames": [
+    "Republic of Uzbekistan"
+   ],
+   "flagCode": "uz",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Central Asia",
+   "capital": "Tashkent",
+   "capitalNote": null
+  },
+  "VAT": {
+   "id": "VAT",
+   "iso2": "VA",
+   "iso3": "VAT",
+   "name": "Vatican City",
+   "officialName": "The Holy See (Vatican City State)",
+   "altNames": [
+    "Holy See (Vatican City)",
+    "The Holy See (Vatican City State)"
+   ],
+   "flagCode": "va",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Europe",
+   "subregion": "Southern Europe",
+   "capital": "Vatican City",
+   "capitalNote": null
+  },
+  "VCT": {
+   "id": "VCT",
+   "iso2": "VC",
+   "iso3": "VCT",
+   "name": "Saint Vincent and the Grenadines",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "vc",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Kingstown",
+   "capitalNote": null
+  },
+  "VEN": {
+   "id": "VEN",
+   "iso2": "VE",
+   "iso3": "VEN",
+   "name": "Venezuela",
+   "officialName": "Bolivarian Republic of Venezuela",
+   "altNames": [
+    "Bolivarian Republic of Venezuela"
+   ],
+   "flagCode": "ve",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "South America",
+   "subregion": "South America",
+   "capital": "Caracas",
+   "capitalNote": null
+  },
+  "VGB": {
+   "id": "VGB",
+   "iso2": "VG",
+   "iso3": "VGB",
+   "name": "British Virgin Islands",
+   "officialName": null,
+   "altNames": [],
+   "flagCode": "vg",
+   "sovereignty": "dependent-territory",
+   "parentId": "GBR",
+   "sovereigntyNote": "British Overseas Territory.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Road Town",
+   "capitalNote": null
+  },
+  "VIR": {
+   "id": "VIR",
+   "iso2": "VI",
+   "iso3": "VIR",
+   "name": "U.S. Virgin Islands",
+   "officialName": null,
+   "altNames": [
+    "United States Virgin Islands",
+    "Virgin Islands"
+   ],
+   "flagCode": "vi",
+   "sovereignty": "dependent-territory",
+   "parentId": "USA",
+   "sovereigntyNote": "Unincorporated territory of the United States.",
+   "continent": "North America",
+   "subregion": "Caribbean",
+   "capital": "Charlotte Amalie",
+   "capitalNote": null
+  },
+  "VNM": {
+   "id": "VNM",
+   "iso2": "VN",
+   "iso3": "VNM",
+   "name": "Vietnam",
+   "officialName": "Socialist Republic of Vietnam",
+   "altNames": [
+    "Socialist Republic of Vietnam"
+   ],
+   "flagCode": "vn",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "South-eastern Asia",
+   "capital": "Hanoi",
+   "capitalNote": null
+  },
+  "VUT": {
+   "id": "VUT",
+   "iso2": "VU",
+   "iso3": "VUT",
+   "name": "Vanuatu",
+   "officialName": "Republic of Vanuatu",
+   "altNames": [
+    "Republic of Vanuatu"
+   ],
+   "flagCode": "vu",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Melanesia",
+   "capital": "Port-Vila",
+   "capitalNote": null
+  },
+  "WLF": {
+   "id": "WLF",
+   "iso2": "WF",
+   "iso3": "WLF",
+   "name": "Wallis and Futuna",
+   "officialName": "Territory of the Wallis and Futuna Islands",
+   "altNames": [
+    "Territory of the Wallis and Futuna Islands"
+   ],
+   "flagCode": "wf",
+   "sovereignty": "dependent-territory",
+   "parentId": "FRA",
+   "sovereigntyNote": "French overseas collectivity.",
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Mata-Utu",
+   "capitalNote": null
+  },
+  "WSM": {
+   "id": "WSM",
+   "iso2": "WS",
+   "iso3": "WSM",
+   "name": "Samoa",
+   "officialName": "Independent State of Samoa",
+   "altNames": [
+    "Independent State of Samoa"
+   ],
+   "flagCode": "ws",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Oceania",
+   "subregion": "Polynesia",
+   "capital": "Apia",
+   "capitalNote": null
+  },
+  "YEM": {
+   "id": "YEM",
+   "iso2": "YE",
+   "iso3": "YEM",
+   "name": "Yemen",
+   "officialName": "Republic of Yemen",
+   "altNames": [
+    "Republic of Yemen"
+   ],
+   "flagCode": "ye",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Asia",
+   "subregion": "Western Asia",
+   "capital": "Sanaa",
+   "capitalNote": null
+  },
+  "ZAF": {
+   "id": "ZAF",
+   "iso2": "ZA",
+   "iso3": "ZAF",
+   "name": "South Africa",
+   "officialName": "Republic of South Africa",
+   "altNames": [
+    "Republic of South Africa"
+   ],
+   "flagCode": "za",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Southern Africa",
+   "capital": "Pretoria (executive); Cape Town (legislative); Bloemfontein (judicial)",
+   "capitalNote": null
+  },
+  "ZMB": {
+   "id": "ZMB",
+   "iso2": "ZM",
+   "iso3": "ZMB",
+   "name": "Zambia",
+   "officialName": "Republic of Zambia",
+   "altNames": [
+    "Republic of Zambia"
+   ],
+   "flagCode": "zm",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Lusaka",
+   "capitalNote": null
+  },
+  "ZWE": {
+   "id": "ZWE",
+   "iso2": "ZW",
+   "iso3": "ZWE",
+   "name": "Zimbabwe",
+   "officialName": "Republic of Zimbabwe",
+   "altNames": [
+    "Republic of Zimbabwe"
+   ],
+   "flagCode": "zw",
+   "sovereignty": "sovereign",
+   "parentId": null,
+   "sovereigntyNote": null,
+   "continent": "Africa",
+   "subregion": "Eastern Africa",
+   "capital": "Harare",
+   "capitalNote": null
+  }
+ }
+}

@@ -3,8 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 import { Map as MapLibreMap, type MapGeoJSONFeature, type MapMouseEvent } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
+import { getAllEntities } from "@/lib/data/atlasData";
 import { getBoundary } from "@/lib/geo/boundaryIndex";
-import { MAX_ZOOM, MIN_ZOOM, WORLD_BOUNDS, entityFrame, worldViewOptions } from "@/lib/map/camera";
+import { MAX_ZOOM, WORLD_BOUNDS, minZoomFor, entityFrame, worldViewOptions, type MapInsets, type MapSize } from "@/lib/map/camera";
 import { setEntityState } from "@/lib/map/featureState";
 import { configureMapLibre } from "@/lib/map/maplibreSetup";
 import { INTERACTIVE_LAYERS, LAYER_IDS, buildMapStyle } from "@/lib/map/mapStyle";
@@ -12,10 +13,14 @@ import { MapAttribution } from "./MapAttribution";
 import { MapControls } from "./MapControls";
 import { MapStatusOverlay } from "./MapStatusOverlay";
 
-export type MapHover = { id: string; name: string; x: number; y: number };
+export type MapHover = { id: string; x: number; y: number };
 
 type WorldMapProps = {
   selectedId: string | null;
+  /** Entities faded out (outside the active filters or the highlighted archetype). */
+  dimmedIds: ReadonlySet<string>;
+  /** Width covered by floating panels, so the camera frames entities in the visible part. */
+  insets: MapInsets;
   onSelect: (id: string | null) => void;
   onHover: (hover: MapHover | null) => void;
 };
@@ -48,17 +53,27 @@ function supportsWebGL(): boolean {
  * The interactive world map. Owns the MapLibre instance and translates map
  * events (hover, click) into simple callbacks for the rest of the app.
  */
-export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProps) {
+const sizeOf = (element: HTMLElement): MapSize => ({ width: element.clientWidth, height: element.clientHeight });
+
+export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHover }: WorldMapProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const [status, setStatus] = useState<LoadStatus>(() => (supportsWebGL() ? "loading" : "error"));
+  // The map instance that has finished its first render. Kept per instance, not as a flag:
+  // when Next.js hides this page and shows it again (React <Activity>), the map is removed
+  // and re-created while the rest of the state survives, and a stale "ready" flag would let
+  // the effects below touch a map whose style has not loaded yet.
+  const [readyMap, setReadyMap] = useState<MapLibreMap | null>(null);
 
-  // Keep the latest callbacks in refs so the map is created only once.
+  // Keep the latest callbacks and insets in refs so the map is created only once
+  // and the camera does not move again when only the panels change.
   const onSelectRef = useRef(onSelect);
   const onHoverRef = useRef(onHover);
+  const insetsRef = useRef(insets);
   useEffect(() => {
     onSelectRef.current = onSelect;
     onHoverRef.current = onHover;
+    insetsRef.current = insets;
   });
 
   // 1. Create the map once, and attach event handlers.
@@ -73,8 +88,8 @@ export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProp
         container,
         style: buildMapStyle(),
         bounds: WORLD_BOUNDS,
-        fitBoundsOptions: { padding: worldViewOptions().padding },
-        minZoom: MIN_ZOOM,
+        fitBoundsOptions: { padding: worldViewOptions(sizeOf(container), insetsRef.current).padding },
+        minZoom: minZoomFor(container.clientWidth),
         maxZoom: MAX_ZOOM,
         dragRotate: false,
         pitchWithRotate: false,
@@ -110,7 +125,7 @@ export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProp
       const markers = candidates.filter((candidate) => candidate.layer.id === LAYER_IDS.markers);
       const feature = markers.length > 0 ? closestToPoint(map, markers, event) : candidates[0];
       const id = feature?.properties?.id;
-      return feature && typeof id === "string" ? { id, name: String(feature.properties.name ?? id) } : null;
+      return feature && typeof id === "string" ? { id } : null;
     };
 
     map.on("mousemove", (event) => {
@@ -134,6 +149,7 @@ export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProp
     map.once("idle", () => {
       isReady = true;
       setStatus((current) => (current === "error" ? current : "ready"));
+      setReadyMap(map);
     });
     map.on("error", (event) => {
       console.error("Map error:", event.error);
@@ -154,20 +170,29 @@ export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProp
 
   // 2. Reflect the selected entity: highlight it and move the camera to it.
   useEffect(() => {
-    const map = mapRef.current;
-    if (!map || !selectedId || status !== "ready") return;
+    const map = readyMap;
+    if (!map || map !== mapRef.current || !selectedId) return;
     setEntityState(map, selectedId, { selected: true });
     const entry = getBoundary(selectedId);
     if (entry) {
-      const { bounds, options } = entityFrame(entry);
+      const { bounds, options } = entityFrame(entry, sizeOf(map.getContainer()), insetsRef.current);
       map.fitBounds(bounds, options);
     }
     return () => {
       if (mapRef.current) setEntityState(mapRef.current, selectedId, { selected: false });
     };
-  }, [selectedId, status]);
+  }, [selectedId, readyMap]);
 
-  // 3. Escape clears the selection.
+  // 3. Fade out entities outside the active filters / highlighted archetype.
+  useEffect(() => {
+    const map = readyMap;
+    if (!map || map !== mapRef.current) return;
+    for (const entity of getAllEntities()) {
+      setEntityState(map, entity.id, { dimmed: dimmedIds.has(entity.id) });
+    }
+  }, [dimmedIds, readyMap]);
+
+  // 4. Escape clears the selection.
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === "Escape") onSelectRef.current(null);
@@ -178,7 +203,8 @@ export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProp
 
   const resetView = () => {
     onSelectRef.current(null);
-    mapRef.current?.fitBounds(WORLD_BOUNDS, worldViewOptions());
+    const map = mapRef.current;
+    map?.fitBounds(WORLD_BOUNDS, worldViewOptions(sizeOf(map.getContainer()), insetsRef.current));
   };
 
   return (
@@ -186,14 +212,15 @@ export default function WorldMap({ selectedId, onSelect, onHover }: WorldMapProp
       {/* MapLibre forces `position: relative` on this element, so it is sized with h-full/w-full. */}
       <div ref={containerRef} className="h-full w-full" aria-label="Interactive world map" role="region" />
       {status === "ready" && (
-        <>
+        // Kept clear of the country panel (or the phone's bottom sheet), so the controls are never hidden behind it.
+        <div className="pointer-events-none absolute inset-0" style={{ right: insets.right, bottom: insets.bottom }}>
           <MapControls
             onZoomIn={() => mapRef.current?.zoomIn()}
             onZoomOut={() => mapRef.current?.zoomOut()}
             onReset={resetView}
           />
           <MapAttribution />
-        </>
+        </div>
       )}
       {status !== "ready" && <MapStatusOverlay status={status} />}
     </div>

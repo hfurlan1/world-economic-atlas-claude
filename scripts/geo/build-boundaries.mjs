@@ -55,6 +55,7 @@ const MINOR_AREAS = new Set([
   "BJN", // Bajo Nuevo Bank (disputed)
   "SER", // Serranilla Bank (disputed)
   "SCR", // Scarborough Shoal (disputed)
+  "KAS", // Siachen Glacier (disputed India–Pakistan, uninhabited; owner decision, Phase 2)
 ]);
 
 /** Entities smaller than this get a clickable point marker at world zoom. */

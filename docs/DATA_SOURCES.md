@@ -66,7 +66,7 @@ then `npm run data:check`, review the Git diff and commit.
 [TAXONOMY.md](TAXONOMY.md). These are **project-made analytical
 classifications**, not official data; each carries a rationale, status and
 review date. Phase 2 pilot: 34 entities, reviewed and approved by the owner on 2026-12-21.
-Phase 6: the other 208 entities, `provisional` until the owner's review.
+Phase 6: the other 208 entities, reviewed and approved by the owner on 2026-12-21.
 
 **Classification evidence** (`npm run data:evidence` →
 `docs/reviews/classification-evidence.csv`, review aid; not shown on the site):

@@ -117,7 +117,7 @@ and approved all 34 on 2026-12-21, including these judgement calls:
 | Kazakhstan | Primary *Resource-Rentier*, secondary *Commodity and Agro-Export* | Oil and gas dominate exports and revenue. |
 | Yemen, Somalia | Economic system *Other documented hybrid* | Conflict-fragmented economies fit no standard system. |
 
-### Phase 6: all remaining entities (208, `provisional` until owner review)
+### Phase 6: all remaining entities (208, `reviewed`)
 
 Method:
 
@@ -149,6 +149,8 @@ Method:
    that reason.
 4. Judgement calls (58) are listed with the alternative considered in
    [reviews/PHASE6_CLASSIFICATION_REVIEW.md](reviews/PHASE6_CLASSIFICATION_REVIEW.md).
+   The owner reviewed them and approved all 208 classifications as proposed on
+   2026-12-21.
 
 ## Colors
 

@@ -1,6 +1,9 @@
 # Phase 6 classification review
 
-Review document for the 208 analytical classifications added in Phase 6 (status **provisional**). The 34 pilot classifications reviewed in Phase 2 are not repeated here.
+Review document for the 208 analytical classifications added in Phase 6.
+
+> **Outcome (2026-12-21):** the owner reviewed the judgement calls and approved all 208 classifications as proposed; their status is now `reviewed`.
+ The 34 pilot classifications reviewed in Phase 2 are not repeated here.
 
 Generated on 2026-12-21 from `src/data/classifications/analytical.json` and the evidence table `docs/reviews/classification-evidence.csv` (`npm run data:evidence`).
 

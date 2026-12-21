@@ -1,5 +1,5 @@
 {
-  "_comment": "Analytical classifications made by the project (MASTER_SPEC §5-6). Hand-edited. Phase 2 pilot (34): reviewed and approved by the owner on 2026-12-21. Phase 6 (208): provisional until owner review; evidence in docs/reviews/classification-evidence.csv. Run `npm run data:check` after editing.",
+  "_comment": "Analytical classifications made by the project (MASTER_SPEC §5-6). Hand-edited. Phase 2 pilot (34): reviewed and approved by the owner on 2026-12-21. Phase 6 (208): reviewed and approved by the owner on 2026-12-21; evidence in docs/reviews/classification-evidence.csv. Run `npm run data:check` after editing.",
   "entities": {
     "ABW": {
       "primaryArchetype": "tourism-dependent",
@@ -15,7 +15,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "AFG": {
@@ -31,7 +31,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "AGO": {
@@ -47,7 +47,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "AIA": {
@@ -65,7 +65,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ALB": {
@@ -85,7 +85,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ALD": {
@@ -97,7 +97,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "AND": {
@@ -117,7 +117,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ARE": {
@@ -138,7 +138,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ARG": {
@@ -156,7 +156,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ARM": {
@@ -176,7 +176,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ASM": {
@@ -195,7 +195,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ATA": {
@@ -208,7 +208,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ATC": {
@@ -221,7 +221,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ATF": {
@@ -234,7 +234,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ATG": {
@@ -251,7 +251,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "AUS": {
@@ -290,7 +290,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "AZE": {
@@ -306,7 +306,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BDI": {
@@ -324,7 +324,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BEL": {
@@ -344,7 +344,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BEN": {
@@ -361,7 +361,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BFA": {
@@ -380,7 +380,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BGD": {
@@ -414,7 +414,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BHR": {
@@ -434,7 +434,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BHS": {
@@ -469,7 +469,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BLM": {
@@ -484,7 +484,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BLR": {
@@ -504,7 +504,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BLZ": {
@@ -523,7 +523,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BMU": {
@@ -542,7 +542,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BOL": {
@@ -561,7 +561,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BRA": {
@@ -600,7 +600,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BRN": {
@@ -616,7 +616,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BTN": {
@@ -634,7 +634,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "BWA": {
@@ -651,7 +651,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CAF": {
@@ -670,7 +670,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CAN": {
@@ -692,7 +692,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CHE": {
@@ -764,7 +764,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CMR": {
@@ -782,7 +782,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "COD": {
@@ -801,7 +801,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "COG": {
@@ -817,7 +817,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "COK": {
@@ -835,7 +835,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "COL": {
@@ -853,7 +853,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "COM": {
@@ -872,7 +872,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CPV": {
@@ -889,7 +889,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CRI": {
@@ -910,7 +910,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CUB": {
@@ -948,7 +948,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CYM": {
@@ -967,7 +967,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CYN": {
@@ -979,7 +979,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CYP": {
@@ -999,7 +999,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "CZE": {
@@ -1016,7 +1016,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "DEU": {
@@ -1048,7 +1048,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "DMA": {
@@ -1065,7 +1065,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "DNK": {
@@ -1101,7 +1101,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "DZA": {
@@ -1117,7 +1117,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ECU": {
@@ -1134,7 +1134,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "EGY": {
@@ -1153,7 +1153,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ERI": {
@@ -1172,7 +1172,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ESP": {
@@ -1191,7 +1191,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "EST": {
@@ -1209,7 +1209,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ETH": {
@@ -1228,7 +1228,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "FIN": {
@@ -1248,7 +1248,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "FJI": {
@@ -1282,7 +1282,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "FRA": {
@@ -1304,7 +1304,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "FRO": {
@@ -1322,7 +1322,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "FSM": {
@@ -1339,7 +1339,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GAB": {
@@ -1355,7 +1355,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GBR": {
@@ -1375,7 +1375,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GEO": {
@@ -1393,7 +1393,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GGY": {
@@ -1409,7 +1409,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GHA": {
@@ -1426,7 +1426,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GIB": {
@@ -1446,7 +1446,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GIN": {
@@ -1463,7 +1463,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GMB": {
@@ -1481,7 +1481,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GNB": {
@@ -1499,7 +1499,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GNQ": {
@@ -1515,7 +1515,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GRC": {
@@ -1533,7 +1533,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GRD": {
@@ -1552,7 +1552,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GRL": {
@@ -1570,7 +1570,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GTM": {
@@ -1589,7 +1589,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GUM": {
@@ -1606,7 +1606,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "GUY": {
@@ -1623,7 +1623,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "HKG": {
@@ -1653,7 +1653,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "HND": {
@@ -1672,7 +1672,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "HRV": {
@@ -1692,7 +1692,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "HTI": {
@@ -1709,7 +1709,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "HUN": {
@@ -1726,7 +1726,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "IDN": {
@@ -1762,7 +1762,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "IND": {
@@ -1791,7 +1791,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "IOT": {
@@ -1804,7 +1804,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "IRL": {
@@ -1824,7 +1824,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "IRN": {
@@ -1843,7 +1843,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "IRQ": {
@@ -1859,7 +1859,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ISL": {
@@ -1879,7 +1879,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ISR": {
@@ -1899,7 +1899,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ITA": {
@@ -1919,7 +1919,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "JAM": {
@@ -1939,7 +1939,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "JEY": {
@@ -1955,7 +1955,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "JOR": {
@@ -1976,7 +1976,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "JPN": {
@@ -2029,7 +2029,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KGZ": {
@@ -2048,7 +2048,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KHM": {
@@ -2066,7 +2066,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KIR": {
@@ -2084,7 +2084,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KNA": {
@@ -2100,7 +2100,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KOR": {
@@ -2132,7 +2132,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "KWT": {
@@ -2180,7 +2180,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LBR": {
@@ -2199,7 +2199,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LBY": {
@@ -2215,7 +2215,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LCA": {
@@ -2231,7 +2231,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LIE": {
@@ -2250,7 +2250,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LKA": {
@@ -2270,7 +2270,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LSO": {
@@ -2287,7 +2287,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LTU": {
@@ -2306,7 +2306,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "LUX": {
@@ -2343,7 +2343,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MAC": {
@@ -2360,7 +2360,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MAF": {
@@ -2376,7 +2376,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MAR": {
@@ -2397,7 +2397,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MCO": {
@@ -2417,7 +2417,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MDA": {
@@ -2436,7 +2436,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MDG": {
@@ -2456,7 +2456,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MDV": {
@@ -2489,7 +2489,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MHL": {
@@ -2506,7 +2506,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MKD": {
@@ -2523,7 +2523,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MLI": {
@@ -2542,7 +2542,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MLT": {
@@ -2563,7 +2563,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MMR": {
@@ -2583,7 +2583,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MNE": {
@@ -2600,7 +2600,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MNG": {
@@ -2633,7 +2633,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MOZ": {
@@ -2652,7 +2652,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MRT": {
@@ -2669,7 +2669,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MSR": {
@@ -2682,7 +2682,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MUS": {
@@ -2703,7 +2703,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MWI": {
@@ -2721,7 +2721,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "MYS": {
@@ -2742,7 +2742,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NAM": {
@@ -2759,7 +2759,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NCL": {
@@ -2776,7 +2776,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NER": {
@@ -2795,7 +2795,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NFK": {
@@ -2810,7 +2810,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NGA": {
@@ -2829,7 +2829,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NIC": {
@@ -2849,7 +2849,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NIU": {
@@ -2867,7 +2867,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NLD": {
@@ -2906,7 +2906,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NPL": {
@@ -2938,7 +2938,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "NZL": {
@@ -2958,7 +2958,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "OMN": {
@@ -2974,7 +2974,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PAK": {
@@ -2991,7 +2991,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PAN": {
@@ -3008,7 +3008,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PCN": {
@@ -3023,7 +3023,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PER": {
@@ -3040,7 +3040,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PHL": {
@@ -3058,7 +3058,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PLW": {
@@ -3076,7 +3076,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PNG": {
@@ -3095,7 +3095,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "POL": {
@@ -3115,7 +3115,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PRI": {
@@ -3132,7 +3132,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PRK": {
@@ -3166,7 +3166,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PRY": {
@@ -3197,7 +3197,7 @@
         "atlas-analysis",
         "world-bank-wdi"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "PYF": {
@@ -3214,7 +3214,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "QAT": {
@@ -3247,7 +3247,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "RUS": {
@@ -3266,7 +3266,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "RWA": {
@@ -3287,7 +3287,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SAH": {
@@ -3300,7 +3300,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SAU": {
@@ -3333,7 +3333,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SDS": {
@@ -3352,7 +3352,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SEN": {
@@ -3370,7 +3370,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SGP": {
@@ -3402,7 +3402,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SHN": {
@@ -3418,7 +3418,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SLB": {
@@ -3437,7 +3437,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SLE": {
@@ -3456,7 +3456,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SLV": {
@@ -3475,7 +3475,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SMR": {
@@ -3493,7 +3493,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SOL": {
@@ -3505,7 +3505,7 @@
       "sources": [
         "atlas-analysis"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SOM": {
@@ -3537,7 +3537,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SRB": {
@@ -3555,7 +3555,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "STP": {
@@ -3574,7 +3574,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SUR": {
@@ -3591,7 +3591,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SVK": {
@@ -3607,7 +3607,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SVN": {
@@ -3624,7 +3624,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SWE": {
@@ -3644,7 +3644,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SWZ": {
@@ -3663,7 +3663,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SXM": {
@@ -3679,7 +3679,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "SYC": {
@@ -3711,7 +3711,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TCA": {
@@ -3730,7 +3730,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TCD": {
@@ -3749,7 +3749,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TGO": {
@@ -3767,7 +3767,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "THA": {
@@ -3787,7 +3787,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TJK": {
@@ -3822,7 +3822,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TLS": {
@@ -3841,7 +3841,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TON": {
@@ -3860,7 +3860,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TTO": {
@@ -3877,7 +3877,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TUN": {
@@ -3895,7 +3895,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TUR": {
@@ -3914,7 +3914,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TUV": {
@@ -3930,7 +3930,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TWN": {
@@ -3946,7 +3946,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "TZA": {
@@ -3964,7 +3964,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "UGA": {
@@ -3981,7 +3981,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "UKR": {
@@ -4000,7 +4000,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "URY": {
@@ -4019,7 +4019,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "USA": {
@@ -4041,7 +4041,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "UZB": {
@@ -4061,7 +4061,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "VAT": {
@@ -4074,7 +4074,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "VCT": {
@@ -4093,7 +4093,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "VEN": {
@@ -4109,7 +4109,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "VGB": {
@@ -4128,7 +4128,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "VIR": {
@@ -4144,7 +4144,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "VNM": {
@@ -4179,7 +4179,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "WLF": {
@@ -4194,7 +4194,7 @@
         "atlas-analysis",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "WSM": {
@@ -4213,7 +4213,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "YEM": {
@@ -4249,7 +4249,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ZMB": {
@@ -4265,7 +4265,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     },
     "ZWE": {
@@ -4282,7 +4282,7 @@
         "world-bank-wdi",
         "cia-factbook"
       ],
-      "status": "provisional",
+      "status": "reviewed",
       "reviewDate": "2026-12-21"
     }
   }

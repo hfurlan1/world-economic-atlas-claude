@@ -2,8 +2,8 @@
 
 ## Current status
 
-**Phase 6 — Classification of all entities: implemented, awaiting the owner's
-review** (208 classifications are `provisional`). Phases 0–1 are on `main` on
+**Phase 6 — Classification of all entities: complete** (all 242 records
+reviewed by the owner). Phases 0–1 are on `main` on
 GitHub; Phases 2–6 are on the development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 
 ## Phase plan
@@ -16,8 +16,8 @@ GitHub; Phases 2–6 are on the development branch `claude/serene-lamport-rdmohw
 | 3 | Indicator pipeline (World Bank, UNDP) with source/year/status | ✅ Done |
 | 4 | Country side panel | ✅ Done |
 | 5 | Combined filters, reset, counts, active-filter summary | ✅ Done |
-| 6 | Complete classification of all entities (owner review) | 🔍 In review |
-| 7 | Expanded profile, sector charts, methodology page | Planned |
+| 6 | Complete classification of all entities (owner review) | ✅ Done |
+| 7 | Expanded profile, sector charts, methodology page | Next |
 | 8 | Responsiveness, accessibility, performance, production release | Planned |
 
 ## Milestones
@@ -222,6 +222,9 @@ GitHub; Phases 2–6 are on the development branch `claude/serene-lamport-rdmohw
   `docs/reviews/PHASE6_CLASSIFICATION_REVIEW.md`.
 - `data:check` now validates unclassified records and reports classified,
   provisional and unclassified counts.
+- Owner review (2026-12-21): the 58 judgement calls were presented in five
+  groups with alternatives; the owner approved all 208 records as proposed
+  (status `reviewed`).
 
 **Verification**
 - `data:check` ✅ (242 entities, 229 classified, 195 provisional, 13
@@ -238,7 +241,6 @@ GitHub; Phases 2–6 are on the development branch `claude/serene-lamport-rdmohw
   the map (the explore panel can be hidden); a compact layout is planned for
   Phase 8 (phones: bottom sheet).
 - Main exports and imports are not yet sourced (planned for Phase 7).
-- 195 classifications are provisional until the owner's review.
 - Regime forms (one-party, military-led, ruling monarchy) come only from the
   Factbook's wording; e.g. the military governments of the Sahel are not yet
   tagged. Analytical regime-form tags are not yet added.

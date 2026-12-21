@@ -3,8 +3,8 @@
 ## Current status
 
 **Phase 2 — Data model and taxonomy: complete.** Pilot classifications
-await owner review. Not yet pushed to GitHub (access pending) nor deployed to
-Vercel.
+await owner review. Phases 0–1 are on `main` on GitHub; Phase 2 is on the
+development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 
 ## Phase plan
 
@@ -110,7 +110,6 @@ Vercel.
 
 ## Known issues
 
-- Pushing to GitHub requires the Claude GitHub App to be installed on the repository.
 - Vercel project not yet created (requires the owner's account).
 - Only 34 of 243 entities have analytical classifications; the rest are
   *Unclassified* until Phase 6.

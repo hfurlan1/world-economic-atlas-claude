@@ -89,9 +89,10 @@ export type AnalyticalClassification = {
   primaryArchetype: PrimaryArchetype;
   /** Zero, one or two additional archetypes. */
   secondaryArchetypes: ArchetypeId[];
-  economicSystem: EconomicSystemId;
+  /** Null, with an empty productive structure, only when the entity is "unclassified". */
+  economicSystem: EconomicSystemId | null;
   productiveStructure: ProductiveStructureId[];
-  /** Short explanation of the classification. */
+  /** Short explanation of the classification — for "unclassified", the reason. */
   rationale: string;
   /** Sources supporting the classification (ids from src/config/sources.ts). */
   sources: SourceId[];

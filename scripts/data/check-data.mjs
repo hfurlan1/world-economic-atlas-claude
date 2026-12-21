@@ -85,8 +85,13 @@ for (const [id, c] of Object.entries(analytical)) {
     check(ARCHETYPE_IDS.includes(a), `${id}: invalid secondary archetype "${a}"`);
     check(a !== c.primaryArchetype, `${id}: secondary archetype repeats the primary`);
   }
-  check(ECONOMIC_SYSTEMS.ids.includes(c.economicSystem), `${id}: invalid economic system "${c.economicSystem}"`);
-  check(c.productiveStructure.length > 0, `${id}: empty productive structure`);
+  if (c.primaryArchetype === UNCLASSIFIED) {
+    // An unclassified record only documents why: no other dimension is assigned.
+    check(c.secondaryArchetypes.length === 0 && c.economicSystem === null && c.productiveStructure.length === 0, `${id}: unclassified record with classification values`);
+  } else {
+    check(ECONOMIC_SYSTEMS.ids.includes(c.economicSystem), `${id}: invalid economic system "${c.economicSystem}"`);
+    check(c.productiveStructure.length > 0, `${id}: empty productive structure`);
+  }
   for (const p of c.productiveStructure) check(PRODUCTIVE_STRUCTURES.ids.includes(p), `${id}: invalid productive structure "${p}"`);
   check(typeof c.rationale === "string" && c.rationale.length >= 40, `${id}: rationale missing or too short`);
   check(c.sources.length > 0 && c.sources.every((s) => s in SOURCES), `${id}: missing or unknown sources`);
@@ -146,7 +151,11 @@ if (problems.length > 0) {
   console.error(`✗ ${problems.length} data problem(s):\n  ${problems.join("\n  ")}`);
   process.exit(1);
 }
+const records = Object.values(analytical);
+const unclassified = records.filter((c) => c.primaryArchetype === UNCLASSIFIED).length;
+const provisional = records.filter((c) => c.status === "provisional" && c.primaryArchetype !== UNCLASSIFIED).length;
 console.log(
-  `✓ Data OK: ${Object.keys(entities).length} entities, ${Object.keys(analytical).length} with analytical classifications, ` +
+  `✓ Data OK: ${Object.keys(entities).length} entities, ${records.length - unclassified} classified ` +
+    `(${provisional} provisional), ${unclassified} documented as unclassified, ` +
     `${ARCHETYPE_IDS.length} archetypes, ${INDICATOR_IDS.length} indicators`,
 );

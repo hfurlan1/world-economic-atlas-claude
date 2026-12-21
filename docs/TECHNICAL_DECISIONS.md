@@ -231,3 +231,22 @@ the reasoning. Newest entries at the bottom.
 - **Alternatives:** a separate legend plus a filter drawer (two overlapping
   floating boxes); a top filter bar (too many groups for one row).
 
+## TD-019 — Classification evidence table and documented "unclassified" records
+
+- **Decision:** analytical classifications are written by hand, but each one
+  is checked against a generated evidence table (`scripts/data/build_evidence.py`
+  → `docs/reviews/classification-evidence.csv`) of World Bank indicators that
+  match the archetype criteria, plus the Factbook's export commodities. The
+  table is committed for review; the website does not read it.
+- Every entity now has an analytical record. Where no archetype can be
+  justified, the record has `primaryArchetype: "unclassified"`, a null economic
+  system, no productive structure and a rationale explaining why, which the
+  panel shows.
+- **Alternatives:** automatic classification by thresholds (rejected: the
+  archetypes are analytical judgements and many economies sit between two;
+  thresholds are used only as rules of thumb, listed in TAXONOMY.md); leaving
+  such entities without a record (rejected: users could not tell "not done yet"
+  from "cannot be classified").
+- Archetype IDs were renamed together with the owner's renaming of archetypes
+  04 and 11 (v1.2), so IDs keep describing their content.
+

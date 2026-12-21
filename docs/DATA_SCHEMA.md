@@ -80,16 +80,18 @@ as territories.
 {
   primaryArchetype: ArchetypeId | "unclassified";
   secondaryArchetypes: ArchetypeId[];          // 0–2, never the primary
-  economicSystem: EconomicSystemId;
-  productiveStructure: ProductiveStructureId[]; // at least one
-  rationale: string;                             // qualitative; no statistics
+  economicSystem: EconomicSystemId | null;      // null only when unclassified
+  productiveStructure: ProductiveStructureId[]; // at least one; empty when unclassified
+  rationale: string;                             // qualitative; no statistics; for unclassified, the reason
   sources: SourceId[];                           // ids in src/config/sources.ts
   status: "provisional" | "reviewed";
   reviewDate: "YYYY-MM-DD";
 }
 ```
 
-Entities without a record are *unclassified*.
+Every entity has a record. An `unclassified` record has no secondary
+archetypes, a null economic system and an empty productive structure; its
+rationale says why the entity is not classified.
 
 ## Indicators
 

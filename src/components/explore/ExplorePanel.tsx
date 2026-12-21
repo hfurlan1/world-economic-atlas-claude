@@ -4,7 +4,7 @@ import { useMemo } from "react";
 import { PanelLeftClose, RotateCcw } from "lucide-react";
 import type { PrimaryArchetype } from "@/config/taxonomy";
 import { EXPLORE_PANEL_WIDTH } from "@/config/layout";
-import { classificationsReviewedOn, indicatorsUpdatedOn } from "@/lib/data/atlasData";
+import { classificationsUpdatedOn, indicatorsUpdatedOn } from "@/lib/data/atlasData";
 import {
   countActiveFilters,
   optionCounts,
@@ -177,7 +177,7 @@ export function ExplorePanel({
         </FilterSection>
 
         <p className="border-t border-line px-4 py-3 text-[10px] leading-relaxed text-ink-faint">
-          Economic system and productive structure are assigned only to entities with an analytical classification.
+          Archetypes, economic system and productive structure are analytical classifications made by the atlas; entities marked Unclassified have none.
         </p>
       </div>
 
@@ -194,7 +194,7 @@ export function ExplorePanel({
           Map color: <span className="text-ink-muted">primary economic archetype</span>
         </p>
         <p data-testid="data-reference">
-          Classifications reviewed {classificationsReviewedOn ?? "—"}
+          Classifications updated {classificationsUpdatedOn ?? "—"}
           <br />
           Indicators: World Bank release{" "}
           {indicatorsUpdatedOn}

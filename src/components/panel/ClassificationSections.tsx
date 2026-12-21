@@ -23,6 +23,11 @@ export function ArchetypeSection({ analytical }: { analytical: AnalyticalClassif
         <span>{info.name}</span>
       </p>
       <p className="mt-1 text-xs leading-relaxed text-ink-muted">{info.description}</p>
+      {analytical && primary === UNCLASSIFIED && (
+        <p className="mt-2 text-xs leading-relaxed text-ink" data-testid="unclassified-reason">
+          {analytical.rationale}
+        </p>
+      )}
 
       {analytical && analytical.secondaryArchetypes.length > 0 && (
         <div className="mt-3">
@@ -84,8 +89,8 @@ export function PoliticalSection({ institutional }: { institutional: Institution
 
 /** Economic system, productive structure tags and the rationale of the classification. */
 export function EconomicSystemFacts({ analytical }: { analytical: AnalyticalClassification | null }) {
-  if (!analytical) {
-    return <p className="text-sm text-ink-faint italic">Economic system and productive structure not yet classified.</p>;
+  if (!analytical || analytical.economicSystem === null) {
+    return <p className="text-sm text-ink-faint italic">Economic system and productive structure not classified.</p>;
   }
   return (
     <>

@@ -9,7 +9,7 @@ The configuration in code is the single source of truth:
 | Sources referenced by classifications | `src/config/sources.ts` |
 
 This document explains the method. The archetype definitions themselves are in
-[MASTER_SPEC.md §5](MASTER_SPEC.md) (v1.1).
+[MASTER_SPEC.md §5](MASTER_SPEC.md) (v1.2).
 
 ## Owner decisions (Phase 2, 2026-12-21)
 
@@ -22,6 +22,21 @@ This document explains the method. The archetype definitions themselves are in
    military-led, ruling monarchy) and *Not applicable* for non-sovereign
    entities.
 
+## Owner decisions (Phase 6, 2026-12-21) — MASTER_SPEC v1.2
+
+3. **Archetype 04 widened.** Renamed *Tourism-Dependent Economy*
+   (`tourism-dependent`, formerly `tourism-island`). Its first criterion is now
+   "small economy: island, archipelago, microstate or small territory", so that
+   Andorra, Macau, Monaco, Montenegro and Albania fit; larger diversified
+   economies with big tourism sectors (Croatia, Greece, Spain) keep tourism as a
+   secondary archetype or productive-structure tag.
+4. **Archetype 11 renamed.** *Aid- and Remittance-Dependent Economy*
+   (`aid-remittance-dependent`, formerly `fragile-aid-dependent`). Criteria
+   unchanged in substance; budget transfers from another state now count as
+   external finance, and fragility is mentioned in the rationale only where it
+   applies, so remittance economies such as El Salvador or Tonga are not labelled
+   "fragile".
+
 ## The eleven archetypes
 
 | Code | ID | Name | Color | Examples |
@@ -29,14 +44,14 @@ This document explains the method. The archetype definitions themselves are in
 | 01 | `state-capitalism` | State Capitalism | `#c7664c` | China |
 | 02 | `state-socialism` | State Socialism | `#9b4b63` | Cuba, Laos |
 | 03 | `centralized-authoritarian` | Centralized Authoritarian Economy | `#87458b` | North Korea |
-| 04 | `tourism-island` | Tourism-Dependent Island Economy | `#3caeb3` | Maldives, Seychelles, Fiji, Bahamas |
+| 04 | `tourism-dependent` | Tourism-Dependent Economy | `#3caeb3` | Maldives, Seychelles, Fiji, Bahamas |
 | 05 | `resource-rentier` | Resource-Rentier Economy | `#cf8b33` | Saudi Arabia, Qatar, Kuwait |
 | 06 | `financial-trade-hub` | Global Financial and Trade Hub | `#a588e1` | Singapore, Luxembourg, Hong Kong |
 | 07 | `advanced-industrial` | Advanced Industrial Economy | `#4966a8` | Germany, Japan, South Korea |
 | 08 | `commodity-agro-export` | Commodity and Agro-Export Economy | `#938518` | Brazil, Paraguay, Chile, Australia |
 | 09 | `emerging-industrializing` | Emerging Industrializing Economy | `#7cab5c` | India, Indonesia, Vietnam, Bangladesh |
 | 10 | `advanced-services` | Advanced Service Economy | `#148fbe` | Switzerland, Denmark, Netherlands |
-| 11 | `fragile-aid-dependent` | Fragile and Aid-Dependent Economy | `#179a74` | Nepal, Tajikistan, Yemen, Somalia |
+| 11 | `aid-remittance-dependent` | Aid- and Remittance-Dependent Economy | `#179a74` | Nepal, Tajikistan, Yemen, Somalia |
 | — | `unclassified` | Unclassified | land color | — |
 
 Each archetype's classification criteria are listed in `src/config/taxonomy.ts`.
@@ -61,7 +76,7 @@ The atlas keeps a strict separation (MASTER_SPEC §12):
 - **Regime forms** are tags derived from the Factbook's own wording:
   "communist"/"single-party" → one-party; "military regime"/"military junta" →
   military-led; "absolute monarchy"/"federation of monarchies" → ruling
-  monarchy. Further tags may be added analytically in Phase 6 with a rationale.
+  monarchy. Further analytical tags are planned but not yet added.
 - **Institutional structure** = the *constitutional form*, mapped from the
   Factbook "Government type" text by keyword rules (`build_registry.py`), with
   documented overrides where the wording needs judgement (e.g. Switzerland's
@@ -102,7 +117,38 @@ and approved all 34 on 2026-12-21, including these judgement calls:
 | Kazakhstan | Primary *Resource-Rentier*, secondary *Commodity and Agro-Export* | Oil and gas dominate exports and revenue. |
 | Yemen, Somalia | Economic system *Other documented hybrid* | Conflict-fragmented economies fit no standard system. |
 
-The remaining 208 entities are `unclassified` until Phase 6.
+### Phase 6: all remaining entities (208, `provisional` until owner review)
+
+Method:
+
+1. `npm run data:evidence` gathers, for every entity, the World Bank indicators
+   the archetype criteria refer to (export composition, resource rents, tourism
+   receipts, remittances, aid, trade openness, manufacturing, financial services,
+   income group) and the Factbook's main export commodities, in
+   `docs/reviews/classification-evidence.csv` (sources and years included).
+2. Each entity was classified against the criteria using that evidence and the
+   Factbook's economic overview. Rules of thumb applied for consistency:
+   - **Resource-Rentier** when hydrocarbon or mineral rents dominate exports
+     *and* government revenue; economic system *Rentier state* only where they
+     provide most government revenue (Gulf states, Algeria, Angola…), otherwise
+     *Mixed market* (Nigeria, Trinidad and Tobago, Botswana).
+   - **Commodity and Agro-Export** when primary commodities dominate exports but
+     revenue does not depend on them as heavily, including mineral exporters
+     whose mines are run by private companies (Zambia, Peru — like Chile).
+   - **Aid- and Remittance-Dependent** when aid, remittances (roughly a fifth of
+     GDP or more) or budget transfers are the most significant external
+     finance.
+   - **Advanced Industrial** vs **Advanced Service**: high-income economies with
+     manufacturing around 15 % of GDP or more and complex manufactured exports
+     are industrial; otherwise services, with industry as a secondary archetype
+     where relevant.
+3. Entities with no resident economy (uninhabited territories, Antarctica) or
+   without sufficient sourced data (Somaliland, Northern Cyprus, Åland, Western
+   Sahara, Montserrat, Christmas and Cocos Islands, Vatican City) get an
+   `unclassified` record whose rationale explains why; the country panel shows
+   that reason.
+4. Judgement calls (58) are listed with the alternative considered in
+   [reviews/PHASE6_CLASSIFICATION_REVIEW.md](reviews/PHASE6_CLASSIFICATION_REVIEW.md).
 
 ## Colors
 

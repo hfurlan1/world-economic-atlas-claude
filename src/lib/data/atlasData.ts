@@ -39,8 +39,8 @@ const indicators = indicatorsFile.entities;
 /** Date of the World Bank release used for the indicator snapshot (the "data reference date"). */
 export const indicatorsUpdatedOn = indicatorsFile.meta.worldBank.lastUpdated;
 
-/** Most recent review date of the analytical classifications (ISO date), or null if none. */
-export const classificationsReviewedOn: string | null =
+/** Most recent date on which an analytical classification was made or reviewed (ISO date), or null if none. */
+export const classificationsUpdatedOn: string | null =
   Object.values(analytical)
     .map((item) => item.reviewDate)
     .filter((date): date is string => Boolean(date))

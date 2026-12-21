@@ -1,7 +1,7 @@
 # WORLD ECONOMIC ATLAS
 ## Master Product & Engineering Specification
-**Version:** 1.1  
-**Status:** Initial MVP Specification (1.1: eleventh archetype and political regime vocabulary approved by the owner, Phase 2)  
+**Version:** 1.2  
+**Status:** Initial MVP Specification (1.1: eleventh archetype and political regime vocabulary approved by the owner, Phase 2; 1.2: archetypes 04 and 11 widened and renamed by the owner, Phase 6)  
 **Interface language:** English
 
 ---
@@ -145,9 +145,11 @@ Highly centralized economic systems characterized by concentrated political and 
 Example:
 - North Korea.
 
-## Category 04 — Tourism-Dependent Island Economies
+## Category 04 — Tourism-Dependent Economies
 
-Island economies with substantial dependence on international tourism, hospitality and related services.
+*Renamed and widened in version 1.2 (owner decision, Phase 6; formerly "Tourism-Dependent Island Economies").*
+
+Small island, archipelagic or other small economies (microstates, small territories) with substantial dependence on international tourism, hospitality and related services.
 
 Examples:
 - Maldives.
@@ -211,11 +213,11 @@ Examples:
 - Denmark.
 - Netherlands.
 
-## Category 11 — Fragile and Aid-Dependent Economies
+## Category 11 — Aid- and Remittance-Dependent Economies
 
-*Added in version 1.1 (owner decision, Phase 2).*
+*Added in version 1.1 (owner decision, Phase 2); renamed in version 1.2 (owner decision, Phase 6; formerly "Fragile and Aid-Dependent Economies").*
 
-Low-income economies where foreign aid, workers' remittances or humanitarian flows are a major source of external finance, often combined with conflict, institutional fragility or a very narrow productive base.
+Economies where foreign aid, workers' remittances, humanitarian flows or budget transfers from another state are a major source of external finance, often combined with a very narrow productive base and, in some cases, conflict or institutional fragility.
 
 Examples:
 - Nepal.

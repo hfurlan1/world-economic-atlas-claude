@@ -16,14 +16,14 @@ export const ARCHETYPE_IDS = [
   "state-capitalism",
   "state-socialism",
   "centralized-authoritarian",
-  "tourism-island",
+  "tourism-dependent",
   "resource-rentier",
   "financial-trade-hub",
   "advanced-industrial",
   "commodity-agro-export",
   "emerging-industrializing",
   "advanced-services",
-  "fragile-aid-dependent",
+  "aid-remittance-dependent",
 ] as const;
 
 export type ArchetypeId = (typeof ARCHETYPE_IDS)[number];
@@ -89,15 +89,16 @@ export const ARCHETYPES: Record<ArchetypeId, Archetype> = {
       "Little or no reliable public economic statistics.",
     ],
   },
-  "tourism-island": {
-    id: "tourism-island",
+  "tourism-dependent": {
+    id: "tourism-dependent",
     code: "04",
-    name: "Tourism-Dependent Island Economy",
-    description: "Island economies with substantial dependence on international tourism, hospitality and related services.",
+    name: "Tourism-Dependent Economy",
+    description:
+      "Small island, archipelagic or other small economies with substantial dependence on international tourism, hospitality and related services.",
     color: "#3caeb3",
     examples: ["MDV", "SYC", "FJI", "BHS"],
     criteria: [
-      "Island or archipelagic economy.",
+      "Small economy: island, archipelago, microstate or small territory (v1.2; previously islands only).",
       "International tourism is the leading source of foreign exchange, output or employment.",
       "Limited diversification beyond tourism and related services.",
     ],
@@ -186,18 +187,18 @@ export const ARCHETYPES: Record<ArchetypeId, Archetype> = {
       "Not primarily defined by manufacturing exports or resource rents.",
     ],
   },
-  "fragile-aid-dependent": {
-    id: "fragile-aid-dependent",
+  "aid-remittance-dependent": {
+    id: "aid-remittance-dependent",
     code: "11",
-    name: "Fragile and Aid-Dependent Economy",
+    name: "Aid- and Remittance-Dependent Economy",
     description:
-      "Low-income economies where foreign aid, remittances or humanitarian flows are a major source of external finance, often amid conflict or fragility.",
+      "Economies where foreign aid, workers' remittances, humanitarian flows or budget transfers are a major source of external finance, often with a narrow productive base and sometimes amid conflict or fragility.",
     color: "#179a74",
     examples: ["NPL", "TJK", "YEM", "SOM"],
     criteria: [
-      "Official aid, workers' remittances or humanitarian assistance are a major source of external finance.",
+      "Official aid, workers' remittances, humanitarian assistance or budget transfers from another state are a major source of external finance.",
       "Narrow productive base and limited export capacity.",
-      "Often affected by conflict, institutional fragility or extreme vulnerability to shocks.",
+      "Often, but not necessarily, affected by conflict, institutional fragility or extreme vulnerability to shocks.",
     ],
   },
 };
@@ -208,7 +209,7 @@ export const ARCHETYPE_LIST: Archetype[] = ARCHETYPE_IDS.map((id) => ARCHETYPES[
 export const UNCLASSIFIED_INFO = {
   id: UNCLASSIFIED,
   name: "Unclassified",
-  description: "Not yet classified, or the evidence is not sufficient to choose an archetype.",
+  description: "No archetype is assigned: the entity has no resident economy, or the available evidence is not sufficient to choose one.",
 } as const;
 
 export function isArchetypeId(value: string): value is ArchetypeId {

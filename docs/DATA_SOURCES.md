@@ -66,6 +66,22 @@ then `npm run data:check`, review the Git diff and commit.
 [TAXONOMY.md](TAXONOMY.md). These are **project-made analytical
 classifications**, not official data; each carries a rationale, status and
 review date. Phase 2 pilot: 34 entities, reviewed and approved by the owner on 2026-12-21.
+Phase 6: the other 208 entities, `provisional` until the owner's review.
+
+**Classification evidence** (`npm run data:evidence` →
+`docs/reviews/classification-evidence.csv`, review aid; not shown on the site):
+World Bank WDI `TX.VAL.FUEL.ZS.UN`, `TX.VAL.MMTL.ZS.UN`, `TX.VAL.FOOD.ZS.UN`,
+`TX.VAL.AGRI.ZS.UN`, `TX.VAL.MANF.ZS.UN` (shares of merchandise exports),
+`NY.GDP.TOTL.RT.ZS` (natural-resource rents), `ST.INT.RCPT.XP.ZS` (tourism
+receipts, % of exports; the 2019 value is also kept because of the pandemic
+collapse), `BX.TRF.PWKR.DT.GD.ZS` (remittances), `DT.ODA.ODAT.GN.ZS` (net ODA),
+`NE.TRD.GNFS.ZS` (trade), `NV.IND.MANF.ZS` (manufacturing), `TX.VAL.TECH.MF.ZS`
+(high-technology exports), `BX.GSR.INSF.ZS` (insurance and financial services),
+the World Bank income groups, and the Factbook's "Exports - commodities".
+Same year window as the indicators (latest year from 2015). Known limitation:
+non-monetary gold is often missing from the export-composition shares, so
+gold exporters (Burkina Faso, Mali, Ghana) show shares that do not add up;
+the Factbook commodity list is used to cross-check.
 
 ### Map label fonts
 

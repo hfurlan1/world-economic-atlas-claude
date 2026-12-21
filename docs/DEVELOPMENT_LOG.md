@@ -2,8 +2,9 @@
 
 ## Current status
 
-**Phase 5 — Combined filters and search: complete.** Phases 0–1 are on `main` on GitHub;
-Phases 2–5 are on the development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
+**Phase 6 — Classification of all entities: implemented, awaiting the owner's
+review** (208 classifications are `provisional`). Phases 0–1 are on `main` on
+GitHub; Phases 2–6 are on the development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 
 ## Phase plan
 
@@ -15,7 +16,7 @@ Phases 2–5 are on the development branch `claude/serene-lamport-rdmohw`. Not y
 | 3 | Indicator pipeline (World Bank, UNDP) with source/year/status | ✅ Done |
 | 4 | Country side panel | ✅ Done |
 | 5 | Combined filters, reset, counts, active-filter summary | ✅ Done |
-| 6 | Complete classification of all entities (owner review) | Next |
+| 6 | Complete classification of all entities (owner review) | 🔍 In review |
 | 7 | Expanded profile, sector charts, methodology page | Planned |
 | 8 | Responsiveness, accessibility, performance, production release | Planned |
 
@@ -203,6 +204,33 @@ Phases 2–5 are on the development branch `claude/serene-lamport-rdmohw`. Not y
   so the pointer landed on another archetype after a click (chips moved to the
   bottom of the panel); map controls were hidden behind the country panel.
 
+### 2026-12-21 — Phase 6: Classification of all entities
+
+**Done**
+- Owner decisions (MASTER_SPEC v1.2): archetype 04 is now *Tourism-Dependent
+  Economy* (small non-island economies included) and archetype 11 is *Aid- and
+  Remittance-Dependent Economy*; IDs renamed to `tourism-dependent` and
+  `aid-remittance-dependent`.
+- Evidence table for every entity (`npm run data:evidence`,
+  `docs/reviews/classification-evidence.csv`): 13 World Bank indicators tied
+  to the archetype criteria, income groups and Factbook export commodities.
+- 208 new analytical records (`provisional`): 195 classified and 13
+  documented as *Unclassified* with the reason (uninhabited territories,
+  Antarctica, entities without separate sourced data). Every entity now has a
+  record; the panel shows the reason for unclassified ones.
+- Review document with the 58 judgement calls and their alternatives:
+  `docs/reviews/PHASE6_CLASSIFICATION_REVIEW.md`.
+- `data:check` now validates unclassified records and reports classified,
+  provisional and unclassified counts.
+
+**Verification**
+- `data:check` ✅ (242 entities, 229 classified, 195 provisional, 13
+  unclassified), `typecheck` ✅ `lint` ✅ `test` ✅ `build` ✅.
+- Headless Chromium: legend counts add up to 242; panels of Montserrat and
+  Antarctica show the unclassified reason; Andorra and Macau show the widened
+  archetype 04; El Salvador shows archetype 11; filter by archetype 11 → 41
+  entities; no console errors.
+
 ## Known issues
 
 - Vercel project not yet created (requires the owner's account).
@@ -210,13 +238,10 @@ Phases 2–5 are on the development branch `claude/serene-lamport-rdmohw`. Not y
   the map (the explore panel can be hidden); a compact layout is planned for
   Phase 8 (phones: bottom sheet).
 - Main exports and imports are not yet sourced (planned for Phase 7).
-- Only 34 of 242 entities have analytical classifications; the rest are
-  *Unclassified* until Phase 6.
+- 195 classifications are provisional until the owner's review.
 - Regime forms (one-party, military-led, ruling monarchy) come only from the
   Factbook's wording; e.g. the military governments of the Sahel are not yet
-  tagged. Analytical tags will be added in Phase 6.
-- Economic system and productive structure filters only reach the 34
-  classified entities until Phase 6.
+  tagged. Analytical regime-form tags are not yet added.
 - Filters are not yet kept in the URL (a shareable link of a filtered view is a
   candidate for Phase 8).
 - Automated browser checks live in a scratch script; a committed Playwright

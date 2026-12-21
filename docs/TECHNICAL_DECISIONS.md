@@ -250,3 +250,72 @@ the reasoning. Newest entries at the bottom.
 - Archetype IDs were renamed together with the owner's renaming of archetypes
   04 and 11 (v1.2), so IDs keep describing their content.
 
+
+## TD-020 — Core and profile data files; profile data read on the server only
+
+- **Decision:** the indicator pipeline writes two files. `indicators.json`
+  keeps the 8 core indicators the map, filters and side panel need (≈ 280 KB,
+  bundled into the browser's JavaScript as before). `profile-indicators.json`
+  (19 indicators, ≈ 660 KB) and `trade/trade.json` (Factbook trade lists,
+  ≈ 280 KB) are read only by `src/lib/data/profileData.ts`, which starts with
+  `import "server-only"`: the build fails if a Client Component imports it.
+  Profile pages are Server Components, so these files never reach the browser;
+  each page receives only its own country's values in its HTML.
+- Values are rounded by the pipeline (whole numbers from 1,000 up, otherwise
+  4 decimals) to keep the files small; the rounding is far below what the
+  interface displays.
+- **Alternatives:** one file for everything (the map page would ship ≈ 1 MB
+  more JavaScript); an API route per country (an extra request and server code
+  for data that never changes between builds).
+
+## TD-021 — Full profile route: pre-rendered pages, URL data inside Suspense
+
+- **Decision:** `/country/[id]` pre-renders all 242 profiles at build time
+  (`generateStaticParams`). The page shell — navigation and table of contents —
+  is identical for every country; the content reads `params` inside a
+  `<Suspense>` boundary (`CountryProfile`). With Partial Prefetching, Next.js
+  prefetches the shell once and reuses it for every profile link, so opening a
+  profile is instant (the Next.js "instant navigation" insight asked for this).
+- **Trade-off:** an unknown id calls `notFound()` after streaming may have
+  begun. In production a browser request gets a real 404; a client that does not
+  ask for HTML can get status 200 with the not-found page, which Next.js marks
+  `noindex`. Acceptable: every valid id is pre-rendered, so only mistyped
+  addresses are affected.
+- Charts use **Recharts** (MASTER_SPEC stack) for the two share charts (sector
+  value added, export composition): horizontal bars, one hue, values written at
+  the bar ends, hover tooltips with the definition, and a hidden table for screen
+  readers. Simple partner-share bars stay plain CSS, like the side panel's sector
+  bars, because they need no axis or tooltip.
+
+## TD-022 — Structural strengths and vulnerabilities from configured rules
+
+- **Decision (owner, Phase 7):** strengths and vulnerabilities are generated
+  from sourced indicators by fixed, documented rules (`src/config/structuralNotes.ts`),
+  evaluated by a pure, unit-tested function (`src/lib/profile/structuralNotes.ts`).
+  A note appears only when every value it reads is available (summed values
+  must share one year), and it shows value, year, source and threshold. The
+  methodology page lists every rule from the same configuration. Historical
+  context is shown as *planned* and will be written by region with owner review.
+- **Alternatives:** hand-written notes per country (slow, and hard to keep
+  consistent and sourced); generated prose (would mix analysis with data and is
+  harder to audit).
+- Known limitation: SITC counts cut diamonds as manufactures. The
+  "manufacturing export base" rule also requires manufacturing ≥ 10 % of GDP,
+  which removes Botswana; the Central African Republic still qualifies on the
+  World Bank's own figures and shows the values that triggered the note.
+
+## TD-023 — Selected entity kept in the address bar
+
+- **Decision:** the selection is mirrored to `/?country=ISO3` with
+  `history.replaceState` (`useSelectionInUrl`). The URL is read after the first
+  render, so server and browser HTML match. A selection becomes a shareable
+  link, and both the profile's *Back to map* link and the browser's Back button
+  return to the map with the same country open.
+- **Related fix:** when Next.js hides the map page and shows it again (React
+  `<Activity>`), the MapLibre map is removed and re-created while React state
+  survives. The map effects therefore wait for the specific map instance that
+  finished loading (`readyMap`), not for a shared "ready" flag; the old flag
+  produced *Style is not done loading* errors after returning to the map.
+- **Alternatives:** `useSearchParams` (needs a Suspense boundary around the
+  whole explorer under Cache Components, for no gain); pushing a history entry
+  per selection (Back would step through every country clicked).

@@ -24,6 +24,7 @@ each one as utility classes (`bg-ocean`, `text-ink-muted`, `border-line`…).
 | `ink-muted` / `ink-faint` | `#a19d93` / `#6d6a63` | Secondary / tertiary text |
 | `land` | `#27303a` | Land with no classification |
 | `accent` | `#c9a96e` | Selection, focus (muted brass) |
+| `data` | `#b8924a` | Single-series chart marks (deeper brass; passes the lightness, chroma and contrast checks on `surface`) |
 
 ### Archetype colors
 
@@ -73,3 +74,28 @@ Fonts are self-hosted at build time through `next/font`.
 - Filtered-out entities fade to the dimmed opacity; selection and hover still
   work on them.
 
+
+## Full country profile
+
+- A reading page, not a dashboard: one column of sections up to the full
+  width of `max-w-6xl`, a sticky table of contents on the left (≥ 1024 px),
+  serif section titles, hairline rules between sections.
+- Headline numbers use large serif figures with the year and source in
+  `ink-faint` below; secondary numbers use the same list as the side panel.
+- **Charts** (Recharts): horizontal bars for shares, one series in the `data`
+  hue, bars at most 14 px thick with a 4 px rounded end, category names on the
+  axis and the value written at the bar end (no legend for a single series, no
+  gridlines). Hovering a bar shows its definition. Each chart has a
+  visually hidden table with the same numbers.
+- Strengths and vulnerabilities are two columns, each marked by an icon and a
+  heading (never color alone); each note's evidence line gives value, year,
+  source and threshold.
+- Planned content (Historical Context) is labelled *planned* and written in
+  italic `ink-faint`, like missing data.
+
+## Methodology page
+
+Generated from the configuration (`src/config/`): archetypes with color,
+criteria, examples and counts; the three dimensions; every indicator with its
+source series; every structural-note rule. Nothing on it is typed by hand
+twice, so it cannot drift from the implementation.

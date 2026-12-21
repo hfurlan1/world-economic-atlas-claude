@@ -7,7 +7,7 @@
  * src/config/taxonomy.ts and src/config/dimensions.ts.
  */
 import type { ArchetypeId, PrimaryArchetype } from "@/config/taxonomy";
-import type { IndicatorId } from "@/config/indicators";
+import type { IndicatorId, ProfileIndicatorId } from "@/config/indicators";
 import type {
   EconomicSystemId,
   InstitutionalStructureId,
@@ -122,4 +122,22 @@ export type EntityProfile = {
   /** Null when the entity has not been classified yet. */
   analytical: AnalyticalClassification | null;
   indicators: EntityIndicators;
+};
+
+/** Core plus profile indicators of one entity (profile pages only). */
+export type FullIndicators = EntityIndicators & Record<ProfileIndicatorId, IndicatorValue>;
+
+/** One trading partner and its share of the entity's exports or imports (null when the source gives no share). */
+export type TradePartner = { name: string; share: number | null };
+
+/** A list from the CIA World Factbook. `year` is null when the source does not date it. */
+export type TradeList<Item> = { items: Item[]; year: number | null; status: DataStatus };
+
+/** Main traded goods and partners (MASTER_SPEC §10, economic overview). */
+export type TradeProfile = {
+  exportCommodities: TradeList<string>;
+  exportPartners: TradeList<TradePartner>;
+  importCommodities: TradeList<string>;
+  importPartners: TradeList<TradePartner>;
+  source: SourceId;
 };

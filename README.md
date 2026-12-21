@@ -4,7 +4,7 @@ An interactive educational and analytical atlas of the world's economic
 archetypes, political systems, productive structures and development
 indicators. The map is the interface; the economy is the subject.
 
-> Status: **Phase 6 — Classification of all entities**. See
+> Status: **Phase 7 — Expanded profile, charts and methodology**. See
 > [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
 
 ## Technology stack
@@ -16,7 +16,7 @@ indicators. The map is the interface; the economy is the subject.
 | [TypeScript](https://www.typescriptlang.org/) | Typed data schemas for countries, classifications and indicators |
 | [Tailwind CSS 4](https://tailwindcss.com/) | Styling through centralized design tokens (`src/app/globals.css`) |
 | [MapLibre GL JS](https://maplibre.org/) | Interactive world map |
-| [Recharts](https://recharts.org/) | Indicator charts *(Phase 7)* |
+| [Recharts](https://recharts.org/) | Indicator charts on the full country profile (sector value added, export composition) |
 | [Lucide React](https://lucide.dev/) | Icons |
 | [Vercel](https://vercel.com/) | Hosting and deployment |
 
@@ -58,7 +58,7 @@ automatically when a source file changes. Stop the server with `Ctrl+C`.
 |---|---|
 | `npm run typecheck` | TypeScript types across the whole project |
 | `npm run lint` | Code quality rules (ESLint) |
-| `npm test` | Unit tests of the filter logic (Node.js built-in test runner, needs Node.js 22.6+) |
+| `npm test` | Unit tests of the filter logic and the structural-note rules (Node.js built-in test runner, needs Node.js 22.6+) |
 | `npm run build` | Full production build — must pass before deploying |
 | `npm start` | Serves the production build locally (after `npm run build`) |
 
@@ -69,6 +69,7 @@ automatically when a source file changes. Stop the server with `Ctrl+C`.
 | `npm run data:geo` | Rebuilds the map boundary files from Natural Earth (only needed when updating boundaries; outputs are committed) |
 | `npm run data:registry` | Rebuilds the entity registry and the sourced political classifications (UN M49, CIA World Factbook, V-Dem). Needs Python 3 and `pip install -r scripts/requirements.txt` |
 | `npm run data:indicators` | Rebuilds the indicator snapshot (World Bank, UNDP, IMF). Add `-- --refresh` to download the latest data again. Needs Python 3 |
+| `npm run data:trade` | Rebuilds the main export/import goods and partners from the pinned CIA World Factbook snapshot. Needs Python 3 |
 | `npm run data:evidence` | Rebuilds the classification evidence table (`docs/reviews/classification-evidence.csv`) from the World Bank and the Factbook. Needs Python 3 |
 | `npm run data:check` | Checks every data file against the taxonomy and vocabularies — run it after editing any classification (needs Node.js 22.6+) |
 
@@ -76,25 +77,29 @@ automatically when a source file changes. Stop the server with `Ctrl+C`.
 
 ```
 src/
-  app/              Pages and routes (Next.js App Router)
+  app/              Pages and routes (Next.js App Router): map, /country/[id], /about
   components/
     atlas/          Explorer state: connects the map with the panels
     explore/        Explore panel: search, filters, legend, active-filter summary
     layout/         Navigation and page frame
     map/            World map, controls, tooltip, loading/error states
+    methodology/    Methodology page sections, rendered from the configuration
     panel/          Country side panel and its sections
-  config/           Taxonomy (archetypes, colors), classification vocabularies, sources
+    profile/        Full country profile: sections, charts (Recharts), trade lists, structural notes
+  config/           Taxonomy (archetypes, colors), vocabularies, indicators, structural-note rules, sources
   types/            TypeScript data types (the data "contract")
   lib/
-    data/           Data access layer: the only module that reads data files
+    data/           Data access layer: the only modules that read data files (profileData is server-only)
     filters/        Filter rules and faceted counts (pure functions, unit-tested)
     geo/            Access to the generated boundary index
     map/            Map style, colors, camera rules, MapLibre setup
+    profile/        Structural-note evaluation (pure functions, unit-tested)
   data/
     geo/            Generated boundary index
     entities/       Entity registry (generated)
     classifications/ Institutional (generated) and analytical (hand-edited) classifications
-    indicators/     Indicator snapshot (generated)
+    indicators/     Indicator snapshot: core (map) and profile files (generated)
+    trade/          Main export/import goods and partners (generated)
 public/
   data/geo/         Generated boundary and label files (committed)
   fonts/glyphs/     Map label fonts

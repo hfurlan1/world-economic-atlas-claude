@@ -26,7 +26,11 @@ type EntitiesFile = { meta: { entityCount: number }; entities: Record<EntityId, 
 type InstitutionalFile = { entities: Record<EntityId, InstitutionalClassification> };
 type AnalyticalFile = { entities: Record<EntityId, AnalyticalClassification> };
 type IndicatorsFile = {
-  meta: { worldBank: { lastUpdated: string }; yearRange: [number, number] };
+  meta: {
+    worldBank: { lastUpdated: string; codes: Record<string, string> };
+    imf: { codes: Record<string, string> };
+    yearRange: [number, number];
+  };
   entities: Record<EntityId, EntityIndicators>;
 };
 
@@ -46,6 +50,15 @@ export const classificationsUpdatedOn: string | null =
     .filter((date): date is string => Boolean(date))
     .sort()
     .at(-1) ?? null;
+
+/** World Bank WDI series code of each indicator (HDI comes from UNDP and has none). */
+export const worldBankCodes: Readonly<Record<string, string>> = indicatorsFile.meta.worldBank.codes;
+
+/** IMF WEO series used where the World Bank has no recent value. */
+export const imfFallbackCodes: Readonly<Record<string, string>> = indicatorsFile.meta.imf.codes;
+
+/** Earliest and latest reference years accepted for indicator values. */
+export const indicatorYearRange = indicatorsFile.meta.yearRange;
 
 /** Most recent year the indicator snapshot covers. */
 export const latestIndicatorYear = indicatorsFile.meta.yearRange[1];

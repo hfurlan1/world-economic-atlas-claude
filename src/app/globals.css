@@ -25,6 +25,9 @@
   --color-land: #27303a;
   --color-accent: #c9a96e;
 
+  /* Single-series chart marks (a deeper brass; validated for lightness, chroma and contrast on surface) */
+  --color-data: #b8924a;
+
   /* Typography */
   --font-serif: var(--font-source-serif), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;

@@ -12,6 +12,7 @@ import { MapTooltip } from "@/components/map/MapTooltip";
 import type { MapHover } from "@/components/map/WorldMap";
 import { ExplorePanel } from "@/components/explore/ExplorePanel";
 import { CountryPanel } from "@/components/panel/CountryPanel";
+import { useSelectionInUrl } from "./useSelectionInUrl";
 
 const FILTERABLE_ENTITIES = getFilterableEntities();
 
@@ -20,7 +21,7 @@ const FILTERABLE_ENTITIES = getFilterableEntities();
  * highlighted archetype) and connects the map with the panels around it.
  */
 export function AtlasExplorer() {
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [selectedId, setSelectedId] = useSelectionInUrl();
   const [hover, setHover] = useState<MapHover | null>(null);
   const [highlightedArchetype, setHighlightedArchetype] = useState<PrimaryArchetype | null>(null);
   const [filters, setFilters] = useState<FilterState>(EMPTY_FILTERS);

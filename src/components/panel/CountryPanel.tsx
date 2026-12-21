@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Link from "next/link";
 import { Maximize2, X } from "lucide-react";
 import { MAIN_INDICATORS } from "@/config/indicators";
 import { SIDE_PANEL_WIDTH } from "@/config/layout";
@@ -68,16 +69,14 @@ export function CountryPanel({ entityId, onSelect, onClose }: CountryPanelProps)
 
       <footer className="flex items-center justify-between gap-3 border-t border-line px-5 py-3">
         <p className="text-[10px] leading-snug text-ink-faint">Indicators: World Bank release {indicatorsUpdatedOn}</p>
-        <button
-          type="button"
-          disabled
-          title="The full-screen country profile is planned for a future release"
-          className="flex shrink-0 cursor-not-allowed items-center gap-1.5 text-xs text-ink-faint"
+        <Link
+          href={`/country/${entity.id}`}
+          data-testid="full-profile-link"
+          className="flex shrink-0 items-center gap-1.5 rounded-sm text-xs text-ink-muted transition-colors hover:text-ink focus-visible:outline focus-visible:outline-1 focus-visible:outline-accent"
         >
           <Maximize2 className="h-3.5 w-3.5" strokeWidth={1.5} aria-hidden="true" />
           Full profile
-          <span className="text-[9px] tracking-widest uppercase">soon</span>
-        </button>
+        </Link>
       </footer>
     </aside>
   );

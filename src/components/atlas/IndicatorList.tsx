@@ -1,14 +1,14 @@
 import { History } from "lucide-react";
-import { INDICATORS, type IndicatorId } from "@/config/indicators";
+import { getIndicatorDefinition, type AnyIndicatorId } from "@/config/indicators";
 import { getSource } from "@/config/sources";
 import { latestIndicatorYear } from "@/lib/data/atlasData";
 import { isOlderData } from "@/lib/format/entity";
 import { formatIndicatorValue } from "@/lib/format/indicators";
-import type { EntityIndicators } from "@/types/atlas";
+import type { IndicatorValue } from "@/types/atlas";
 
 type IndicatorListProps = {
-  indicators: EntityIndicators;
-  ids: IndicatorId[];
+  indicators: Partial<Record<AnyIndicatorId, IndicatorValue>>;
+  ids: AnyIndicatorId[];
 };
 
 /**
@@ -21,8 +21,9 @@ export function IndicatorList({ indicators, ids }: IndicatorListProps) {
   return (
     <dl className="divide-y divide-line" data-testid="indicator-list">
       {ids.map((id) => {
-        const definition = INDICATORS[id];
+        const definition = getIndicatorDefinition(id);
         const item = indicators[id];
+        if (!item) return null;
         const available = item.status === "available";
         const source = getSource(item.source);
         const older = available && isOlderData(item.year, latestIndicatorYear);

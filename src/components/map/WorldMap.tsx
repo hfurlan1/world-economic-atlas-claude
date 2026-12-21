@@ -57,6 +57,11 @@ export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHo
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const [status, setStatus] = useState<LoadStatus>(() => (supportsWebGL() ? "loading" : "error"));
+  // The map instance that has finished its first render. Kept per instance, not as a flag:
+  // when Next.js hides this page and shows it again (React <Activity>), the map is removed
+  // and re-created while the rest of the state survives, and a stale "ready" flag would let
+  // the effects below touch a map whose style has not loaded yet.
+  const [readyMap, setReadyMap] = useState<MapLibreMap | null>(null);
 
   // Keep the latest callbacks and insets in refs so the map is created only once
   // and the camera does not move again when only the panels change.
@@ -142,6 +147,7 @@ export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHo
     map.once("idle", () => {
       isReady = true;
       setStatus((current) => (current === "error" ? current : "ready"));
+      setReadyMap(map);
     });
     map.on("error", (event) => {
       console.error("Map error:", event.error);
@@ -162,8 +168,8 @@ export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHo
 
   // 2. Reflect the selected entity: highlight it and move the camera to it.
   useEffect(() => {
-    const map = mapRef.current;
-    if (!map || !selectedId || status !== "ready") return;
+    const map = readyMap;
+    if (!map || map !== mapRef.current || !selectedId) return;
     setEntityState(map, selectedId, { selected: true });
     const entry = getBoundary(selectedId);
     if (entry) {
@@ -173,16 +179,16 @@ export default function WorldMap({ selectedId, dimmedIds, insets, onSelect, onHo
     return () => {
       if (mapRef.current) setEntityState(mapRef.current, selectedId, { selected: false });
     };
-  }, [selectedId, status]);
+  }, [selectedId, readyMap]);
 
   // 3. Fade out entities outside the active filters / highlighted archetype.
   useEffect(() => {
-    const map = mapRef.current;
-    if (!map || status !== "ready") return;
+    const map = readyMap;
+    if (!map || map !== mapRef.current) return;
     for (const entity of getAllEntities()) {
       setEntityState(map, entity.id, { dimmed: dimmedIds.has(entity.id) });
     }
-  }, [dimmedIds, status]);
+  }, [dimmedIds, readyMap]);
 
   // 4. Escape clears the selection.
   useEffect(() => {

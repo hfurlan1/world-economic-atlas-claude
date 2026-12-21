@@ -152,6 +152,38 @@ Method:
    The owner reviewed them and approved all 208 classifications as proposed on
    2026-12-21.
 
+## Structural strengths and vulnerabilities (Phase 7)
+
+Owner decision (2026-12-21): the full profile's *Structural Strengths and
+Vulnerabilities* are **generated from data**, not written by hand. Each rule
+reads sourced indicators and fires above or below a fixed threshold; a note
+always shows the value, year, source and threshold that produced it. Rules live
+in `src/config/structuralNotes.ts` and are listed on the methodology page.
+
+| Kind | Note | Rule |
+|---|---|---|
+| Strength | Very high human development | HDI ≥ 0.800 (UNDP tier) |
+| Strength | Long life expectancy | ≥ 80 years |
+| Strength | Manufacturing export base | manufactures ≥ 70 % of merchandise exports **and** manufacturing ≥ 10 % of GDP |
+| Strength | High-technology exports | ≥ 25 % of manufactured exports |
+| Strength | Diversified merchandise exports | each of the five product groups < 40 % |
+| Vulnerability | Concentration in fuels / ores and metals | ≥ 50 % of merchandise exports |
+| Vulnerability | Concentration in agricultural goods | food + agricultural raw materials ≥ 60 % |
+| Vulnerability | Dependence on natural resource rents | ≥ 20 % of GDP |
+| Vulnerability | Dependence on international tourism | receipts ≥ 40 % of total exports |
+| Vulnerability | Dependence on remittances | ≥ 10 % of GDP |
+| Vulnerability | Dependence on development aid | ≥ 10 % of GNI |
+| Vulnerability | High inflation / high unemployment | ≥ 15 % |
+| Vulnerability | Low human development | HDI < 0.550 (UNDP tier) |
+| Vulnerability | Short life expectancy | < 60 years |
+
+Except for the UNDP tiers, thresholds are project conventions. The notes flag
+features; they do not rate economies and they do not change classifications.
+On the current data, 201 of 242 entities get at least one note.
+
+The *Historical Context* section is planned: concise summaries will be written
+region by region and reviewed by the owner before publication.
+
 ## Colors
 
 Eleven muted hues stepped for the dark map (OKLCH lightness 0.50–0.69,

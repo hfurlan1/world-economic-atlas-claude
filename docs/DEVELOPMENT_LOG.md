@@ -2,9 +2,9 @@
 
 ## Current status
 
-**Phase 6 — Classification of all entities: complete** (all 242 records
-reviewed by the owner). Phases 0–1 are on `main` on
-GitHub; Phases 2–6 are on the development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
+**Phase 7 — Expanded profile, charts and methodology: complete** (awaiting
+owner review). Phases 0–1 are on `main` on GitHub; Phases 2–7 are on the
+development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 
 ## Phase plan
 
@@ -17,8 +17,8 @@ GitHub; Phases 2–6 are on the development branch `claude/serene-lamport-rdmohw
 | 4 | Country side panel | ✅ Done |
 | 5 | Combined filters, reset, counts, active-filter summary | ✅ Done |
 | 6 | Complete classification of all entities (owner review) | ✅ Done |
-| 7 | Expanded profile, sector charts, methodology page | Next |
-| 8 | Responsiveness, accessibility, performance, production release | Planned |
+| 7 | Expanded profile, sector charts, methodology page | ✅ Done |
+| 8 | Responsiveness, accessibility, performance, production release | Next |
 
 ## Milestones
 
@@ -234,13 +234,59 @@ GitHub; Phases 2–6 are on the development branch `claude/serene-lamport-rdmohw
   archetype 04; El Salvador shows archetype 11; filter by archetype 11 → 41
   entities; no console errors.
 
+### 2026-12-21 — Phase 7: Expanded profile, charts and methodology
+
+**Done**
+- Owner decision: strengths and vulnerabilities are generated from data with
+  transparent rules; Historical Context is shown as *planned* and will be
+  written by region with owner review (TD-022).
+- Data: 19 more World Bank indicators (demography, prices and jobs,
+  manufacturing, trade openness and composition, remittances, FDI, aid,
+  resource rents, tourism, high-tech exports) in a server-only
+  `profile-indicators.json` (TD-020); main export/import goods and partners
+  from the CIA World Factbook (`npm run data:trade`, `trade.json`).
+  `data:check` validates both, with ranges defined in `src/config/indicators.ts`.
+- Full profile at `/country/[id]` for all 242 entities, pre-rendered at build
+  time, with the eight MASTER_SPEC sections, a table of contents, Recharts bar
+  charts (sector value added, export composition) and partner-share bars
+  (TD-021). The side panel's *Full profile* button now opens it.
+- 16 structural-note rules (`src/config/structuralNotes.ts`) with 8 unit tests;
+  each note shows value, year, source and threshold.
+- Methodology page (`/about`) generated from the configuration: three kinds of
+  information, the dimensions, the archetypes with criteria and counts, every
+  indicator with its source series, every structural rule, sources, limitations.
+- The selected country is kept in the URL (`/?country=CHL`): shareable, and
+  *Back to map* / the browser's Back button return with it selected (TD-023).
+- Fixed: returning to the map by client navigation raised *Style is not done
+  loading* (map effects now wait for the re-created map instance).
+
+**Verification**
+- `data:check` ✅ (8 core + 19 profile indicators, trade profiles),
+  `test` ✅ (17), `typecheck` ✅ `lint` ✅ `build` ✅ (248 static pages,
+  242 profiles). Profile data is absent from the browser bundles.
+- Headless Chromium, dev and production, 1440×900 and 1024×768: Brazil,
+  Nigeria, Greenland, Montserrat and Antarctica profiles render all 8 sections;
+  charts show 8 bars where data exists and a *Data unavailable* message
+  otherwise; tooltip shows the definition; Nigeria lists fuels, inflation and
+  life expectancy as vulnerabilities; unknown id → not-found page (404 in
+  production); map → profile → back keeps Chile selected; `/?country=JPN`
+  opens Japan; Greenland's profile links to Denmark's; methodology lists 12
+  archetype entries, 27 indicators, 16 rules; filter regression checks pass;
+  no console errors.
+
 ## Known issues
 
 - Vercel project not yet created (requires the owner's account).
 - On tablets the explore panel and the country panel together cover much of
   the map (the explore panel can be hidden); a compact layout is planned for
   Phase 8 (phones: bottom sheet).
-- Main exports and imports are not yet sourced (planned for Phase 7).
+- The side panel does not list main exports and imports; they are on the full
+  profile (keeping the trade file out of the map's JavaScript, TD-020).
+- Historical Context is a planned section (to be written by region and reviewed
+  by the owner).
+- In development, and for non-browser clients, an unknown profile id returns
+  status 200 with the not-found page (noindex); browsers get 404 in production
+  (TD-021).
 - Regime forms (one-party, military-led, ruling monarchy) come only from the
   Factbook's wording; e.g. the military governments of the Sahel are not yet
   tagged. Analytical regime-form tags are not yet added.

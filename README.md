@@ -124,8 +124,10 @@ See [docs/TECHNICAL_DECISIONS.md](docs/TECHNICAL_DECISIONS.md) for the reasoning
 
 ## Deployment
 
-The project deploys to [Vercel](https://vercel.com/) with no configuration
-file, no environment variables and no API keys:
+The project deploys to [Vercel](https://vercel.com/) with no environment
+variables and no API keys. `vercel.json` only states that the repository is a
+single Next.js app (the Python files in `scripts/` build the data offline and
+are not a service):
 
 1. Sign in to Vercel with the GitHub account that owns the repository.
 2. **Add New… → Project**, choose `world-economic-atlas-claude`, keep the

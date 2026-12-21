@@ -377,3 +377,13 @@ MapLibre itself (WebGL rendering, ≈ 260 KB of the 480 KB of compressed
 JavaScript); the profile's is the React runtime and Recharts. No change was
 judged worth its complexity now; candidates if needed: loading the charts only
 when scrolled into view, and simplifying boundary geometry further.
+
+## TD-028 — `vercel.json` declares a single Next.js project
+
+- **Decision:** a minimal `vercel.json` (`"framework": "nextjs"`) states that the
+  repository is one Next.js application. On import, Vercel suggested a
+  multi-service project because `scripts/` contains Python; those scripts only
+  generate the committed data files offline and are never called by the site.
+- **Alternatives:** Vercel "services" with a Python service (would deploy code
+  that has no runtime role); moving the scripts out of the repository (they
+  document how every data file was made).

@@ -22,6 +22,7 @@ import {
   REGIME_TYPES,
 } from "../../src/config/dimensions.ts";
 import { SOURCES } from "../../src/config/sources.ts";
+import { INDICATOR_IDS, SECTOR_INDICATORS } from "../../src/config/indicators.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = async (relative) => JSON.parse(await readFile(path.join(ROOT, relative), "utf8"));
@@ -39,6 +40,9 @@ const boundaries = (await readJson("src/data/geo/boundary-index.json")).entities
 const entities = (await readJson("src/data/entities/entities.json")).entities;
 const institutional = (await readJson("src/data/classifications/institutional.json")).entities;
 const analytical = (await readJson("src/data/classifications/analytical.json")).entities;
+const indicatorsFile = await readJson("src/data/indicators/indicators.json");
+const indicators = indicatorsFile.entities;
+const [minYear, maxYear] = indicatorsFile.meta.yearRange;
 
 // Registry ↔ map
 for (const id of Object.keys(boundaries)) check(id in entities, `${id}: on the map but missing from entities.json`);
@@ -90,6 +94,42 @@ for (const [id, c] of Object.entries(analytical)) {
   check(DATE.test(c.reviewDate), `${id}: invalid review date`);
 }
 
+// Indicators: every value has value + year + source, or is explicitly unavailable
+const RANGES = {
+  population: [0, 2e9],
+  gdp: [0, 5e13],
+  gdpPerCapita: [0, 1e6],
+  hdi: [0, 1],
+  gdpGrowth: [-60, 100],
+  agricultureShare: [0, 100],
+  industryShare: [0, 100],
+  servicesShare: [0, 100],
+};
+for (const id of Object.keys(entities)) {
+  const record = indicators[id];
+  if (!record) {
+    problems.push(`${id}: missing indicators`);
+    continue;
+  }
+  for (const name of INDICATOR_IDS) {
+    const v = record[name];
+    if (!v) {
+      problems.push(`${id}.${name}: missing`);
+      continue;
+    }
+    if (v.status === "available") {
+      const [low, high] = RANGES[name];
+      check(typeof v.value === "number" && v.value >= low && v.value <= high, `${id}.${name}: value ${v.value} out of range`);
+      check(Number.isInteger(v.year) && v.year >= minYear && v.year <= maxYear, `${id}.${name}: invalid year ${v.year}`);
+      check(v.source in SOURCES, `${id}.${name}: unknown source "${v.source}"`);
+    } else {
+      check(v.status === "unavailable" && v.value === null && v.year === null && v.source === null, `${id}.${name}: invalid unavailable value`);
+    }
+  }
+  const sectorYears = new Set(SECTOR_INDICATORS.map((name) => record[name]?.year));
+  check(sectorYears.size === 1, `${id}: sector shares from different years`);
+}
+
 // Taxonomy configuration
 const colors = new Set();
 for (const archetype of Object.values(ARCHETYPES)) {
@@ -108,5 +148,5 @@ if (problems.length > 0) {
 }
 console.log(
   `✓ Data OK: ${Object.keys(entities).length} entities, ${Object.keys(analytical).length} with analytical classifications, ` +
-    `${ARCHETYPE_IDS.length} archetypes`,
+    `${ARCHETYPE_IDS.length} archetypes, ${INDICATOR_IDS.length} indicators`,
 );

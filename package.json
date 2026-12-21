@@ -12,7 +12,8 @@
     "predev": "node scripts/copy-maplibre-worker.mjs",
     "prebuild": "node scripts/copy-maplibre-worker.mjs",
     "data:registry": "python3 scripts/data/build_registry.py",
-    "data:check": "node --experimental-strip-types --no-warnings scripts/data/check-data.mjs"
+    "data:check": "node --experimental-strip-types --no-warnings scripts/data/check-data.mjs",
+    "data:indicators": "python3 scripts/data/build_indicators.py"
   },
   "dependencies": {
     "lucide-react": "^1.94.0",

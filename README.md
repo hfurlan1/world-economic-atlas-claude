@@ -4,7 +4,7 @@ An interactive educational and analytical atlas of the world's economic
 archetypes, political systems, productive structures and development
 indicators. The map is the interface; the economy is the subject.
 
-> Status: **Phase 2 — Data model and taxonomy**. See
+> Status: **Phase 3 — Indicator pipeline**. See
 > [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
 
 ## Technology stack
@@ -67,6 +67,7 @@ automatically when a source file changes. Stop the server with `Ctrl+C`.
 |---|---|
 | `npm run data:geo` | Rebuilds the map boundary files from Natural Earth (only needed when updating boundaries; outputs are committed) |
 | `npm run data:registry` | Rebuilds the entity registry and the sourced political classifications (UN M49, CIA World Factbook, V-Dem). Needs Python 3 and `pip install -r scripts/requirements.txt` |
+| `npm run data:indicators` | Rebuilds the indicator snapshot (World Bank, UNDP, IMF). Add `-- --refresh` to download the latest data again. Needs Python 3 |
 | `npm run data:check` | Checks every data file against the taxonomy and vocabularies — run it after editing any classification (needs Node.js 22.6+) |
 
 ## Project structure
@@ -88,6 +89,7 @@ src/
     geo/            Generated boundary index
     entities/       Entity registry (generated)
     classifications/ Institutional (generated) and analytical (hand-edited) classifications
+    indicators/     Indicator snapshot (generated)
 public/
   data/geo/         Generated boundary and label files (committed)
   fonts/glyphs/     Map label fonts

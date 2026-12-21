@@ -72,13 +72,52 @@ review date. Phase 2 pilot: 34 entities, reviewed and approved by the owner on 2
 Noto Sans Regular / Medium glyphs (SIL Open Font License) from
 protomaps/basemaps-assets, in `public/fonts/glyphs/` with the license file.
 
-## Planned sources
+### Quantitative indicators
 
-| Source | Use | Access |
-|---|---|---|
-| [World Bank Open Data](https://data.worldbank.org/) | Population, GDP, GDP per capita, GDP growth, sector shares | Public API (`api.worldbank.org`), no key |
-| [UNDP HDR](https://hdr.undp.org/data-center) | Human Development Index | Public CSV download |
-| [IMF](https://www.imf.org/en/Data) | Macroeconomic fallback / outlook | Public DataMapper API, no key |
+Built by `npm run data:indicators` → `scripts/data/build_indicators.py`
+(Python standard library only). Output: `src/data/indicators/indicators.json`.
+
+| Indicator | Source | Code | Unit |
+|---|---|---|---|
+| Population | World Bank WDI | `SP.POP.TOTL` | people |
+| Nominal GDP | World Bank WDI | `NY.GDP.MKTP.CD` | current US$ |
+| GDP per capita | World Bank WDI | `NY.GDP.PCAP.CD` | current US$ |
+| GDP growth | World Bank WDI | `NY.GDP.MKTP.KD.ZG` | annual %, constant prices |
+| Agriculture / industry / services share of GDP | World Bank WDI | `NV.AGR.TOTL.ZS`, `NV.IND.TOTL.ZS`, `NV.SRV.TOTL.ZS` | % of GDP (value added) |
+| Human Development Index | UNDP, Human Development Report 2026 (composite indices time series) | `hdi_YYYY` | index 0–1 |
+| Fallback for population, GDP, GDP per capita, growth | IMF World Economic Outlook (DataMapper API) | `LP`, `NGDPD`, `NGDPDPC`, `NGDP_RPCH` | converted to the units above |
+
+Snapshot used: World Bank WDI updated **2026-12-16**; HDR 2026 (HDI up to 2025).
+
+**Rules**
+
+- **Latest year per indicator**, searched from 2015 to 2025. Values older
+  than 2015 are treated as unavailable. Each value keeps its own year, so a
+  country may show 2025 population and 2018 GDP (e.g. Yemen) — the year is
+  always displayed.
+- **Sector shares** come from the latest year in which all three are
+  reported, so they describe one economy at one time. They do **not** sum to
+  100 %: World Bank value added excludes net taxes on products.
+- **IMF fallback** only when the World Bank has no value since 2015 (currently
+  Taiwan, Eritrea, Liechtenstein for some indicators), using years up to 2024
+  only, because recent WEO years can be projections. The value is labelled
+  with the IMF as its source and a note.
+- No value is interpolated, estimated or copied from another entity.
+  Entities without an ISO code (Northern Cyprus, Somaliland, Ashmore and
+  Cartier, Christmas and Cocos Islands) show *Data unavailable*.
+
+**Coverage (242 entities):** population 217, GDP 214, GDP per capita 214,
+growth 214, sector shares 200, HDI 193. North Korea has population only;
+Vatican City has no data.
+
+**Terms:** World Bank data is published under CC BY 4.0. UNDP HDR and IMF
+data may be reused with attribution under their terms of use. Each value in
+the interface names its source.
+
+**Update procedure:** run `npm run data:indicators -- --refresh` (downloads
+everything again), then `npm run data:check`, review the summary printed by
+the script and the Git diff, and commit. When UNDP publishes a new report,
+update `HDR_URL` and `HDR_EDITION` in the script; extend `LAST_YEAR` each year.
 
 ## Rules
 

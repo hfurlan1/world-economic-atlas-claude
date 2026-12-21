@@ -1,11 +1,13 @@
 import entitiesJson from "@/data/entities/entities.json";
 import institutionalJson from "@/data/classifications/institutional.json";
 import analyticalJson from "@/data/classifications/analytical.json";
+import indicatorsJson from "@/data/indicators/indicators.json";
 import { ARCHETYPES, UNCLASSIFIED, type PrimaryArchetype } from "@/config/taxonomy";
 import type {
   AnalyticalClassification,
   Entity,
   EntityId,
+  EntityIndicators,
   EntityProfile,
   InstitutionalClassification,
 } from "@/types/atlas";
@@ -22,10 +24,16 @@ import type {
 type EntitiesFile = { meta: { entityCount: number }; entities: Record<EntityId, Entity> };
 type InstitutionalFile = { entities: Record<EntityId, InstitutionalClassification> };
 type AnalyticalFile = { entities: Record<EntityId, AnalyticalClassification> };
+type IndicatorsFile = { meta: { worldBank: { lastUpdated: string } }; entities: Record<EntityId, EntityIndicators> };
 
 const entities = (entitiesJson as unknown as EntitiesFile).entities;
 const institutional = (institutionalJson as unknown as InstitutionalFile).entities;
 const analytical = (analyticalJson as unknown as AnalyticalFile).entities;
+const indicatorsFile = indicatorsJson as unknown as IndicatorsFile;
+const indicators = indicatorsFile.entities;
+
+/** Date of the World Bank release used for the indicator snapshot (the "data reference date"). */
+export const indicatorsUpdatedOn = indicatorsFile.meta.worldBank.lastUpdated;
 
 export function getEntity(id: EntityId): Entity | undefined {
   return entities[id];
@@ -34,7 +42,11 @@ export function getEntity(id: EntityId): Entity | undefined {
 export function getProfile(id: EntityId): EntityProfile | undefined {
   const entity = entities[id];
   if (!entity) return undefined;
-  return { entity, institutional: institutional[id], analytical: analytical[id] ?? null };
+  return { entity, institutional: institutional[id], analytical: analytical[id] ?? null, indicators: indicators[id] };
+}
+
+export function getIndicators(id: EntityId): EntityIndicators | undefined {
+  return indicators[id];
 }
 
 export function getAllEntities(): Entity[] {

@@ -162,3 +162,21 @@ the reasoning. Newest entries at the bottom.
 - **Palette limitation:** eleven categories cannot all be distinguished under
   colour-vision deficiency; the legend highlight, tooltip and selection panel
   always name the archetype (see TAXONOMY.md).
+
+## TD-014 — Indicator snapshot: rules for years, fallbacks and gaps
+
+- **Decision:** `scripts/data/build_indicators.py` downloads the World Bank,
+  UNDP and IMF data and writes one committed snapshot,
+  `src/data/indicators/indicators.json`. The site never calls these APIs.
+- **Year rule:** latest year per indicator, between 2015 and 2025; each value
+  carries its own year. *Alternative:* one common year for all countries —
+  rejected, because it would discard the most recent data for most countries.
+- **Sector shares** share one year per country so they can be compared.
+- **IMF fallback** only where the World Bank has nothing (Taiwan above all),
+  capped at 2024 to avoid IMF projections. *Alternative:* no fallback —
+  rejected, Taiwan would show no GDP at all.
+- **Downloads are cached** in `scripts/.cache/indicators`; `--refresh`
+  forces a new download. The World Bank release date is stored in the file and
+  exposed as the atlas's data reference date (`indicatorsUpdatedOn`).
+- **Formatting** of values lives in `src/lib/format/indicators.ts`, separate
+  from the components, so every panel formats numbers the same way.

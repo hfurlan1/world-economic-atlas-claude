@@ -2,8 +2,7 @@
 
 ## Current status
 
-**Phase 2 — Data model and taxonomy: complete.** Pilot classifications
-reviewed and approved by the owner. Phases 0–1 are on `main` on GitHub; Phase 2 is on the
+**Phase 3 — Indicator pipeline: complete.** Phases 0–1 are on `main` on GitHub; Phase 2 is on the
 development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 
 ## Phase plan
@@ -13,8 +12,8 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 | 0 | Foundation: project skeleton, design tokens, documentation | ✅ Done |
 | 1 | Interactive map: hover, selection, zoom, reset, small territories | ✅ Done |
 | 2 | Data model and taxonomy; pilot classifications; archetype colors and legend | ✅ Done |
-| 3 | Indicator pipeline (World Bank, UNDP) with source/year/status | Next |
-| 4 | Country side panel | Planned |
+| 3 | Indicator pipeline (World Bank, UNDP) with source/year/status | ✅ Done |
+| 4 | Country side panel | Next |
 | 5 | Combined filters, reset, counts, active-filter summary | Planned |
 | 6 | Complete classification of all entities (owner review) | Planned |
 | 7 | Expanded profile, sector charts, methodology page | Planned |
@@ -110,9 +109,44 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 - Production server at 1440×900 and 1024×768: zero console errors, no failed
   requests, dev hook absent; screenshots reviewed.
 
+### 2026-12-21 — Phase 3: Indicator pipeline
+
+**Done**
+- `npm run data:indicators` (`scripts/data/build_indicators.py`): eight
+  indicators for all 242 entities from the World Bank WDI (release
+  2026-12-16), UNDP HDR 2026 (HDI 2025) and the IMF WEO as fallback.
+- Every value stores value, reference year, source and status; gaps are
+  explicit (*Data unavailable*). Rules in DATA_SOURCES.md and TD-014.
+- Indicator definitions (`src/config/indicators.ts`), formatting
+  (`src/lib/format/indicators.ts`), data access (`getIndicators`), and
+  `data:check` rules for indicators.
+- Reusable `IndicatorList` component; the temporary selection box (moved to
+  the top right) shows the five main indicators with year and source.
+
+**Problems found and fixed**
+- The IMF API refused the script's custom User-Agent (HTTP 403); the default
+  one is accepted.
+- `data:check` flagged Monaco's GDP per capita (~$312,000) as out of range;
+  the value is genuine, so the plausibility limit was raised.
+- The selection box overlapped the legend; moved to the right, where the
+  Phase 4 side panel will sit.
+
+**Verification**
+- `data:check` ✅ `typecheck` ✅ `lint` ✅ `build` ✅.
+- Headless Chromium (dev): Brazil shows 213 million / $2.28 trillion /
+  $10,713 / HDI 0.798 / +2.3% with 2025 and source; Taiwan shows IMF 2024
+  values and *Data unavailable* for HDI; North Korea shows population only;
+  Yemen shows GDP with year 2018. No console errors.
+- Production server at 1440×900 and 1024×768: no console errors, no failed
+  requests.
+
 ## Known issues
 
 - Vercel project not yet created (requires the owner's account).
+- Some values are old (e.g. South Sudan GDP 2015, Yemen 2018, Cuba GDP
+  2020). They are shown with their year; the side panel (Phase 4) should
+  make old years visually noticeable.
+- Main exports and imports are not yet sourced (planned for Phase 7).
 - Only 34 of 242 entities have analytical classifications; the rest are
   *Unclassified* until Phase 6.
 - At tablet size the open legend covers part of the Americas (it can be

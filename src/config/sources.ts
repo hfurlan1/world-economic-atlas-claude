@@ -36,6 +36,27 @@ export const SOURCES = {
     kind: "official-statistics",
     url: "https://unstats.un.org/unsd/methodology/m49/",
   },
+  "world-bank-wdi": {
+    id: "world-bank-wdi",
+    name: "World Bank — World Development Indicators",
+    shortName: "World Bank",
+    kind: "official-statistics",
+    url: "https://data.worldbank.org/",
+  },
+  "undp-hdr": {
+    id: "undp-hdr",
+    name: "UNDP — Human Development Report 2026, composite indices time series",
+    shortName: "UNDP HDR 2026",
+    kind: "official-statistics",
+    url: "https://hdr.undp.org/data-center",
+  },
+  "imf-weo": {
+    id: "imf-weo",
+    name: "IMF — World Economic Outlook (DataMapper)",
+    shortName: "IMF WEO",
+    kind: "official-statistics",
+    url: "https://www.imf.org/external/datamapper/",
+  },
   "atlas-analysis": {
     id: "atlas-analysis",
     name: "World Economic Atlas — analytical classification (project methodology)",

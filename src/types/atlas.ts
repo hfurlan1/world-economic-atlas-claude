@@ -7,6 +7,7 @@
  * src/config/taxonomy.ts and src/config/dimensions.ts.
  */
 import type { ArchetypeId, PrimaryArchetype } from "@/config/taxonomy";
+import type { IndicatorId } from "@/config/indicators";
 import type {
   EconomicSystemId,
   InstitutionalStructureId,
@@ -98,10 +99,26 @@ export type AnalyticalClassification = {
   reviewDate: IsoDate;
 };
 
+/** "unavailable" values have value, year and source set to null. */
+export type DataStatus = "available" | "unavailable";
+
+/** One quantitative indicator for one entity (MASTER_SPEC §11). */
+export type IndicatorValue = {
+  value: number | null;
+  /** Reference year of this value; each indicator keeps its own year. */
+  year: number | null;
+  source: SourceId | null;
+  status: DataStatus;
+  note: string | null;
+};
+
+export type EntityIndicators = Record<IndicatorId, IndicatorValue>;
+
 /** Everything the interface needs to know about one entity. */
 export type EntityProfile = {
   entity: Entity;
   institutional: InstitutionalClassification;
   /** Null when the entity has not been classified yet. */
   analytical: AnalyticalClassification | null;
+  indicators: EntityIndicators;
 };

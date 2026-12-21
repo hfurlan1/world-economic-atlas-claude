@@ -18,7 +18,8 @@ Rules (MASTER_SPEC §11, DATA_SOURCES.md):
   - Missing values are stored as "unavailable" — never estimated here.
 
 Output (committed; the website never calls these APIs):
-  - src/data/indicators/indicators.json
+  - src/data/indicators/indicators.json          (main indicators and sector shares; used by the map)
+  - src/data/indicators/profile-indicators.json  (profile-only indicators; used by the profile pages)
 
 API responses are cached in scripts/.cache/indicators; pass --refresh to
 download them again (e.g. when the World Bank publishes an update).
@@ -37,6 +38,10 @@ ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "scripts" / ".cache" / "indicators"
 ENTITIES = ROOT / "src" / "data" / "entities" / "entities.json"
 OUTPUT = ROOT / "src" / "data" / "indicators" / "indicators.json"
+# Profile-only indicators: read on the server when the country profile pages are built,
+# so they do not add to the map's download (TD-020).
+PROFILE_OUTPUT = ROOT / "src" / "data" / "indicators" / "profile-indicators.json"
+CORE_INDICATORS = ("population", "gdp", "gdpPerCapita", "gdpGrowth", "agricultureShare", "industryShare", "servicesShare", "hdi")
 
 FIRST_YEAR, LAST_YEAR = 2015, 2025
 # Values older than this are treated as unavailable: too old to describe the present economy.
@@ -58,8 +63,34 @@ WB_INDICATORS = {
     "agricultureShare": "NV.AGR.TOTL.ZS",
     "industryShare": "NV.IND.TOTL.ZS",
     "servicesShare": "NV.SRV.TOTL.ZS",
+    # Phase 7: profile indicators (World Bank only, no IMF fallback)
+    "populationGrowth": "SP.POP.GROW",
+    "urbanShare": "SP.URB.TOTL.IN.ZS",
+    "lifeExpectancy": "SP.DYN.LE00.IN",
+    "inflation": "FP.CPI.TOTL.ZG",
+    "unemployment": "SL.UEM.TOTL.ZS",
+    "manufacturingShare": "NV.IND.MANF.ZS",
+    "exportsShare": "NE.EXP.GNFS.ZS",
+    "importsShare": "NE.IMP.GNFS.ZS",
+    "remittances": "BX.TRF.PWKR.DT.GD.ZS",
+    "fdiInflows": "BX.KLT.DINV.WD.GD.ZS",
+    "aidReceived": "DT.ODA.ODAT.GN.ZS",
+    "resourceRents": "NY.GDP.TOTL.RT.ZS",
+    "tourismReceipts": "ST.INT.RCPT.XP.ZS",
+    "highTechExports": "TX.VAL.TECH.MF.ZS",
+    "fuelExports": "TX.VAL.FUEL.ZS.UN",
+    "oresMetalsExports": "TX.VAL.MMTL.ZS.UN",
+    "foodExports": "TX.VAL.FOOD.ZS.UN",
+    "agriRawExports": "TX.VAL.AGRI.ZS.UN",
+    "manufacturedExports": "TX.VAL.MANF.ZS.UN",
 }
 SECTOR_SHARES = ("agricultureShare", "industryShare", "servicesShare")
+EXPORT_SHARES = ("fuelExports", "oresMetalsExports", "foodExports", "agriRawExports", "manufacturedExports")
+# Groups of shares that must describe one economy in one year: the latest year in which all are reported.
+COMMON_YEAR_GROUPS = (SECTOR_SHARES, EXPORT_SHARES)
+GROUPED = {name for group in COMMON_YEAR_GROUPS for name in group}
+# Years skipped when a later normal year exists (pandemic collapse of international tourism).
+SKIP_YEARS = {"tourismReceipts": {2020, 2021}}
 
 # Project indicator id → (IMF WEO code, multiplier to the project unit).
 IMF_FALLBACK = {
@@ -81,6 +112,11 @@ def fetch(url: str, name: str, refresh: bool) -> bytes:
         with urllib.request.urlopen(url, timeout=120) as response:  # noqa: S310 (fixed URLs)
             target.write_bytes(response.read())
     return target.read_bytes()
+
+
+def tidy(value: float) -> float:
+    """Rounds away floating-point noise: whole numbers for large values, four decimals otherwise (no precision the sources do not have)."""
+    return float(round(value)) if abs(value) >= 1000 else round(value, 4)
 
 
 def unavailable(note: str | None = None) -> dict:
@@ -142,18 +178,20 @@ def build_entity(code: str | None, wb: dict, hdi: dict, imf: dict) -> dict:
         return {name: unavailable("No ISO code: not covered by international statistics.") for name in [*WB_INDICATORS, "hdi"]}
 
     for indicator in WB_INDICATORS:
-        if indicator in SECTOR_SHARES:
+        if indicator in GROUPED:
             continue
-        found = latest(wb[indicator].get(code, {}))
+        series = wb[indicator].get(code, {})
+        skipped = {y: v for y, v in series.items() if y not in SKIP_YEARS.get(indicator, set())}
+        found = latest(skipped) or latest(series)
         if found:
             year, value = found
-            record[indicator] = {"value": value, "year": year, "source": "world-bank-wdi", "status": "available", "note": None}
+            record[indicator] = {"value": tidy(value), "year": year, "source": "world-bank-wdi", "status": "available", "note": None}
             continue
         fallback = latest(imf.get(indicator, {}).get(code, {}), max_year=IMF_LAST_YEAR)
         if fallback:
             year, value = fallback
             record[indicator] = {
-                "value": value,
+                "value": tidy(value),
                 "year": year,
                 "source": "imf-weo",
                 "status": "available",
@@ -162,19 +200,20 @@ def build_entity(code: str | None, wb: dict, hdi: dict, imf: dict) -> dict:
         else:
             record[indicator] = unavailable()
 
-    # Sector shares: the latest year in which all three are reported, so they describe one economy at one time.
-    shares = [wb[name].get(code, {}) for name in SECTOR_SHARES]
-    common = [year for year in set(shares[0]) & set(shares[1]) & set(shares[2]) if year >= MIN_YEAR]
-    for name, series in zip(SECTOR_SHARES, shares):
-        if common:
-            year = max(common)
-            record[name] = {"value": series[year], "year": year, "source": "world-bank-wdi", "status": "available", "note": None}
-        else:
-            record[name] = unavailable()
+    # Share groups (sectors, export composition): one common year, so they describe one economy at one time.
+    for group in COMMON_YEAR_GROUPS:
+        shares = [wb[name].get(code, {}) for name in group]
+        common = [year for year in set.intersection(*(set(s) for s in shares)) if MIN_YEAR <= year <= LAST_YEAR]
+        for name, series in zip(group, shares):
+            if common:
+                year = max(common)
+                record[name] = {"value": tidy(series[year]), "year": year, "source": "world-bank-wdi", "status": "available", "note": None}
+            else:
+                record[name] = unavailable()
 
     found = latest(hdi.get(code, {}))
     record["hdi"] = (
-        {"value": found[1], "year": found[0], "source": "undp-hdr", "status": "available", "note": None}
+        {"value": tidy(found[1]), "year": found[0], "source": "undp-hdr", "status": "available", "note": None}
         if found
         else unavailable()
     )
@@ -201,7 +240,10 @@ def main() -> None:
         "yearRange": [MIN_YEAR, LAST_YEAR],
     }
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    OUTPUT.write_text(json.dumps({"meta": meta, "entities": output}, indent=1, ensure_ascii=False) + "\n", "utf8")
+    core = {eid: {k: v for k, v in rec.items() if k in CORE_INDICATORS} for eid, rec in output.items()}
+    profile = {eid: {k: v for k, v in rec.items() if k not in CORE_INDICATORS} for eid, rec in output.items()}
+    OUTPUT.write_text(json.dumps({"meta": meta, "entities": core}, indent=1, ensure_ascii=False) + "\n", "utf8")
+    PROFILE_OUTPUT.write_text(json.dumps({"meta": meta, "entities": profile}, indent=1, ensure_ascii=False) + "\n", "utf8")
 
     names = [*WB_INDICATORS, "hdi"]
     print(f"✓ Indicators for {len(output)} entities (World Bank updated {meta['worldBank']['lastUpdated']})")

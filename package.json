@@ -14,6 +14,7 @@
     "data:registry": "python3 scripts/data/build_registry.py",
     "data:check": "node --experimental-strip-types --no-warnings scripts/data/check-data.mjs",
     "data:indicators": "python3 scripts/data/build_indicators.py",
+    "data:trade": "python3 scripts/data/build_trade.py",
     "data:evidence": "python3 scripts/data/build_evidence.py",
     "test": "node --experimental-strip-types --no-warnings --test \"src/**/*.test.ts\""
   },
@@ -22,7 +23,8 @@
     "maplibre-gl": "^6.23.0",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

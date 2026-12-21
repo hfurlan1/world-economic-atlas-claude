@@ -22,7 +22,14 @@ import {
   REGIME_TYPES,
 } from "../../src/config/dimensions.ts";
 import { SOURCES } from "../../src/config/sources.ts";
-import { INDICATOR_IDS, SECTOR_INDICATORS } from "../../src/config/indicators.ts";
+import {
+  EXPORT_COMPOSITION_INDICATORS,
+  INDICATOR_IDS,
+  INDICATORS,
+  PROFILE_INDICATOR_IDS,
+  PROFILE_INDICATORS,
+  SECTOR_INDICATORS,
+} from "../../src/config/indicators.ts";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const readJson = async (relative) => JSON.parse(await readFile(path.join(ROOT, relative), "utf8"));
@@ -43,6 +50,8 @@ const analytical = (await readJson("src/data/classifications/analytical.json")).
 const indicatorsFile = await readJson("src/data/indicators/indicators.json");
 const indicators = indicatorsFile.entities;
 const [minYear, maxYear] = indicatorsFile.meta.yearRange;
+const profileIndicators = (await readJson("src/data/indicators/profile-indicators.json")).entities;
+const trade = (await readJson("src/data/trade/trade.json")).entities;
 
 // Registry ↔ map
 for (const id of Object.keys(boundaries)) check(id in entities, `${id}: on the map but missing from entities.json`);
@@ -100,39 +109,69 @@ for (const [id, c] of Object.entries(analytical)) {
 }
 
 // Indicators: every value has value + year + source, or is explicitly unavailable
-const RANGES = {
-  population: [0, 2e9],
-  gdp: [0, 5e13],
-  gdpPerCapita: [0, 1e6],
-  hdi: [0, 1],
-  gdpGrowth: [-60, 100],
-  agricultureShare: [0, 100],
-  industryShare: [0, 100],
-  servicesShare: [0, 100],
-};
-for (const id of Object.keys(entities)) {
-  const record = indicators[id];
-  if (!record) {
-    problems.push(`${id}: missing indicators`);
-    continue;
-  }
-  for (const name of INDICATOR_IDS) {
-    const v = record[name];
-    if (!v) {
-      problems.push(`${id}.${name}: missing`);
+function checkIndicatorFile(file, label, ids, definitions, commonYearGroups) {
+  for (const id of Object.keys(entities)) {
+    const record = file[id];
+    if (!record) {
+      problems.push(`${id}: missing ${label}`);
       continue;
     }
-    if (v.status === "available") {
-      const [low, high] = RANGES[name];
-      check(typeof v.value === "number" && v.value >= low && v.value <= high, `${id}.${name}: value ${v.value} out of range`);
-      check(Number.isInteger(v.year) && v.year >= minYear && v.year <= maxYear, `${id}.${name}: invalid year ${v.year}`);
-      check(v.source in SOURCES, `${id}.${name}: unknown source "${v.source}"`);
-    } else {
-      check(v.status === "unavailable" && v.value === null && v.year === null && v.source === null, `${id}.${name}: invalid unavailable value`);
+    for (const name of ids) {
+      const v = record[name];
+      if (!v) {
+        problems.push(`${id}.${name}: missing`);
+        continue;
+      }
+      if (v.status === "available") {
+        const [low, high] = definitions[name].validRange;
+        check(typeof v.value === "number" && v.value >= low && v.value <= high, `${id}.${name}: value ${v.value} out of range`);
+        check(Number.isInteger(v.year) && v.year >= minYear && v.year <= maxYear, `${id}.${name}: invalid year ${v.year}`);
+        check(v.source in SOURCES, `${id}.${name}: unknown source "${v.source}"`);
+      } else {
+        check(v.status === "unavailable" && v.value === null && v.year === null && v.source === null, `${id}.${name}: invalid unavailable value`);
+      }
+    }
+    for (const [groupName, group] of commonYearGroups) {
+      const years = new Set(group.map((name) => record[name]?.year));
+      check(years.size === 1, `${id}: ${groupName} from different years`);
     }
   }
-  const sectorYears = new Set(SECTOR_INDICATORS.map((name) => record[name]?.year));
-  check(sectorYears.size === 1, `${id}: sector shares from different years`);
+}
+checkIndicatorFile(indicators, "indicators", INDICATOR_IDS, INDICATORS, [["sector shares", SECTOR_INDICATORS]]);
+checkIndicatorFile(profileIndicators, "profile indicators", PROFILE_INDICATOR_IDS, PROFILE_INDICATORS, [
+  ["export composition shares", EXPORT_COMPOSITION_INDICATORS],
+]);
+
+// Trade profile (CIA World Factbook): commodities are text, partners carry a share or null
+const TRADE_FIELDS = ["exportCommodities", "exportPartners", "importCommodities", "importPartners"];
+for (const id of Object.keys(entities)) {
+  const record = trade[id];
+  if (!record) {
+    problems.push(`${id}: missing trade profile`);
+    continue;
+  }
+  check(record.source in SOURCES, `${id}.trade: unknown source "${record.source}"`);
+  for (const field of TRADE_FIELDS) {
+    const t = record[field];
+    if (!t || !["available", "unavailable"].includes(t.status)) {
+      problems.push(`${id}.${field}: missing or invalid status`);
+      continue;
+    }
+    if (t.status === "unavailable") {
+      check(t.items.length === 0 && t.year === null, `${id}.${field}: invalid unavailable value`);
+      continue;
+    }
+    check(t.items.length > 0, `${id}.${field}: available without items`);
+    check(t.year === null || (Number.isInteger(t.year) && t.year >= 2000 && t.year <= maxYear), `${id}.${field}: invalid year ${t.year}`);
+    for (const item of t.items) {
+      if (field.endsWith("Partners")) {
+        check(typeof item.name === "string" && item.name.length > 0, `${id}.${field}: partner without name`);
+        check(item.share === null || (item.share >= 0 && item.share <= 100), `${id}.${field}: invalid share ${item.share}`);
+      } else {
+        check(typeof item === "string" && item.length > 0, `${id}.${field}: invalid commodity`);
+      }
+    }
+  }
 }
 
 // Taxonomy configuration
@@ -157,5 +196,5 @@ const provisional = records.filter((c) => c.status === "provisional" && c.primar
 console.log(
   `✓ Data OK: ${Object.keys(entities).length} entities, ${records.length - unclassified} classified ` +
     `(${provisional} provisional), ${unclassified} documented as unclassified, ` +
-    `${ARCHETYPE_IDS.length} archetypes, ${INDICATOR_IDS.length} indicators`,
+    `${ARCHETYPE_IDS.length} archetypes, ${INDICATOR_IDS.length} core + ${PROFILE_INDICATOR_IDS.length} profile indicators, trade profiles`,
 );

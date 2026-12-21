@@ -40,5 +40,16 @@ export function formatIndicatorValue(value: number | null, format: IndicatorForm
       return `${value > 0 ? "+" : value < 0 ? "−" : ""}${Math.abs(value).toFixed(1)}%`;
     case "percent-share":
       return `${value.toFixed(1)}%`;
+    case "years":
+      return `${value.toFixed(1)} years`;
   }
+}
+
+/** UNDP Human Development Index tier of a value (HDR thresholds). */
+export function hdiTier(value: number | null): string | null {
+  if (value === null) return null;
+  if (value >= 0.8) return "Very high";
+  if (value >= 0.7) return "High";
+  if (value >= 0.55) return "Medium";
+  return "Low";
 }

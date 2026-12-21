@@ -4,7 +4,7 @@ An interactive educational and analytical atlas of the world's economic
 archetypes, political systems, productive structures and development
 indicators. The map is the interface; the economy is the subject.
 
-> Status: **Phase 3 — Indicator pipeline**. See
+> Status: **Phase 4 — Country side panel**. See
 > [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
 
 ## Technology stack
@@ -79,6 +79,7 @@ src/
     atlas/          Explorer state: connects the map with the panels
     layout/         Navigation and page frame
     map/            World map, controls, tooltip, loading/error states
+    panel/          Country side panel and its sections
   config/           Taxonomy (archetypes, colors), classification vocabularies, sources
   types/            TypeScript data types (the data "contract")
   lib/

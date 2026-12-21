@@ -45,3 +45,16 @@ category shouts over the others. Rules:
 - Numbers in tables use the `.tabular` class so digits align.
 
 Fonts are self-hosted at build time through `next/font`.
+
+## Country side panel
+
+- Floats at the right, 400 px wide, full height of the map minus a 16 px margin;
+  sections separated by hairlines, uppercase micro-headings.
+- Order: identity (flag, name, legal status, capital, continent, subregion) →
+  economic archetype → main indicators → political and institutional structure
+  → economic structure (system, productive structure, rationale, sector bars).
+- Every number shows its year and source; values at least four years older than
+  the newest data carry an "older data" mark. Missing values read
+  *Data unavailable* in italics.
+- Sector shares are thin neutral bars on a common 0–100 % scale; color stays
+  reserved for archetypes.

@@ -240,7 +240,7 @@ def main() -> None:
             "name": name,
             "officialName": official,
             "altNames": alt_names,
-            "flagCode": iso2.lower() if iso2 else None,
+            "flagCode": ov["flagCode"] if "flagCode" in ov else (iso2.lower() if iso2 else None),
             "sovereignty": sovereignty,
             "parentId": ov.get("parentId"),
             "sovereigntyNote": ov.get("sovereigntyNote"),

@@ -24,7 +24,10 @@ import type {
 type EntitiesFile = { meta: { entityCount: number }; entities: Record<EntityId, Entity> };
 type InstitutionalFile = { entities: Record<EntityId, InstitutionalClassification> };
 type AnalyticalFile = { entities: Record<EntityId, AnalyticalClassification> };
-type IndicatorsFile = { meta: { worldBank: { lastUpdated: string } }; entities: Record<EntityId, EntityIndicators> };
+type IndicatorsFile = {
+  meta: { worldBank: { lastUpdated: string }; yearRange: [number, number] };
+  entities: Record<EntityId, EntityIndicators>;
+};
 
 const entities = (entitiesJson as unknown as EntitiesFile).entities;
 const institutional = (institutionalJson as unknown as InstitutionalFile).entities;
@@ -34,6 +37,9 @@ const indicators = indicatorsFile.entities;
 
 /** Date of the World Bank release used for the indicator snapshot (the "data reference date"). */
 export const indicatorsUpdatedOn = indicatorsFile.meta.worldBank.lastUpdated;
+
+/** Most recent year the indicator snapshot covers. */
+export const latestIndicatorYear = indicatorsFile.meta.yearRange[1];
 
 export function getEntity(id: EntityId): Entity | undefined {
   return entities[id];

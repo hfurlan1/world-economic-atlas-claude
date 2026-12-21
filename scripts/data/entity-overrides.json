@@ -261,7 +261,9 @@
     "SAH": {
       "sovereignty": "other-non-sovereign",
       "parentId": null,
-      "sovereigntyNote": "Non-self-governing territory (UN list); sovereignty disputed between Morocco and the Sahrawi Arab Democratic Republic."
+      "sovereigntyNote": "Non-self-governing territory (UN list); sovereignty disputed between Morocco and the Sahrawi Arab Democratic Republic.",
+      "flagCode": null,
+      "_flagNote": "No flag: the only flag in common use is that of the Sahrawi Arab Democratic Republic, one party to the dispute."
     },
     "SGS": {
       "sovereignty": "dependent-territory",

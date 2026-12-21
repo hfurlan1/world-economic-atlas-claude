@@ -180,3 +180,27 @@ the reasoning. Newest entries at the bottom.
   exposed as the atlas's data reference date (`indicatorsUpdatedOn`).
 - **Formatting** of values lives in `src/lib/format/indicators.ts`, separate
   from the components, so every panel formats numbers the same way.
+
+## TD-015 — Country side panel floats over the map
+
+- **Decision:** the panel (`src/components/panel/CountryPanel.tsx`) floats
+  over the right side of the map instead of shrinking it. The camera adds the
+  panel width (`src/config/layout.ts`) to its right padding when framing a
+  selected entity, so the entity stays visible to the left of the panel. On
+  maps narrower than twice the panel width this allowance is dropped.
+- **Why:** the map keeps its size (no re-render or jump when the panel opens),
+  and MASTER_SPEC §10 asks to "preserve the underlying map".
+- Clicking the parent state in a territory's panel selects the parent.
+- The full-screen profile button is shown as *soon* (Phase 7).
+
+## TD-016 — Flags from the flag-icons package, copied at build time
+
+- **Decision:** 4:3 SVG flags from `flag-icons` (MIT). `scripts/copy-flags.mjs`
+  copies only the flags of registry entities into `public/flags/` before `dev`
+  and `build` (like TD-007); the copies are not committed.
+- **Alternatives:** emoji flags (not rendered on Windows); a flag CDN (external
+  runtime dependency); committing all SVGs (≈1.6 MB of duplicated files).
+- **Western Sahara** shows no flag: the only flag in common use is that of the
+  Sahrawi Arab Democratic Republic, one party to the dispute
+  (`flagCode: null` override). Entities without an ISO code show a neutral
+  placeholder.

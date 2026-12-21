@@ -2,7 +2,7 @@
 
 ## Current status
 
-**Phase 3 — Indicator pipeline: complete.** Phases 0–1 are on `main` on GitHub; Phase 2 is on the
+**Phase 4 — Country side panel: complete.** Phases 0–1 are on `main` on GitHub; Phase 2 is on the
 development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 
 ## Phase plan
@@ -13,8 +13,8 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 | 1 | Interactive map: hover, selection, zoom, reset, small territories | ✅ Done |
 | 2 | Data model and taxonomy; pilot classifications; archetype colors and legend | ✅ Done |
 | 3 | Indicator pipeline (World Bank, UNDP) with source/year/status | ✅ Done |
-| 4 | Country side panel | Next |
-| 5 | Combined filters, reset, counts, active-filter summary | Planned |
+| 4 | Country side panel | ✅ Done |
+| 5 | Combined filters, reset, counts, active-filter summary | Next |
 | 6 | Complete classification of all entities (owner review) | Planned |
 | 7 | Expanded profile, sector charts, methodology page | Planned |
 | 8 | Responsiveness, accessibility, performance, production release | Planned |
@@ -140,12 +140,39 @@ development branch `claude/serene-lamport-rdmohw`. Not yet deployed to Vercel.
 - Production server at 1440×900 and 1024×768: no console errors, no failed
   requests.
 
+### 2026-12-21 — Phase 4: Country side panel
+
+**Done**
+- `CountryPanel` replaces the temporary selection box: flag, name, official
+  name, legal status with a clickable parent state, capital, continent,
+  subregion; primary and secondary archetypes with review status; main
+  indicators with year and source; political regime, regime forms and
+  institutional structure; economic system, productive structure, rationale and
+  sector-share bars. Close button and Escape close it.
+- Camera leaves room for the panel when framing the selection (TD-015).
+- Flags from `flag-icons`, copied at build time (TD-016).
+- "Older data" mark for values at least four years older than the snapshot.
+- Rationales cleaned of internal notes (references to MASTER_SPEC and review
+  steps) now that they are shown to users.
+- Disabled "Full profile — soon" button (expanded profile is Phase 7).
+
+**Verification**
+- `data:check` ✅ `typecheck` ✅ `lint` ✅ `build` ✅.
+- Headless Chromium (dev, 1440×900 and 1024×768): Brazil, Greenland (parent
+  link → Denmark selected), Yemen (three "older data" marks, sector bars),
+  Western Sahara (no flag, all indicators unavailable), Taiwan (IMF values,
+  limited recognition), North Korea (one-party state, gaps); selected entity
+  stays left of the panel; close button and Escape work; no console errors
+  or failed requests.
+- Production server: panel opens, flag image loads, Escape closes, no errors.
+- Fixed during testing: the close button overlapped scrolled content; an
+  "unclassified" sentence appeared twice.
+
 ## Known issues
 
 - Vercel project not yet created (requires the owner's account).
-- Some values are old (e.g. South Sudan GDP 2015, Yemen 2018, Cuba GDP
-  2020). They are shown with their year; the side panel (Phase 4) should
-  make old years visually noticeable.
+- On tablets the open legend and the side panel together cover much of the
+  map; a compact layout is planned for Phase 8 (phones: bottom sheet).
 - Main exports and imports are not yet sourced (planned for Phase 7).
 - Only 34 of 242 entities have analytical classifications; the rest are
   *Unclassified* until Phase 6.

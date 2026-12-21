@@ -163,7 +163,7 @@ export default function WorldMap({ selectedId, highlightedArchetype, onSelect, o
     setEntityState(map, selectedId, { selected: true });
     const entry = getBoundary(selectedId);
     if (entry) {
-      const { bounds, options } = entityFrame(entry);
+      const { bounds, options } = entityFrame(entry, map.getContainer().clientWidth);
       map.fitBounds(bounds, options);
     }
     return () => {

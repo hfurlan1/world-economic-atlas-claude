@@ -12,7 +12,7 @@
         "agricultural",
         "services"
       ],
-      "rationale": "High-income, service-dominated economy whose exports are led by mineral and energy commodities (iron ore, coal, gas) and agriculture. MASTER_SPEC example for category 08.",
+      "rationale": "High-income, service-dominated economy whose exports are led by mineral and energy commodities (iron ore, coal, gas) and agriculture.",
       "sources": [
         "atlas-analysis"
       ],
@@ -27,7 +27,7 @@
         "industrial",
         "agricultural"
       ],
-      "rationale": "Industrializing economy whose exports are dominated by ready-made garments; remittances and agriculture remain important. MASTER_SPEC example for category 09.",
+      "rationale": "Industrializing economy whose exports are dominated by ready-made garments; remittances and agriculture remain important.",
       "sources": [
         "atlas-analysis"
       ],
@@ -45,7 +45,7 @@
         "financial",
         "services"
       ],
-      "rationale": "Economy dominated by international tourism, with offshore financial services as the second major sector. MASTER_SPEC example for category 04.",
+      "rationale": "Economy dominated by international tourism, with offshore financial services as the second major sector.",
       "sources": [
         "atlas-analysis"
       ],
@@ -64,7 +64,7 @@
         "industrial",
         "diversified"
       ],
-      "rationale": "Large, diversified economy whose exports are led by agricultural, mineral and oil commodities (soybeans, iron ore, crude oil), alongside a broad industrial and service base. MASTER_SPEC example for category 08.",
+      "rationale": "Large, diversified economy whose exports are led by agricultural, mineral and oil commodities (soybeans, iron ore, crude oil), alongside a broad industrial and service base.",
       "sources": [
         "atlas-analysis"
       ],
@@ -84,7 +84,7 @@
         "industrial",
         "technology"
       ],
-      "rationale": "High-income, service-dominated economy with world-leading finance and insurance, plus high-value manufacturing (pharmaceuticals, precision instruments). MASTER_SPEC example for category 10.",
+      "rationale": "High-income, service-dominated economy with world-leading finance and insurance, plus high-value manufacturing (pharmaceuticals, precision instruments).",
       "sources": [
         "atlas-analysis"
       ],
@@ -100,7 +100,7 @@
         "agricultural",
         "services"
       ],
-      "rationale": "Open, market-oriented economy whose exports are led by copper and other minerals, plus agricultural and food products. MASTER_SPEC example for category 08.",
+      "rationale": "Open, market-oriented economy whose exports are led by copper and other minerals, plus agricultural and food products.",
       "sources": [
         "atlas-analysis"
       ],
@@ -118,7 +118,7 @@
         "technology",
         "diversified"
       ],
-      "rationale": "State-owned banks and enterprises dominate finance, energy and infrastructure, and the state steers investment through industrial policy, while a large private sector operates within those priorities. Manufacturing remains the core of output and exports. MASTER_SPEC example for category 01.",
+      "rationale": "State-owned banks and enterprises dominate finance, energy and infrastructure, and the state steers investment through industrial policy, while a large private sector operates within those priorities. Manufacturing remains the core of output and exports.",
       "sources": [
         "atlas-analysis"
       ],
@@ -136,7 +136,7 @@
         "tourism",
         "agricultural"
       ],
-      "rationale": "Constitutionally socialist economy with predominant state ownership and central planning; small private enterprises are allowed within strict limits. International tourism is a leading source of foreign exchange. MASTER_SPEC example for category 02.",
+      "rationale": "Constitutionally socialist economy with predominant state ownership and central planning; small private enterprises are allowed within strict limits. International tourism is a leading source of foreign exchange.",
       "sources": [
         "atlas-analysis"
       ],
@@ -152,7 +152,7 @@
         "technology",
         "diversified"
       ],
-      "rationale": "High-income economy with a large, export-oriented manufacturing sector (vehicles, machinery, chemicals) and coordinated wage bargaining; the reference case of the social market economy. MASTER_SPEC example for category 07.",
+      "rationale": "High-income economy with a large, export-oriented manufacturing sector (vehicles, machinery, chemicals) and coordinated wage bargaining; the reference case of the social market economy.",
       "sources": [
         "atlas-analysis"
       ],
@@ -168,7 +168,7 @@
         "technology",
         "diversified"
       ],
-      "rationale": "High-income Nordic economy dominated by knowledge-intensive services, with a large welfare state and high-value niches (pharmaceuticals, shipping, renewable energy). MASTER_SPEC example for category 10.",
+      "rationale": "High-income Nordic economy dominated by knowledge-intensive services, with a large welfare state and high-value niches (pharmaceuticals, shipping, renewable energy).",
       "sources": [
         "atlas-analysis"
       ],
@@ -184,7 +184,7 @@
         "agricultural",
         "services"
       ],
-      "rationale": "Tourism is the largest source of foreign exchange; sugar and other agricultural exports and remittances complement it. MASTER_SPEC example for category 04.",
+      "rationale": "Tourism is the largest source of foreign exchange; sugar and other agricultural exports and remittances complement it.",
       "sources": [
         "atlas-analysis"
       ],
@@ -201,7 +201,7 @@
         "financial",
         "services"
       ],
-      "rationale": "Special Administrative Region with its own economic system: a free port and leading international financial centre that intermediates trade and capital flows with mainland China. MASTER_SPEC example for category 06.",
+      "rationale": "Special Administrative Region with its own economic system: a free port and leading international financial centre that intermediates trade and capital flows with mainland China.",
       "sources": [
         "atlas-analysis"
       ],
@@ -219,7 +219,7 @@
         "extractive",
         "agricultural"
       ],
-      "rationale": "Industrializing middle-income economy with growing manufacturing and mineral processing, while coal, palm oil and minerals remain key exports. MASTER_SPEC example for category 09.",
+      "rationale": "Industrializing middle-income economy with growing manufacturing and mineral processing, while coal, palm oil and minerals remain key exports.",
       "sources": [
         "atlas-analysis"
       ],
@@ -236,7 +236,7 @@
         "agricultural",
         "diversified"
       ],
-      "rationale": "Large economy in structural transformation, with fast-growing service exports (IT, business services), expanding manufacturing and a still large agricultural workforce. MASTER_SPEC example for category 09.",
+      "rationale": "Large economy in structural transformation, with fast-growing service exports (IT, business services), expanding manufacturing and a still large agricultural workforce.",
       "sources": [
         "atlas-analysis"
       ],
@@ -252,7 +252,7 @@
         "technology",
         "diversified"
       ],
-      "rationale": "High-income economy with sophisticated manufacturing (vehicles, electronics, machinery) and extensive industrial supply chains, with long-term coordination between firms, banks and government. MASTER_SPEC example for category 07.",
+      "rationale": "High-income economy with sophisticated manufacturing (vehicles, electronics, machinery) and extensive industrial supply chains, with long-term coordination between firms, banks and government.",
       "sources": [
         "atlas-analysis"
       ],
@@ -269,7 +269,7 @@
         "extractive",
         "agricultural"
       ],
-      "rationale": "Oil and gas dominate exports and fiscal revenue, with state holding companies owning the leading firms; metals and grain are further commodity exports. To be confirmed in owner review.",
+      "rationale": "Oil and gas dominate exports and fiscal revenue, with state holding companies owning the leading firms; metals and grain are further commodity exports.",
       "sources": [
         "atlas-analysis"
       ],
@@ -284,7 +284,7 @@
         "industrial",
         "technology"
       ],
-      "rationale": "Advanced manufacturing exporter (semiconductors, electronics, vehicles, ships) built on large business groups and a history of state-guided industrialization. MASTER_SPEC example for category 07.",
+      "rationale": "Advanced manufacturing exporter (semiconductors, electronics, vehicles, ships) built on large business groups and a history of state-guided industrialization.",
       "sources": [
         "atlas-analysis"
       ],
@@ -298,7 +298,7 @@
       "productiveStructure": [
         "extractive"
       ],
-      "rationale": "Oil dominates exports and government revenue; most citizens are employed by the state. MASTER_SPEC example for category 05.",
+      "rationale": "Oil dominates exports and government revenue; most citizens are employed by the state.",
       "sources": [
         "atlas-analysis"
       ],
@@ -315,7 +315,7 @@
         "agricultural",
         "extractive"
       ],
-      "rationale": "One-party socialist state that retains state ownership of key sectors, but has operated market mechanisms since the 1986 New Economic Mechanism — hence the economic system is market socialism. Exports rely on electricity (hydropower), minerals and agricultural goods. MASTER_SPEC example for category 02, 'with institutional distinctions'.",
+      "rationale": "One-party socialist state that retains state ownership of key sectors, but has operated market mechanisms since the 1986 New Economic Mechanism — hence the economic system is market socialism. Exports rely on electricity (hydropower), minerals and agricultural goods.",
       "sources": [
         "atlas-analysis"
       ],
@@ -332,7 +332,7 @@
         "financial",
         "services"
       ],
-      "rationale": "International financial centre specialized in investment funds, banking and cross-border services, within a continental European social model. MASTER_SPEC example for category 06.",
+      "rationale": "International financial centre specialized in investment funds, banking and cross-border services, within a continental European social model.",
       "sources": [
         "atlas-analysis"
       ],
@@ -347,7 +347,7 @@
         "tourism",
         "services"
       ],
-      "rationale": "Archipelagic economy where resort tourism is the leading source of foreign exchange and government revenue; fishing is the main other sector. MASTER_SPEC example for category 04.",
+      "rationale": "Archipelagic economy where resort tourism is the leading source of foreign exchange and government revenue; fishing is the main other sector.",
       "sources": [
         "atlas-analysis"
       ],
@@ -364,7 +364,7 @@
         "extractive",
         "agricultural"
       ],
-      "rationale": "Exports are dominated by mining (coal, copper), and mining revenue weighs heavily on the budget; herding remains a major source of employment. Classified as commodity exporter with a rentier secondary archetype — to be confirmed in owner review.",
+      "rationale": "Exports are dominated by mining (coal, copper), and mining revenue weighs heavily on the budget; herding remains a major source of employment.",
       "sources": [
         "atlas-analysis"
       ],
@@ -383,7 +383,7 @@
         "technology",
         "agricultural"
       ],
-      "rationale": "Service-dominated advanced economy and a European logistics and trade gateway (port of Rotterdam), with a highly productive agro-food export sector. MASTER_SPEC example for category 10.",
+      "rationale": "Service-dominated advanced economy and a European logistics and trade gateway (port of Rotterdam), with a highly productive agro-food export sector.",
       "sources": [
         "atlas-analysis"
       ],
@@ -398,7 +398,7 @@
         "agricultural",
         "services"
       ],
-      "rationale": "Low-income economy where workers' remittances are a very large source of external finance and household income, with a narrow export base and large agricultural employment. Example for category 11 (owner-approved, Phase 2).",
+      "rationale": "Low-income economy where workers' remittances are a very large source of external finance and household income, with a narrow export base and large agricultural employment.",
       "sources": [
         "atlas-analysis"
       ],
@@ -414,7 +414,7 @@
         "extractive",
         "agricultural"
       ],
-      "rationale": "Highly centralized command economy under a single leadership, with very limited and sanctioned international trade and no reliable official statistics. MASTER_SPEC example for category 03.",
+      "rationale": "Highly centralized command economy under a single leadership, with very limited and sanctioned international trade and no reliable official statistics.",
       "sources": [
         "atlas-analysis"
       ],
@@ -428,7 +428,7 @@
       "productiveStructure": [
         "agricultural"
       ],
-      "rationale": "Exports dominated by agricultural commodities (soybeans, beef) and hydroelectric power from binational dams. MASTER_SPEC example for category 08.",
+      "rationale": "Exports dominated by agricultural commodities (soybeans, beef) and hydroelectric power from binational dams.",
       "sources": [
         "atlas-analysis"
       ],
@@ -443,7 +443,7 @@
         "extractive",
         "financial"
       ],
-      "rationale": "Natural gas (LNG) and oil dominate exports and government revenue, distributed through public spending and a large sovereign wealth fund. MASTER_SPEC example for category 05.",
+      "rationale": "Natural gas (LNG) and oil dominate exports and government revenue, distributed through public spending and a large sovereign wealth fund.",
       "sources": [
         "atlas-analysis"
       ],
@@ -457,7 +457,7 @@
       "productiveStructure": [
         "extractive"
       ],
-      "rationale": "Oil exports, through the state-owned national oil company, provide the dominant share of export earnings and fiscal revenue; diversification efforts are under way. MASTER_SPEC example for category 05.",
+      "rationale": "Oil exports, through the state-owned national oil company, provide the dominant share of export earnings and fiscal revenue; diversification efforts are under way.",
       "sources": [
         "atlas-analysis"
       ],
@@ -476,7 +476,7 @@
         "industrial",
         "technology"
       ],
-      "rationale": "Global hub for trade, shipping, finance and corporate headquarters, with trade far exceeding GDP; also retains a high-technology manufacturing base (electronics, chemicals). State investment companies hold major stakes, hence a mixed market economy. MASTER_SPEC example for category 06.",
+      "rationale": "Global hub for trade, shipping, finance and corporate headquarters, with trade far exceeding GDP; also retains a high-technology manufacturing base (electronics, chemicals). State investment companies hold major stakes, hence a mixed market economy.",
       "sources": [
         "atlas-analysis"
       ],
@@ -491,7 +491,7 @@
         "agricultural",
         "services"
       ],
-      "rationale": "Fragile, largely informal economy dependent on remittances and aid, with livestock as the main export; state capacity is limited. Example for category 11 (owner-approved, Phase 2).",
+      "rationale": "Fragile, largely informal economy dependent on remittances and aid, with livestock as the main export; state capacity is limited.",
       "sources": [
         "atlas-analysis"
       ],
@@ -506,7 +506,7 @@
         "tourism",
         "services"
       ],
-      "rationale": "Small island economy led by international tourism, with industrial tuna fishing and processing as the second pillar. MASTER_SPEC example for category 04.",
+      "rationale": "Small island economy led by international tourism, with industrial tuna fishing and processing as the second pillar.",
       "sources": [
         "atlas-analysis"
       ],
@@ -523,7 +523,7 @@
         "agricultural",
         "extractive"
       ],
-      "rationale": "Lower-income economy highly dependent on remittances from migrant workers, with exports concentrated in aluminium, gold and cotton. Example for category 11 (owner-approved, Phase 2).",
+      "rationale": "Lower-income economy highly dependent on remittances from migrant workers, with exports concentrated in aluminium, gold and cotton.",
       "sources": [
         "atlas-analysis"
       ],
@@ -539,7 +539,7 @@
         "technology",
         "agricultural"
       ],
-      "rationale": "Rapidly industrializing economy deeply integrated into global electronics and garment supply chains; the one-party state describes its system as a 'socialist-oriented market economy', hence market socialism. MASTER_SPEC example for category 09.",
+      "rationale": "Rapidly industrializing economy deeply integrated into global electronics and garment supply chains; the one-party state describes its system as a 'socialist-oriented market economy', hence market socialism.",
       "sources": [
         "atlas-analysis"
       ],
@@ -554,7 +554,7 @@
         "agricultural",
         "extractive"
       ],
-      "rationale": "Economy fragmented by prolonged armed conflict, heavily reliant on humanitarian aid and remittances; former oil exports have largely stopped. Example for category 11 (owner-approved, Phase 2).",
+      "rationale": "Economy fragmented by prolonged armed conflict, heavily reliant on humanitarian aid and remittances; former oil exports have largely stopped.",
       "sources": [
         "atlas-analysis"
       ],

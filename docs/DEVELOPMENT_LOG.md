@@ -2,10 +2,9 @@
 
 ## Current status
 
-**Phase 8 — Responsiveness, accessibility, tests and release preparation:
-complete, except the Vercel deployment itself**, which needs the owner's
-Vercel account. Phases 0–1 are on `main` on GitHub; Phases 2–8 are on the
-development branch `claude/serene-lamport-rdmohw`.
+**Phases 0–8 complete, merged into `main` and deployed** at
+<https://world-economic-atlas-claude.vercel.app/>. Every push to `main` is
+published automatically by Vercel.
 
 ## Phase plan
 
@@ -297,6 +296,19 @@ development branch `claude/serene-lamport-rdmohw`.
 - Lighthouse accessibility 100 and SEO 100 on all three pages.
 - Headless Chromium at 1440×900, 1180×820, 820×1180 and 390×844: no horizontal
   overflow, panels inside the viewport, no console errors.
+
+### 2026-12-22 — Production deployment
+
+**Done**
+- `vercel.json` declares a single Next.js app (TD-028); merged into `main`.
+- The owner imported the repository in Vercel (choosing *Import single project*
+  for the Next.js app, not "Services"). Live at
+  <https://world-economic-atlas-claude.vercel.app/>.
+
+**Verification**
+- The full end-to-end suite (20 tests: map, filters, search, URL selection,
+  profiles, methodology, axe audits, tablet and phone layouts) run against the
+  live site: 20/20 passed. No console errors.
 
 ## Known issues
 

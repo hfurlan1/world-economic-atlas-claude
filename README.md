@@ -4,7 +4,9 @@ An interactive educational and analytical atlas of the world's economic
 archetypes, political systems, productive structures and development
 indicators. The map is the interface; the economy is the subject.
 
-> Status: **Phase 8 — Responsiveness, accessibility, tests and release preparation**. See
+> **Live site:** <https://world-economic-atlas-claude.vercel.app/>
+>
+> Status: **Phase 8 complete and deployed**. See
 > [docs/DEVELOPMENT_LOG.md](docs/DEVELOPMENT_LOG.md) for current progress.
 
 ## Technology stack
@@ -133,7 +135,11 @@ are not a service):
 2. **Add New… → Project**, choose `world-economic-atlas-claude`, keep the
    detected settings (Framework *Next.js*, build command `npm run build`) and
    click **Deploy**.
+   If Vercel offers to group `scripts` and `app` into "Services", choose
+   **Import single project** on the *app (Next.js)* row instead.
 3. Vercel builds the site (about two minutes) and gives it a public address.
+
+The production site is <https://world-economic-atlas-claude.vercel.app/>.
 
 Afterwards, every push to the production branch (`main` by default) is
 published automatically, and every other branch gets its own preview address.
